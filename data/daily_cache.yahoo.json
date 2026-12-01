@@ -12965,24 +12965,6 @@
   "ACRO.JK": [
     {
       "symbol": "ACRO.JK",
-      "date": "2025-11-27",
-      "open": 89.0,
-      "high": 89.0,
-      "low": 88.0,
-      "close": 89.0,
-      "volume": 3444600.0
-    },
-    {
-      "symbol": "ACRO.JK",
-      "date": "2025-11-28",
-      "open": 89.0,
-      "high": 89.0,
-      "low": 88.0,
-      "close": 88.0,
-      "volume": 3486000.0
-    },
-    {
-      "symbol": "ACRO.JK",
       "date": "2025-12-01",
       "open": 88.0,
       "high": 88.0,
@@ -15113,6 +15095,24 @@
       "low": 46.0,
       "close": 46.0,
       "volume": 533000.0
+    },
+    {
+      "symbol": "ACRO.JK",
+      "date": "2026-11-27",
+      "open": 46.0,
+      "high": 47.0,
+      "low": 45.0,
+      "close": 47.0,
+      "volume": 692700.0
+    },
+    {
+      "symbol": "ACRO.JK",
+      "date": "2026-11-30",
+      "open": 47.0,
+      "high": 47.0,
+      "low": 46.0,
+      "close": 47.0,
+      "volume": 625700.0
     }
   ],
   "ACST.JK": [
@@ -32396,24 +32396,6 @@
   "AEGS.JK": [
     {
       "symbol": "AEGS.JK",
-      "date": "2025-11-27",
-      "open": 64.0,
-      "high": 70.0,
-      "low": 59.0,
-      "close": 70.0,
-      "volume": 63914800.0
-    },
-    {
-      "symbol": "AEGS.JK",
-      "date": "2025-11-28",
-      "open": 71.0,
-      "high": 77.0,
-      "low": 66.0,
-      "close": 76.0,
-      "volume": 73575500.0
-    },
-    {
-      "symbol": "AEGS.JK",
       "date": "2025-12-01",
       "open": 76.0,
       "high": 81.0,
@@ -34544,6 +34526,24 @@
       "low": 36.0,
       "close": 38.0,
       "volume": 2683500.0
+    },
+    {
+      "symbol": "AEGS.JK",
+      "date": "2026-11-27",
+      "open": 38.0,
+      "high": 39.0,
+      "low": 36.0,
+      "close": 38.0,
+      "volume": 2619100.0
+    },
+    {
+      "symbol": "AEGS.JK",
+      "date": "2026-11-30",
+      "open": 38.0,
+      "high": 41.0,
+      "low": 38.0,
+      "close": 41.0,
+      "volume": 16285000.0
     }
   ],
   "AGAR.JK": [
@@ -82086,24 +82086,6 @@
   "AMMS.JK": [
     {
       "symbol": "AMMS.JK",
-      "date": "2025-11-27",
-      "open": 400.0,
-      "high": 440.0,
-      "low": 400.0,
-      "close": 440.0,
-      "volume": 2387500.0
-    },
-    {
-      "symbol": "AMMS.JK",
-      "date": "2025-11-28",
-      "open": 484.0,
-      "high": 484.0,
-      "low": 484.0,
-      "close": 484.0,
-      "volume": 4417500.0
-    },
-    {
-      "symbol": "AMMS.JK",
       "date": "2025-12-01",
       "open": 486.0,
       "high": 486.0,
@@ -84234,6 +84216,24 @@
       "low": 85.0,
       "close": 89.0,
       "volume": 407700.0
+    },
+    {
+      "symbol": "AMMS.JK",
+      "date": "2026-11-27",
+      "open": 97.0,
+      "high": 97.0,
+      "low": 87.0,
+      "close": 92.0,
+      "volume": 116500.0
+    },
+    {
+      "symbol": "AMMS.JK",
+      "date": "2026-11-30",
+      "open": 92.0,
+      "high": 101.0,
+      "low": 83.0,
+      "close": 101.0,
+      "volume": 6593400.0
     }
   ],
   "AMOR.JK": [
@@ -108021,24 +108021,6 @@
   "AREA.JK": [
     {
       "symbol": "AREA.JK",
-      "date": "2025-11-27",
-      "open": 535.0,
-      "high": 540.0,
-      "low": 525.0,
-      "close": 525.0,
-      "volume": 1444800.0
-    },
-    {
-      "symbol": "AREA.JK",
-      "date": "2025-11-28",
-      "open": 525.0,
-      "high": 535.0,
-      "low": 525.0,
-      "close": 535.0,
-      "volume": 4095900.0
-    },
-    {
-      "symbol": "AREA.JK",
       "date": "2025-12-01",
       "open": 545.0,
       "high": 545.0,
@@ -110169,6 +110151,24 @@
       "low": 222.0,
       "close": 222.0,
       "volume": 495100.0
+    },
+    {
+      "symbol": "AREA.JK",
+      "date": "2026-11-27",
+      "open": 210.0,
+      "high": 262.0,
+      "low": 208.0,
+      "close": 218.0,
+      "volume": 14798100.0
+    },
+    {
+      "symbol": "AREA.JK",
+      "date": "2026-11-30",
+      "open": 228.0,
+      "high": 230.0,
+      "low": 212.0,
+      "close": 214.0,
+      "volume": 1545700.0
     }
   ],
   "ARGO.JK": [
@@ -149063,24 +149063,6 @@
   "ASPR.JK": [
     {
       "symbol": "ASPR.JK",
-      "date": "2025-11-27",
-      "open": 99.0,
-      "high": 100.0,
-      "low": 99.0,
-      "close": 99.0,
-      "volume": 1629100.0
-    },
-    {
-      "symbol": "ASPR.JK",
-      "date": "2025-11-28",
-      "open": 100.0,
-      "high": 100.0,
-      "low": 97.0,
-      "close": 97.0,
-      "volume": 1782300.0
-    },
-    {
-      "symbol": "ASPR.JK",
       "date": "2025-12-01",
       "open": 98.0,
       "high": 98.0,
@@ -151211,6 +151193,24 @@
       "low": 181.0,
       "close": 194.0,
       "volume": 11404600.0
+    },
+    {
+      "symbol": "ASPR.JK",
+      "date": "2026-11-27",
+      "open": 195.0,
+      "high": 206.0,
+      "low": 191.0,
+      "close": 206.0,
+      "volume": 12425600.0
+    },
+    {
+      "symbol": "ASPR.JK",
+      "date": "2026-11-30",
+      "open": 210.0,
+      "high": 216.0,
+      "low": 206.0,
+      "close": 216.0,
+      "volume": 15150900.0
     }
   ],
   "ASRI.JK": [
@@ -168512,24 +168512,6 @@
   "AWAN.JK": [
     {
       "symbol": "AWAN.JK",
-      "date": "2025-11-27",
-      "open": 224.0,
-      "high": 224.0,
-      "low": 220.0,
-      "close": 220.0,
-      "volume": 1016800.0
-    },
-    {
-      "symbol": "AWAN.JK",
-      "date": "2025-11-28",
-      "open": 222.0,
-      "high": 222.0,
-      "low": 216.0,
-      "close": 218.0,
-      "volume": 953400.0
-    },
-    {
-      "symbol": "AWAN.JK",
       "date": "2025-12-01",
       "open": 220.0,
       "high": 228.0,
@@ -170660,27 +170642,27 @@
       "low": 141.0,
       "close": 145.0,
       "volume": 348000.0
+    },
+    {
+      "symbol": "AWAN.JK",
+      "date": "2026-11-27",
+      "open": 145.0,
+      "high": 145.0,
+      "low": 142.0,
+      "close": 145.0,
+      "volume": 205500.0
+    },
+    {
+      "symbol": "AWAN.JK",
+      "date": "2026-11-30",
+      "open": 145.0,
+      "high": 153.0,
+      "low": 143.0,
+      "close": 153.0,
+      "volume": 561800.0
     }
   ],
   "AXIO.JK": [
-    {
-      "symbol": "AXIO.JK",
-      "date": "2025-11-27",
-      "open": 132.0,
-      "high": 133.0,
-      "low": 130.0,
-      "close": 132.0,
-      "volume": 1574300.0
-    },
-    {
-      "symbol": "AXIO.JK",
-      "date": "2025-11-28",
-      "open": 133.0,
-      "high": 133.0,
-      "low": 128.0,
-      "close": 132.0,
-      "volume": 1202000.0
-    },
     {
       "symbol": "AXIO.JK",
       "date": "2025-12-01",
@@ -172813,6 +172795,24 @@
       "low": 144.0,
       "close": 147.0,
       "volume": 3474500.0
+    },
+    {
+      "symbol": "AXIO.JK",
+      "date": "2026-11-27",
+      "open": 147.0,
+      "high": 152.0,
+      "low": 145.0,
+      "close": 150.0,
+      "volume": 981300.0
+    },
+    {
+      "symbol": "AXIO.JK",
+      "date": "2026-11-30",
+      "open": 152.0,
+      "high": 157.0,
+      "low": 147.0,
+      "close": 153.0,
+      "volume": 1814700.0
     }
   ],
   "AYAM.JK": [
@@ -179304,24 +179304,6 @@
   "BABY.JK": [
     {
       "symbol": "BABY.JK",
-      "date": "2025-11-27",
-      "open": 296.0,
-      "high": 306.0,
-      "low": 292.0,
-      "close": 300.0,
-      "volume": 7308300.0
-    },
-    {
-      "symbol": "BABY.JK",
-      "date": "2025-11-28",
-      "open": 304.0,
-      "high": 304.0,
-      "low": 292.0,
-      "close": 294.0,
-      "volume": 4333900.0
-    },
-    {
-      "symbol": "BABY.JK",
       "date": "2025-12-01",
       "open": 292.0,
       "high": 292.0,
@@ -181452,6 +181434,24 @@
       "low": 165.0,
       "close": 167.0,
       "volume": 125200.0
+    },
+    {
+      "symbol": "BABY.JK",
+      "date": "2026-11-27",
+      "open": 167.0,
+      "high": 167.0,
+      "low": 164.0,
+      "close": 166.0,
+      "volume": 89000.0
+    },
+    {
+      "symbol": "BABY.JK",
+      "date": "2026-11-30",
+      "open": 164.0,
+      "high": 166.0,
+      "low": 163.0,
+      "close": 165.0,
+      "volume": 98500.0
     }
   ],
   "BACA.JK": [
@@ -184395,24 +184395,6 @@
   "BAIK.JK": [
     {
       "symbol": "BAIK.JK",
-      "date": "2025-11-27",
-      "open": 101.0,
-      "high": 102.0,
-      "low": 101.0,
-      "close": 101.0,
-      "volume": 987400.0
-    },
-    {
-      "symbol": "BAIK.JK",
-      "date": "2025-11-28",
-      "open": 101.0,
-      "high": 103.0,
-      "low": 101.0,
-      "close": 102.0,
-      "volume": 1596900.0
-    },
-    {
-      "symbol": "BAIK.JK",
       "date": "2025-12-01",
       "open": 102.0,
       "high": 104.0,
@@ -186543,6 +186525,24 @@
       "low": 180.0,
       "close": 183.0,
       "volume": 690200.0
+    },
+    {
+      "symbol": "BAIK.JK",
+      "date": "2026-11-27",
+      "open": 183.0,
+      "high": 184.0,
+      "low": 179.0,
+      "close": 182.0,
+      "volume": 378300.0
+    },
+    {
+      "symbol": "BAIK.JK",
+      "date": "2026-11-30",
+      "open": 182.0,
+      "high": 184.0,
+      "low": 178.0,
+      "close": 181.0,
+      "volume": 800000.0
     }
   ],
   "BAJA.JK": [
@@ -199502,24 +199502,6 @@
   "BATR.JK": [
     {
       "symbol": "BATR.JK",
-      "date": "2025-11-27",
-      "open": 109.0,
-      "high": 113.0,
-      "low": 107.0,
-      "close": 108.0,
-      "volume": 3014100.0
-    },
-    {
-      "symbol": "BATR.JK",
-      "date": "2025-11-28",
-      "open": 109.0,
-      "high": 113.0,
-      "low": 107.0,
-      "close": 109.0,
-      "volume": 2321300.0
-    },
-    {
-      "symbol": "BATR.JK",
       "date": "2025-12-01",
       "open": 110.0,
       "high": 112.0,
@@ -201650,27 +201632,27 @@
       "low": 90.0,
       "close": 91.0,
       "volume": 278200.0
+    },
+    {
+      "symbol": "BATR.JK",
+      "date": "2026-11-27",
+      "open": 90.0,
+      "high": 95.0,
+      "low": 88.0,
+      "close": 94.0,
+      "volume": 2675100.0
+    },
+    {
+      "symbol": "BATR.JK",
+      "date": "2026-11-30",
+      "open": 93.0,
+      "high": 96.0,
+      "low": 92.0,
+      "close": 95.0,
+      "volume": 2537400.0
     }
   ],
   "BAUT.JK": [
-    {
-      "symbol": "BAUT.JK",
-      "date": "2025-11-27",
-      "open": 38.0,
-      "high": 39.0,
-      "low": 38.0,
-      "close": 39.0,
-      "volume": 812000.0
-    },
-    {
-      "symbol": "BAUT.JK",
-      "date": "2025-11-28",
-      "open": 39.0,
-      "high": 39.0,
-      "low": 38.0,
-      "close": 39.0,
-      "volume": 3101100.0
-    },
     {
       "symbol": "BAUT.JK",
       "date": "2025-12-01",
@@ -203803,6 +203785,24 @@
       "low": 23.0,
       "close": 24.0,
       "volume": 54165600.0
+    },
+    {
+      "symbol": "BAUT.JK",
+      "date": "2026-11-27",
+      "open": 24.0,
+      "high": 26.0,
+      "low": 23.0,
+      "close": 24.0,
+      "volume": 28234400.0
+    },
+    {
+      "symbol": "BAUT.JK",
+      "date": "2026-11-30",
+      "open": 24.0,
+      "high": 25.0,
+      "low": 23.0,
+      "close": 24.0,
+      "volume": 5044000.0
     }
   ],
   "BAYU.JK": [
@@ -247021,24 +247021,6 @@
   "BEER.JK": [
     {
       "symbol": "BEER.JK",
-      "date": "2025-11-27",
-      "open": 197.0,
-      "high": 199.0,
-      "low": 190.0,
-      "close": 193.0,
-      "volume": 1905700.0
-    },
-    {
-      "symbol": "BEER.JK",
-      "date": "2025-11-28",
-      "open": 191.0,
-      "high": 200.0,
-      "low": 191.0,
-      "close": 200.0,
-      "volume": 2776000.0
-    },
-    {
-      "symbol": "BEER.JK",
       "date": "2025-12-01",
       "open": 210.0,
       "high": 210.0,
@@ -249169,6 +249151,24 @@
       "low": 46.0,
       "close": 47.0,
       "volume": 7251200.0
+    },
+    {
+      "symbol": "BEER.JK",
+      "date": "2026-11-27",
+      "open": 47.0,
+      "high": 48.0,
+      "low": 46.0,
+      "close": 48.0,
+      "volume": 3547300.0
+    },
+    {
+      "symbol": "BEER.JK",
+      "date": "2026-11-30",
+      "open": 47.0,
+      "high": 49.0,
+      "low": 46.0,
+      "close": 46.0,
+      "volume": 4468200.0
     }
   ],
   "BEKS.JK": [
@@ -311836,24 +311836,6 @@
   "BMBL.JK": [
     {
       "symbol": "BMBL.JK",
-      "date": "2025-11-27",
-      "open": 77.0,
-      "high": 84.0,
-      "low": 77.0,
-      "close": 84.0,
-      "volume": 55273700.0
-    },
-    {
-      "symbol": "BMBL.JK",
-      "date": "2025-11-28",
-      "open": 84.0,
-      "high": 90.0,
-      "low": 76.0,
-      "close": 76.0,
-      "volume": 55529600.0
-    },
-    {
-      "symbol": "BMBL.JK",
       "date": "2025-12-01",
       "open": 69.0,
       "high": 83.0,
@@ -313984,6 +313966,24 @@
       "low": 23.0,
       "close": 25.0,
       "volume": 9932800.0
+    },
+    {
+      "symbol": "BMBL.JK",
+      "date": "2026-11-27",
+      "open": 26.0,
+      "high": 27.0,
+      "low": 25.0,
+      "close": 27.0,
+      "volume": 21335100.0
+    },
+    {
+      "symbol": "BMBL.JK",
+      "date": "2026-11-30",
+      "open": 29.0,
+      "high": 29.0,
+      "low": 28.0,
+      "close": 29.0,
+      "volume": 44026400.0
     }
   ],
   "BMHS.JK": [
@@ -333447,24 +333447,6 @@
   "BOAT.JK": [
     {
       "symbol": "BOAT.JK",
-      "date": "2025-11-27",
-      "open": 132.0,
-      "high": 134.0,
-      "low": 127.0,
-      "close": 129.0,
-      "volume": 4825200.0
-    },
-    {
-      "symbol": "BOAT.JK",
-      "date": "2025-11-28",
-      "open": 133.0,
-      "high": 133.0,
-      "low": 125.0,
-      "close": 128.0,
-      "volume": 7025500.0
-    },
-    {
-      "symbol": "BOAT.JK",
       "date": "2025-12-01",
       "open": 128.0,
       "high": 155.0,
@@ -335595,6 +335577,24 @@
       "low": 100.0,
       "close": 102.0,
       "volume": 693500.0
+    },
+    {
+      "symbol": "BOAT.JK",
+      "date": "2026-11-27",
+      "open": 104.0,
+      "high": 105.0,
+      "low": 102.0,
+      "close": 103.0,
+      "volume": 1112600.0
+    },
+    {
+      "symbol": "BOAT.JK",
+      "date": "2026-11-30",
+      "open": 103.0,
+      "high": 105.0,
+      "low": 101.0,
+      "close": 103.0,
+      "volume": 676500.0
     }
   ],
   "BOBA.JK": [
@@ -364491,24 +364491,6 @@
   "BRRC.JK": [
     {
       "symbol": "BRRC.JK",
-      "date": "2025-11-27",
-      "open": 144.0,
-      "high": 147.0,
-      "low": 142.0,
-      "close": 145.0,
-      "volume": 15178400.0
-    },
-    {
-      "symbol": "BRRC.JK",
-      "date": "2025-11-28",
-      "open": 145.0,
-      "high": 146.0,
-      "low": 139.0,
-      "close": 140.0,
-      "volume": 22152100.0
-    },
-    {
-      "symbol": "BRRC.JK",
       "date": "2025-12-01",
       "open": 139.0,
       "high": 140.0,
@@ -366639,6 +366621,24 @@
       "low": 44.0,
       "close": 44.0,
       "volume": 19349000.0
+    },
+    {
+      "symbol": "BRRC.JK",
+      "date": "2026-11-27",
+      "open": 44.0,
+      "high": 45.0,
+      "low": 42.0,
+      "close": 44.0,
+      "volume": 6877500.0
+    },
+    {
+      "symbol": "BRRC.JK",
+      "date": "2026-11-30",
+      "open": 44.0,
+      "high": 45.0,
+      "low": 42.0,
+      "close": 43.0,
+      "volume": 8344800.0
     }
   ],
   "BSBK.JK": [
@@ -429324,24 +429324,6 @@
   "CBPE.JK": [
     {
       "symbol": "CBPE.JK",
-      "date": "2025-11-27",
-      "open": 322.0,
-      "high": 330.0,
-      "low": 304.0,
-      "close": 326.0,
-      "volume": 499600.0
-    },
-    {
-      "symbol": "CBPE.JK",
-      "date": "2025-11-28",
-      "open": 326.0,
-      "high": 398.0,
-      "low": 312.0,
-      "close": 344.0,
-      "volume": 11026500.0
-    },
-    {
-      "symbol": "CBPE.JK",
       "date": "2025-12-01",
       "open": 344.0,
       "high": 344.0,
@@ -431472,6 +431454,24 @@
       "low": 350.0,
       "close": 362.0,
       "volume": 47200.0
+    },
+    {
+      "symbol": "CBPE.JK",
+      "date": "2026-11-27",
+      "open": 374.0,
+      "high": 374.0,
+      "low": 348.0,
+      "close": 362.0,
+      "volume": 15300.0
+    },
+    {
+      "symbol": "CBPE.JK",
+      "date": "2026-11-30",
+      "open": 362.0,
+      "high": 362.0,
+      "low": 342.0,
+      "close": 360.0,
+      "volume": 17400.0
     }
   ],
   "CBRE.JK": [
@@ -448773,24 +448773,6 @@
   "CHEK.JK": [
     {
       "symbol": "CHEK.JK",
-      "date": "2025-11-27",
-      "open": 184.0,
-      "high": 186.0,
-      "low": 182.0,
-      "close": 184.0,
-      "volume": 7004200.0
-    },
-    {
-      "symbol": "CHEK.JK",
-      "date": "2025-11-28",
-      "open": 184.0,
-      "high": 186.0,
-      "low": 182.0,
-      "close": 185.0,
-      "volume": 4548900.0
-    },
-    {
-      "symbol": "CHEK.JK",
       "date": "2025-12-01",
       "open": 185.0,
       "high": 185.0,
@@ -450921,27 +450903,27 @@
       "low": 106.0,
       "close": 107.0,
       "volume": 441500.0
+    },
+    {
+      "symbol": "CHEK.JK",
+      "date": "2026-11-27",
+      "open": 108.0,
+      "high": 108.0,
+      "low": 105.0,
+      "close": 107.0,
+      "volume": 95800.0
+    },
+    {
+      "symbol": "CHEK.JK",
+      "date": "2026-11-30",
+      "open": 108.0,
+      "high": 108.0,
+      "low": 107.0,
+      "close": 108.0,
+      "volume": 496300.0
     }
   ],
   "CHEM.JK": [
-    {
-      "symbol": "CHEM.JK",
-      "date": "2025-11-27",
-      "open": 106.0,
-      "high": 108.0,
-      "low": 105.0,
-      "close": 105.0,
-      "volume": 7527400.0
-    },
-    {
-      "symbol": "CHEM.JK",
-      "date": "2025-11-28",
-      "open": 106.0,
-      "high": 112.0,
-      "low": 106.0,
-      "close": 109.0,
-      "volume": 13813200.0
-    },
     {
       "symbol": "CHEM.JK",
       "date": "2025-12-01",
@@ -453074,6 +453056,24 @@
       "low": 48.0,
       "close": 48.0,
       "volume": 1046700.0
+    },
+    {
+      "symbol": "CHEM.JK",
+      "date": "2026-11-27",
+      "open": 49.0,
+      "high": 49.0,
+      "low": 47.0,
+      "close": 49.0,
+      "volume": 1140500.0
+    },
+    {
+      "symbol": "CHEM.JK",
+      "date": "2026-11-30",
+      "open": 49.0,
+      "high": 49.0,
+      "low": 48.0,
+      "close": 49.0,
+      "volume": 1271800.0
     }
   ],
   "CHIP.JK": [
@@ -481167,24 +481167,6 @@
   "COAL.JK": [
     {
       "symbol": "COAL.JK",
-      "date": "2025-11-27",
-      "open": 67.0,
-      "high": 67.0,
-      "low": 66.0,
-      "close": 67.0,
-      "volume": 36494200.0
-    },
-    {
-      "symbol": "COAL.JK",
-      "date": "2025-11-28",
-      "open": 72.0,
-      "high": 90.0,
-      "low": 61.0,
-      "close": 83.0,
-      "volume": 2087365100.0
-    },
-    {
-      "symbol": "COAL.JK",
       "date": "2025-12-01",
       "open": 85.0,
       "high": 112.0,
@@ -483310,6 +483292,24 @@
     {
       "symbol": "COAL.JK",
       "date": "2026-11-26",
+      "open": 31.0,
+      "high": 31.0,
+      "low": 31.0,
+      "close": 31.0,
+      "volume": 0.0
+    },
+    {
+      "symbol": "COAL.JK",
+      "date": "2026-11-27",
+      "open": 31.0,
+      "high": 31.0,
+      "low": 31.0,
+      "close": 31.0,
+      "volume": 0.0
+    },
+    {
+      "symbol": "COAL.JK",
+      "date": "2026-11-30",
       "open": 31.0,
       "high": 31.0,
       "low": 31.0,
@@ -491968,24 +491968,6 @@
   "CRAB.JK": [
     {
       "symbol": "CRAB.JK",
-      "date": "2025-11-27",
-      "open": 282.0,
-      "high": 284.0,
-      "low": 276.0,
-      "close": 278.0,
-      "volume": 3483600.0
-    },
-    {
-      "symbol": "CRAB.JK",
-      "date": "2025-11-28",
-      "open": 278.0,
-      "high": 282.0,
-      "low": 278.0,
-      "close": 280.0,
-      "volume": 2926700.0
-    },
-    {
-      "symbol": "CRAB.JK",
       "date": "2025-12-01",
       "open": 280.0,
       "high": 282.0,
@@ -494116,27 +494098,27 @@
       "low": 197.0,
       "close": 197.0,
       "volume": 900.0
+    },
+    {
+      "symbol": "CRAB.JK",
+      "date": "2026-11-27",
+      "open": 198.0,
+      "high": 198.0,
+      "low": 197.0,
+      "close": 197.0,
+      "volume": 12500.0
+    },
+    {
+      "symbol": "CRAB.JK",
+      "date": "2026-11-30",
+      "open": 200.0,
+      "high": 204.0,
+      "low": 200.0,
+      "close": 202.0,
+      "volume": 42200.0
     }
   ],
   "CRSN.JK": [
-    {
-      "symbol": "CRSN.JK",
-      "date": "2025-11-27",
-      "open": 173.0,
-      "high": 198.0,
-      "low": 148.0,
-      "close": 148.0,
-      "volume": 108875800.0
-    },
-    {
-      "symbol": "CRSN.JK",
-      "date": "2025-11-28",
-      "open": 140.0,
-      "high": 142.0,
-      "low": 134.0,
-      "close": 135.0,
-      "volume": 10306600.0
-    },
     {
       "symbol": "CRSN.JK",
       "date": "2025-12-01",
@@ -496269,6 +496251,24 @@
       "low": 101.0,
       "close": 102.0,
       "volume": 220100.0
+    },
+    {
+      "symbol": "CRSN.JK",
+      "date": "2026-11-27",
+      "open": 102.0,
+      "high": 103.0,
+      "low": 100.0,
+      "close": 101.0,
+      "volume": 43200.0
+    },
+    {
+      "symbol": "CRSN.JK",
+      "date": "2026-11-30",
+      "open": 101.0,
+      "high": 105.0,
+      "low": 100.0,
+      "close": 103.0,
+      "volume": 142800.0
     }
   ],
   "CSAP.JK": [
@@ -535966,24 +535966,6 @@
   "DEWI.JK": [
     {
       "symbol": "DEWI.JK",
-      "date": "2025-11-27",
-      "open": 142.0,
-      "high": 143.0,
-      "low": 138.0,
-      "close": 143.0,
-      "volume": 32167700.0
-    },
-    {
-      "symbol": "DEWI.JK",
-      "date": "2025-11-28",
-      "open": 143.0,
-      "high": 155.0,
-      "low": 141.0,
-      "close": 153.0,
-      "volume": 55930000.0
-    },
-    {
-      "symbol": "DEWI.JK",
       "date": "2025-12-01",
       "open": 154.0,
       "high": 162.0,
@@ -538114,6 +538096,24 @@
       "low": 244.0,
       "close": 248.0,
       "volume": 8642200.0
+    },
+    {
+      "symbol": "DEWI.JK",
+      "date": "2026-11-27",
+      "open": 248.0,
+      "high": 248.0,
+      "low": 240.0,
+      "close": 246.0,
+      "volume": 20560700.0
+    },
+    {
+      "symbol": "DEWI.JK",
+      "date": "2026-11-30",
+      "open": 246.0,
+      "high": 248.0,
+      "low": 242.0,
+      "close": 248.0,
+      "volume": 9944900.0
     }
   ],
   "DFAM.JK": [
@@ -555406,24 +555406,6 @@
   "DKHH.JK": [
     {
       "symbol": "DKHH.JK",
-      "date": "2025-11-27",
-      "open": 86.0,
-      "high": 88.0,
-      "low": 85.0,
-      "close": 86.0,
-      "volume": 6692700.0
-    },
-    {
-      "symbol": "DKHH.JK",
-      "date": "2025-11-28",
-      "open": 86.0,
-      "high": 87.0,
-      "low": 84.0,
-      "close": 84.0,
-      "volume": 6022800.0
-    },
-    {
-      "symbol": "DKHH.JK",
       "date": "2025-12-01",
       "open": 84.0,
       "high": 85.0,
@@ -557554,6 +557536,24 @@
       "low": 85.0,
       "close": 86.0,
       "volume": 5727300.0
+    },
+    {
+      "symbol": "DKHH.JK",
+      "date": "2026-11-27",
+      "open": 87.0,
+      "high": 108.0,
+      "low": 86.0,
+      "close": 98.0,
+      "volume": 108323200.0
+    },
+    {
+      "symbol": "DKHH.JK",
+      "date": "2026-11-30",
+      "open": 98.0,
+      "high": 112.0,
+      "low": 97.0,
+      "close": 107.0,
+      "volume": 97981600.0
     }
   ],
   "DLTA.JK": [
@@ -574855,24 +574855,6 @@
   "DOSS.JK": [
     {
       "symbol": "DOSS.JK",
-      "date": "2025-11-27",
-      "open": 171.0,
-      "high": 175.0,
-      "low": 168.0,
-      "close": 170.0,
-      "volume": 1941800.0
-    },
-    {
-      "symbol": "DOSS.JK",
-      "date": "2025-11-28",
-      "open": 172.0,
-      "high": 190.0,
-      "low": 171.0,
-      "close": 181.0,
-      "volume": 13957000.0
-    },
-    {
-      "symbol": "DOSS.JK",
       "date": "2025-12-01",
       "open": 183.0,
       "high": 204.0,
@@ -577003,6 +576985,24 @@
       "low": 135.0,
       "close": 137.0,
       "volume": 262300.0
+    },
+    {
+      "symbol": "DOSS.JK",
+      "date": "2026-11-27",
+      "open": 137.0,
+      "high": 139.0,
+      "low": 132.0,
+      "close": 133.0,
+      "volume": 513500.0
+    },
+    {
+      "symbol": "DOSS.JK",
+      "date": "2026-11-30",
+      "open": 135.0,
+      "high": 140.0,
+      "low": 135.0,
+      "close": 138.0,
+      "volume": 464300.0
     }
   ],
   "DPNS.JK": [
@@ -607258,24 +607258,6 @@
   "ELIT.JK": [
     {
       "symbol": "ELIT.JK",
-      "date": "2025-11-27",
-      "open": 182.0,
-      "high": 184.0,
-      "low": 181.0,
-      "close": 181.0,
-      "volume": 5265700.0
-    },
-    {
-      "symbol": "ELIT.JK",
-      "date": "2025-11-28",
-      "open": 181.0,
-      "high": 183.0,
-      "low": 179.0,
-      "close": 180.0,
-      "volume": 8123500.0
-    },
-    {
-      "symbol": "ELIT.JK",
       "date": "2025-12-01",
       "open": 180.0,
       "high": 180.0,
@@ -609406,6 +609388,24 @@
       "low": 187.0,
       "close": 194.0,
       "volume": 2245400.0
+    },
+    {
+      "symbol": "ELIT.JK",
+      "date": "2026-11-27",
+      "open": 198.0,
+      "high": 204.0,
+      "low": 195.0,
+      "close": 199.0,
+      "volume": 1627500.0
+    },
+    {
+      "symbol": "ELIT.JK",
+      "date": "2026-11-30",
+      "open": 200.0,
+      "high": 202.0,
+      "low": 196.0,
+      "close": 199.0,
+      "volume": 985400.0
     }
   ],
   "ELPI.JK": [
@@ -621118,6 +621118,24 @@
       "low": 386.0,
       "close": 400.0,
       "volume": 1232600.0
+    },
+    {
+      "symbol": "EMMI.JK",
+      "date": "2026-11-27",
+      "open": 398.0,
+      "high": 400.0,
+      "low": 392.0,
+      "close": 396.0,
+      "volume": 366500.0
+    },
+    {
+      "symbol": "EMMI.JK",
+      "date": "2026-11-30",
+      "open": 394.0,
+      "high": 404.0,
+      "low": 390.0,
+      "close": 400.0,
+      "volume": 911300.0
     }
   ],
   "EMTK.JK": [
@@ -690957,24 +690975,6 @@
   "FWCT.JK": [
     {
       "symbol": "FWCT.JK",
-      "date": "2025-11-27",
-      "open": 146.0,
-      "high": 146.0,
-      "low": 143.0,
-      "close": 145.0,
-      "volume": 3064600.0
-    },
-    {
-      "symbol": "FWCT.JK",
-      "date": "2025-11-28",
-      "open": 144.0,
-      "high": 145.0,
-      "low": 143.0,
-      "close": 144.0,
-      "volume": 4317600.0
-    },
-    {
-      "symbol": "FWCT.JK",
       "date": "2025-12-01",
       "open": 144.0,
       "high": 144.0,
@@ -693105,6 +693105,24 @@
       "low": 71.0,
       "close": 72.0,
       "volume": 7103400.0
+    },
+    {
+      "symbol": "FWCT.JK",
+      "date": "2026-11-27",
+      "open": 73.0,
+      "high": 73.0,
+      "low": 72.0,
+      "close": 72.0,
+      "volume": 647900.0
+    },
+    {
+      "symbol": "FWCT.JK",
+      "date": "2026-11-30",
+      "open": 72.0,
+      "high": 77.0,
+      "low": 72.0,
+      "close": 73.0,
+      "volume": 6360700.0
     }
   ],
   "GDST.JK": [
@@ -736341,24 +736359,6 @@
   "GRPH.JK": [
     {
       "symbol": "GRPH.JK",
-      "date": "2025-11-27",
-      "open": 66.0,
-      "high": 67.0,
-      "low": 64.0,
-      "close": 65.0,
-      "volume": 8029100.0
-    },
-    {
-      "symbol": "GRPH.JK",
-      "date": "2025-11-28",
-      "open": 65.0,
-      "high": 65.0,
-      "low": 63.0,
-      "close": 65.0,
-      "volume": 9386900.0
-    },
-    {
-      "symbol": "GRPH.JK",
       "date": "2025-12-01",
       "open": 65.0,
       "high": 67.0,
@@ -738489,27 +738489,27 @@
       "low": 90.0,
       "close": 90.0,
       "volume": 14400700.0
+    },
+    {
+      "symbol": "GRPH.JK",
+      "date": "2026-11-27",
+      "open": 92.0,
+      "high": 93.0,
+      "low": 90.0,
+      "close": 90.0,
+      "volume": 3007900.0
+    },
+    {
+      "symbol": "GRPH.JK",
+      "date": "2026-11-30",
+      "open": 96.0,
+      "high": 97.0,
+      "low": 91.0,
+      "close": 93.0,
+      "volume": 7546400.0
     }
   ],
   "GRPM.JK": [
-    {
-      "symbol": "GRPM.JK",
-      "date": "2025-11-27",
-      "open": 61.0,
-      "high": 62.0,
-      "low": 59.0,
-      "close": 60.0,
-      "volume": 3443600.0
-    },
-    {
-      "symbol": "GRPM.JK",
-      "date": "2025-11-28",
-      "open": 60.0,
-      "high": 62.0,
-      "low": 59.0,
-      "close": 59.0,
-      "volume": 1007800.0
-    },
     {
       "symbol": "GRPM.JK",
       "date": "2025-12-01",
@@ -740642,6 +740642,24 @@
       "low": 87.0,
       "close": 90.0,
       "volume": 3857100.0
+    },
+    {
+      "symbol": "GRPM.JK",
+      "date": "2026-11-27",
+      "open": 88.0,
+      "high": 92.0,
+      "low": 84.0,
+      "close": 88.0,
+      "volume": 6628700.0
+    },
+    {
+      "symbol": "GRPM.JK",
+      "date": "2026-11-30",
+      "open": 86.0,
+      "high": 90.0,
+      "low": 86.0,
+      "close": 90.0,
+      "volume": 4054100.0
     }
   ],
   "GSMF.JK": [
@@ -744971,24 +744989,6 @@
   "GTRA.JK": [
     {
       "symbol": "GTRA.JK",
-      "date": "2025-11-27",
-      "open": 320.0,
-      "high": 332.0,
-      "low": 302.0,
-      "close": 322.0,
-      "volume": 4009200.0
-    },
-    {
-      "symbol": "GTRA.JK",
-      "date": "2025-11-28",
-      "open": 320.0,
-      "high": 328.0,
-      "low": 308.0,
-      "close": 324.0,
-      "volume": 2281600.0
-    },
-    {
-      "symbol": "GTRA.JK",
       "date": "2025-12-01",
       "open": 324.0,
       "high": 324.0,
@@ -747119,6 +747119,24 @@
       "low": 238.0,
       "close": 244.0,
       "volume": 329100.0
+    },
+    {
+      "symbol": "GTRA.JK",
+      "date": "2026-11-27",
+      "open": 246.0,
+      "high": 248.0,
+      "low": 240.0,
+      "close": 244.0,
+      "volume": 133700.0
+    },
+    {
+      "symbol": "GTRA.JK",
+      "date": "2026-11-30",
+      "open": 256.0,
+      "high": 256.0,
+      "low": 246.0,
+      "close": 254.0,
+      "volume": 356100.0
     }
   ],
   "GTSI.JK": [
@@ -749286,24 +749304,6 @@
   "GULA.JK": [
     {
       "symbol": "GULA.JK",
-      "date": "2025-11-27",
-      "open": 332.0,
-      "high": 336.0,
-      "low": 328.0,
-      "close": 330.0,
-      "volume": 987500.0
-    },
-    {
-      "symbol": "GULA.JK",
-      "date": "2025-11-28",
-      "open": 330.0,
-      "high": 336.0,
-      "low": 320.0,
-      "close": 320.0,
-      "volume": 1610100.0
-    },
-    {
-      "symbol": "GULA.JK",
       "date": "2025-12-01",
       "open": 322.0,
       "high": 330.0,
@@ -751434,27 +751434,27 @@
       "low": 730.0,
       "close": 770.0,
       "volume": 25663200.0
+    },
+    {
+      "symbol": "GULA.JK",
+      "date": "2026-11-27",
+      "open": 770.0,
+      "high": 780.0,
+      "low": 760.0,
+      "close": 770.0,
+      "volume": 25902500.0
+    },
+    {
+      "symbol": "GULA.JK",
+      "date": "2026-11-30",
+      "open": 770.0,
+      "high": 780.0,
+      "low": 755.0,
+      "close": 780.0,
+      "volume": 22147700.0
     }
   ],
   "GUNA.JK": [
-    {
-      "symbol": "GUNA.JK",
-      "date": "2025-11-27",
-      "open": 290.0,
-      "high": 290.0,
-      "low": 280.0,
-      "close": 280.0,
-      "volume": 642300.0
-    },
-    {
-      "symbol": "GUNA.JK",
-      "date": "2025-11-28",
-      "open": 280.0,
-      "high": 282.0,
-      "low": 278.0,
-      "close": 280.0,
-      "volume": 411200.0
-    },
     {
       "symbol": "GUNA.JK",
       "date": "2025-12-01",
@@ -753587,6 +753587,24 @@
       "low": 208.0,
       "close": 214.0,
       "volume": 22900.0
+    },
+    {
+      "symbol": "GUNA.JK",
+      "date": "2026-11-27",
+      "open": 214.0,
+      "high": 214.0,
+      "low": 210.0,
+      "close": 212.0,
+      "volume": 6700.0
+    },
+    {
+      "symbol": "GUNA.JK",
+      "date": "2026-11-30",
+      "open": 214.0,
+      "high": 214.0,
+      "low": 210.0,
+      "close": 212.0,
+      "volume": 29200.0
     }
   ],
   "GWSA.JK": [
@@ -762240,24 +762258,6 @@
   "HAJJ.JK": [
     {
       "symbol": "HAJJ.JK",
-      "date": "2025-11-27",
-      "open": 116.0,
-      "high": 117.0,
-      "low": 115.0,
-      "close": 116.0,
-      "volume": 11395000.0
-    },
-    {
-      "symbol": "HAJJ.JK",
-      "date": "2025-11-28",
-      "open": 116.0,
-      "high": 122.0,
-      "low": 115.0,
-      "close": 121.0,
-      "volume": 17741800.0
-    },
-    {
-      "symbol": "HAJJ.JK",
       "date": "2025-12-01",
       "open": 125.0,
       "high": 130.0,
@@ -764388,27 +764388,27 @@
       "low": 86.0,
       "close": 86.0,
       "volume": 226200.0
+    },
+    {
+      "symbol": "HAJJ.JK",
+      "date": "2026-11-27",
+      "open": 86.0,
+      "high": 89.0,
+      "low": 86.0,
+      "close": 87.0,
+      "volume": 277800.0
+    },
+    {
+      "symbol": "HAJJ.JK",
+      "date": "2026-11-30",
+      "open": 87.0,
+      "high": 95.0,
+      "low": 87.0,
+      "close": 95.0,
+      "volume": 1999600.0
     }
   ],
   "HALO.JK": [
-    {
-      "symbol": "HALO.JK",
-      "date": "2025-11-27",
-      "open": 103.0,
-      "high": 109.0,
-      "low": 101.0,
-      "close": 108.0,
-      "volume": 613972900.0
-    },
-    {
-      "symbol": "HALO.JK",
-      "date": "2025-11-28",
-      "open": 109.0,
-      "high": 113.0,
-      "low": 105.0,
-      "close": 105.0,
-      "volume": 714640000.0
-    },
     {
       "symbol": "HALO.JK",
       "date": "2025-12-01",
@@ -766541,6 +766541,24 @@
       "low": 48.0,
       "close": 49.0,
       "volume": 432000.0
+    },
+    {
+      "symbol": "HALO.JK",
+      "date": "2026-11-27",
+      "open": 49.0,
+      "high": 51.0,
+      "low": 48.0,
+      "close": 50.0,
+      "volume": 698000.0
+    },
+    {
+      "symbol": "HALO.JK",
+      "date": "2026-11-30",
+      "open": 50.0,
+      "high": 50.0,
+      "low": 48.0,
+      "close": 49.0,
+      "volume": 4074100.0
     }
   ],
   "HATM.JK": [
@@ -768708,24 +768726,6 @@
   "HBAT.JK": [
     {
       "symbol": "HBAT.JK",
-      "date": "2025-11-27",
-      "open": 282.0,
-      "high": 290.0,
-      "low": 270.0,
-      "close": 280.0,
-      "volume": 1406000.0
-    },
-    {
-      "symbol": "HBAT.JK",
-      "date": "2025-11-28",
-      "open": 282.0,
-      "high": 286.0,
-      "low": 270.0,
-      "close": 280.0,
-      "volume": 768200.0
-    },
-    {
-      "symbol": "HBAT.JK",
       "date": "2025-12-01",
       "open": 280.0,
       "high": 286.0,
@@ -770856,6 +770856,24 @@
       "low": 308.0,
       "close": 328.0,
       "volume": 10777200.0
+    },
+    {
+      "symbol": "HBAT.JK",
+      "date": "2026-11-27",
+      "open": 328.0,
+      "high": 342.0,
+      "low": 316.0,
+      "close": 332.0,
+      "volume": 5458500.0
+    },
+    {
+      "symbol": "HBAT.JK",
+      "date": "2026-11-30",
+      "open": 340.0,
+      "high": 340.0,
+      "low": 310.0,
+      "close": 316.0,
+      "volume": 3235900.0
     }
   ],
   "HDFA.JK": [
@@ -783833,24 +783851,6 @@
   "HGII.JK": [
     {
       "symbol": "HGII.JK",
-      "date": "2025-11-27",
-      "open": 163.0,
-      "high": 166.0,
-      "low": 161.0,
-      "close": 163.0,
-      "volume": 10904400.0
-    },
-    {
-      "symbol": "HGII.JK",
-      "date": "2025-11-28",
-      "open": 163.0,
-      "high": 163.0,
-      "low": 158.0,
-      "close": 159.0,
-      "volume": 7221300.0
-    },
-    {
-      "symbol": "HGII.JK",
       "date": "2025-12-01",
       "open": 159.0,
       "high": 159.0,
@@ -785981,6 +785981,24 @@
       "low": 128.0,
       "close": 131.0,
       "volume": 134300.0
+    },
+    {
+      "symbol": "HGII.JK",
+      "date": "2026-11-27",
+      "open": 131.0,
+      "high": 131.0,
+      "low": 128.0,
+      "close": 131.0,
+      "volume": 431000.0
+    },
+    {
+      "symbol": "HGII.JK",
+      "date": "2026-11-30",
+      "open": 129.0,
+      "high": 131.0,
+      "low": 128.0,
+      "close": 128.0,
+      "volume": 184800.0
     }
   ],
   "HILL.JK": [
@@ -807579,24 +807597,6 @@
   "HYGN.JK": [
     {
       "symbol": "HYGN.JK",
-      "date": "2025-11-27",
-      "open": 160.0,
-      "high": 160.0,
-      "low": 159.0,
-      "close": 160.0,
-      "volume": 331000.0
-    },
-    {
-      "symbol": "HYGN.JK",
-      "date": "2025-11-28",
-      "open": 160.0,
-      "high": 162.0,
-      "low": 159.0,
-      "close": 162.0,
-      "volume": 110300.0
-    },
-    {
-      "symbol": "HYGN.JK",
       "date": "2025-12-01",
       "open": 160.0,
       "high": 161.0,
@@ -809727,6 +809727,24 @@
       "low": 164.0,
       "close": 164.0,
       "volume": 1400600.0
+    },
+    {
+      "symbol": "HYGN.JK",
+      "date": "2026-11-27",
+      "open": 163.0,
+      "high": 171.0,
+      "low": 163.0,
+      "close": 165.0,
+      "volume": 1612000.0
+    },
+    {
+      "symbol": "HYGN.JK",
+      "date": "2026-11-30",
+      "open": 165.0,
+      "high": 170.0,
+      "low": 164.0,
+      "close": 170.0,
+      "volume": 1534800.0
     }
   ],
   "IATA.JK": [
@@ -839973,24 +839991,6 @@
   "IKPM.JK": [
     {
       "symbol": "IKPM.JK",
-      "date": "2025-11-27",
-      "open": 238.0,
-      "high": 238.0,
-      "low": 236.0,
-      "close": 238.0,
-      "volume": 1329300.0
-    },
-    {
-      "symbol": "IKPM.JK",
-      "date": "2025-11-28",
-      "open": 238.0,
-      "high": 240.0,
-      "low": 236.0,
-      "close": 238.0,
-      "volume": 3400.0
-    },
-    {
-      "symbol": "IKPM.JK",
       "date": "2025-12-01",
       "open": 238.0,
       "high": 244.0,
@@ -842121,6 +842121,24 @@
       "low": 125.0,
       "close": 125.0,
       "volume": 141000.0
+    },
+    {
+      "symbol": "IKPM.JK",
+      "date": "2026-11-27",
+      "open": 125.0,
+      "high": 129.0,
+      "low": 121.0,
+      "close": 123.0,
+      "volume": 85900.0
+    },
+    {
+      "symbol": "IKPM.JK",
+      "date": "2026-11-30",
+      "open": 122.0,
+      "high": 127.0,
+      "low": 122.0,
+      "close": 123.0,
+      "volume": 147600.0
     }
   ],
   "IMAS.JK": [
@@ -893960,24 +893978,6 @@
   "IOTF.JK": [
     {
       "symbol": "IOTF.JK",
-      "date": "2025-11-27",
-      "open": 88.0,
-      "high": 90.0,
-      "low": 87.0,
-      "close": 89.0,
-      "volume": 18237100.0
-    },
-    {
-      "symbol": "IOTF.JK",
-      "date": "2025-11-28",
-      "open": 89.0,
-      "high": 89.0,
-      "low": 87.0,
-      "close": 89.0,
-      "volume": 17342000.0
-    },
-    {
-      "symbol": "IOTF.JK",
       "date": "2025-12-01",
       "open": 89.0,
       "high": 90.0,
@@ -896108,6 +896108,24 @@
       "low": 39.0,
       "close": 39.0,
       "volume": 1811500.0
+    },
+    {
+      "symbol": "IOTF.JK",
+      "date": "2026-11-27",
+      "open": 39.0,
+      "high": 40.0,
+      "low": 39.0,
+      "close": 40.0,
+      "volume": 1413500.0
+    },
+    {
+      "symbol": "IOTF.JK",
+      "date": "2026-11-30",
+      "open": 40.0,
+      "high": 43.0,
+      "low": 39.0,
+      "close": 40.0,
+      "volume": 12394100.0
     }
   ],
   "IPAC.JK": [
@@ -913391,24 +913409,6 @@
   "ISAP.JK": [
     {
       "symbol": "ISAP.JK",
-      "date": "2025-11-27",
-      "open": 30.0,
-      "high": 31.0,
-      "low": 29.0,
-      "close": 29.0,
-      "volume": 23469600.0
-    },
-    {
-      "symbol": "ISAP.JK",
-      "date": "2025-11-28",
-      "open": 29.0,
-      "high": 31.0,
-      "low": 29.0,
-      "close": 31.0,
-      "volume": 39788700.0
-    },
-    {
-      "symbol": "ISAP.JK",
       "date": "2025-12-01",
       "open": 32.0,
       "high": 33.0,
@@ -915539,6 +915539,24 @@
       "low": 17.0,
       "close": 18.0,
       "volume": 9543300.0
+    },
+    {
+      "symbol": "ISAP.JK",
+      "date": "2026-11-27",
+      "open": 17.0,
+      "high": 18.0,
+      "low": 17.0,
+      "close": 18.0,
+      "volume": 13012500.0
+    },
+    {
+      "symbol": "ISAP.JK",
+      "date": "2026-11-30",
+      "open": 17.0,
+      "high": 19.0,
+      "low": 17.0,
+      "close": 19.0,
+      "volume": 68724400.0
     }
   ],
   "ISAT.JK": [
@@ -917706,24 +917724,6 @@
   "ISEA.JK": [
     {
       "symbol": "ISEA.JK",
-      "date": "2025-11-27",
-      "open": 97.0,
-      "high": 102.0,
-      "low": 94.0,
-      "close": 98.0,
-      "volume": 40530500.0
-    },
-    {
-      "symbol": "ISEA.JK",
-      "date": "2025-11-28",
-      "open": 100.0,
-      "high": 102.0,
-      "low": 95.0,
-      "close": 96.0,
-      "volume": 34476200.0
-    },
-    {
-      "symbol": "ISEA.JK",
       "date": "2025-12-01",
       "open": 95.0,
       "high": 127.0,
@@ -919854,6 +919854,24 @@
       "low": 65.0,
       "close": 67.0,
       "volume": 2133200.0
+    },
+    {
+      "symbol": "ISEA.JK",
+      "date": "2026-11-27",
+      "open": 67.0,
+      "high": 69.0,
+      "low": 66.0,
+      "close": 67.0,
+      "volume": 1020200.0
+    },
+    {
+      "symbol": "ISEA.JK",
+      "date": "2026-11-30",
+      "open": 67.0,
+      "high": 68.0,
+      "low": 66.0,
+      "close": 67.0,
+      "volume": 1155000.0
     }
   ],
   "ISSP.JK": [
@@ -932831,24 +932849,6 @@
   "JATI.JK": [
     {
       "symbol": "JATI.JK",
-      "date": "2025-11-27",
-      "open": 147.0,
-      "high": 160.0,
-      "low": 136.0,
-      "close": 145.0,
-      "volume": 63102100.0
-    },
-    {
-      "symbol": "JATI.JK",
-      "date": "2025-11-28",
-      "open": 146.0,
-      "high": 147.0,
-      "low": 140.0,
-      "close": 142.0,
-      "volume": 12992000.0
-    },
-    {
-      "symbol": "JATI.JK",
       "date": "2025-12-01",
       "open": 143.0,
       "high": 146.0,
@@ -934979,6 +934979,24 @@
       "low": 71.0,
       "close": 71.0,
       "volume": 15479900.0
+    },
+    {
+      "symbol": "JATI.JK",
+      "date": "2026-11-27",
+      "open": 71.0,
+      "high": 76.0,
+      "low": 70.0,
+      "close": 70.0,
+      "volume": 30690000.0
+    },
+    {
+      "symbol": "JATI.JK",
+      "date": "2026-11-30",
+      "open": 70.0,
+      "high": 72.0,
+      "low": 70.0,
+      "close": 71.0,
+      "volume": 16520900.0
     }
   ],
   "JAWA.JK": [
@@ -964642,24 +964660,6 @@
   "KAQI.JK": [
     {
       "symbol": "KAQI.JK",
-      "date": "2025-11-27",
-      "open": 67.0,
-      "high": 69.0,
-      "low": 67.0,
-      "close": 67.0,
-      "volume": 21539200.0
-    },
-    {
-      "symbol": "KAQI.JK",
-      "date": "2025-11-28",
-      "open": 67.0,
-      "high": 70.0,
-      "low": 67.0,
-      "close": 70.0,
-      "volume": 37750800.0
-    },
-    {
-      "symbol": "KAQI.JK",
       "date": "2025-12-01",
       "open": 70.0,
       "high": 81.0,
@@ -966790,6 +966790,24 @@
       "low": 58.0,
       "close": 60.0,
       "volume": 9291400.0
+    },
+    {
+      "symbol": "KAQI.JK",
+      "date": "2026-11-27",
+      "open": 59.0,
+      "high": 60.0,
+      "low": 58.0,
+      "close": 59.0,
+      "volume": 3892600.0
+    },
+    {
+      "symbol": "KAQI.JK",
+      "date": "2026-11-30",
+      "open": 59.0,
+      "high": 65.0,
+      "low": 58.0,
+      "close": 62.0,
+      "volume": 32159800.0
     }
   ],
   "KARW.JK": [
@@ -968948,24 +968966,6 @@
   "KAYU.JK": [
     {
       "symbol": "KAYU.JK",
-      "date": "2025-11-27",
-      "open": 18.0,
-      "high": 18.0,
-      "low": 18.0,
-      "close": 18.0,
-      "volume": 0.0
-    },
-    {
-      "symbol": "KAYU.JK",
-      "date": "2025-11-28",
-      "open": 18.0,
-      "high": 18.0,
-      "low": 18.0,
-      "close": 18.0,
-      "volume": 0.0
-    },
-    {
-      "symbol": "KAYU.JK",
       "date": "2025-12-01",
       "open": 18.0,
       "high": 18.0,
@@ -971091,6 +971091,24 @@
     {
       "symbol": "KAYU.JK",
       "date": "2026-11-26",
+      "open": 18.0,
+      "high": 18.0,
+      "low": 18.0,
+      "close": 18.0,
+      "volume": 0.0
+    },
+    {
+      "symbol": "KAYU.JK",
+      "date": "2026-11-27",
+      "open": 18.0,
+      "high": 18.0,
+      "low": 18.0,
+      "close": 18.0,
+      "volume": 0.0
+    },
+    {
+      "symbol": "KAYU.JK",
+      "date": "2026-11-30",
       "open": 18.0,
       "high": 18.0,
       "low": 18.0,
@@ -981911,24 +981929,6 @@
   "KDTN.JK": [
     {
       "symbol": "KDTN.JK",
-      "date": "2025-11-27",
-      "open": 356.0,
-      "high": 356.0,
-      "low": 356.0,
-      "close": 356.0,
-      "volume": 0.0
-    },
-    {
-      "symbol": "KDTN.JK",
-      "date": "2025-11-28",
-      "open": 356.0,
-      "high": 356.0,
-      "low": 356.0,
-      "close": 356.0,
-      "volume": 0.0
-    },
-    {
-      "symbol": "KDTN.JK",
       "date": "2025-12-01",
       "open": 356.0,
       "high": 356.0,
@@ -984059,6 +984059,24 @@
       "low": 230.0,
       "close": 254.0,
       "volume": 43050400.0
+    },
+    {
+      "symbol": "KDTN.JK",
+      "date": "2026-11-27",
+      "open": 256.0,
+      "high": 256.0,
+      "low": 240.0,
+      "close": 246.0,
+      "volume": 4121300.0
+    },
+    {
+      "symbol": "KDTN.JK",
+      "date": "2026-11-30",
+      "open": 252.0,
+      "high": 258.0,
+      "low": 242.0,
+      "close": 244.0,
+      "volume": 4503600.0
     }
   ],
   "KEEN.JK": [
@@ -986226,159 +986244,6 @@
   "KEJU.JK": [
     {
       "symbol": "KEJU.JK",
-      "date": "2025-11-06",
-      "open": 745.0,
-      "high": 765.0,
-      "low": 730.0,
-      "close": 740.0,
-      "volume": 499000.0
-    },
-    {
-      "symbol": "KEJU.JK",
-      "date": "2025-11-07",
-      "open": 745.0,
-      "high": 750.0,
-      "low": 730.0,
-      "close": 735.0,
-      "volume": 601300.0
-    },
-    {
-      "symbol": "KEJU.JK",
-      "date": "2025-11-10",
-      "open": 735.0,
-      "high": 745.0,
-      "low": 720.0,
-      "close": 730.0,
-      "volume": 538300.0
-    },
-    {
-      "symbol": "KEJU.JK",
-      "date": "2025-11-11",
-      "open": 730.0,
-      "high": 735.0,
-      "low": 700.0,
-      "close": 705.0,
-      "volume": 1716500.0
-    },
-    {
-      "symbol": "KEJU.JK",
-      "date": "2025-11-12",
-      "open": 705.0,
-      "high": 715.0,
-      "low": 680.0,
-      "close": 705.0,
-      "volume": 917600.0
-    },
-    {
-      "symbol": "KEJU.JK",
-      "date": "2025-11-13",
-      "open": 710.0,
-      "high": 730.0,
-      "low": 710.0,
-      "close": 720.0,
-      "volume": 319600.0
-    },
-    {
-      "symbol": "KEJU.JK",
-      "date": "2025-11-14",
-      "open": 725.0,
-      "high": 760.0,
-      "low": 710.0,
-      "close": 730.0,
-      "volume": 1652100.0
-    },
-    {
-      "symbol": "KEJU.JK",
-      "date": "2025-11-17",
-      "open": 735.0,
-      "high": 755.0,
-      "low": 720.0,
-      "close": 730.0,
-      "volume": 954500.0
-    },
-    {
-      "symbol": "KEJU.JK",
-      "date": "2025-11-18",
-      "open": 750.0,
-      "high": 750.0,
-      "low": 720.0,
-      "close": 720.0,
-      "volume": 345000.0
-    },
-    {
-      "symbol": "KEJU.JK",
-      "date": "2025-11-19",
-      "open": 720.0,
-      "high": 725.0,
-      "low": 695.0,
-      "close": 710.0,
-      "volume": 778100.0
-    },
-    {
-      "symbol": "KEJU.JK",
-      "date": "2025-11-20",
-      "open": 695.0,
-      "high": 710.0,
-      "low": 695.0,
-      "close": 710.0,
-      "volume": 412500.0
-    },
-    {
-      "symbol": "KEJU.JK",
-      "date": "2025-11-21",
-      "open": 710.0,
-      "high": 750.0,
-      "low": 710.0,
-      "close": 715.0,
-      "volume": 611900.0
-    },
-    {
-      "symbol": "KEJU.JK",
-      "date": "2025-11-24",
-      "open": 725.0,
-      "high": 745.0,
-      "low": 705.0,
-      "close": 715.0,
-      "volume": 657500.0
-    },
-    {
-      "symbol": "KEJU.JK",
-      "date": "2025-11-25",
-      "open": 725.0,
-      "high": 730.0,
-      "low": 700.0,
-      "close": 720.0,
-      "volume": 766700.0
-    },
-    {
-      "symbol": "KEJU.JK",
-      "date": "2025-11-26",
-      "open": 720.0,
-      "high": 720.0,
-      "low": 705.0,
-      "close": 715.0,
-      "volume": 302400.0
-    },
-    {
-      "symbol": "KEJU.JK",
-      "date": "2025-11-27",
-      "open": 705.0,
-      "high": 720.0,
-      "low": 700.0,
-      "close": 705.0,
-      "volume": 432900.0
-    },
-    {
-      "symbol": "KEJU.JK",
-      "date": "2025-11-28",
-      "open": 705.0,
-      "high": 715.0,
-      "low": 695.0,
-      "close": 705.0,
-      "volume": 320200.0
-    },
-    {
-      "symbol": "KEJU.JK",
       "date": "2025-12-01",
       "open": 715.0,
       "high": 715.0,
@@ -988380,9 +988245,153 @@
       "date": "2026-11-06",
       "open": 570.0,
       "high": 575.0,
-      "low": 555.0,
+      "low": 550.0,
       "close": 570.0,
-      "volume": 1600.0
+      "volume": 23200.0
+    },
+    {
+      "symbol": "KEJU.JK",
+      "date": "2026-11-09",
+      "open": 550.0,
+      "high": 570.0,
+      "low": 550.0,
+      "close": 560.0,
+      "volume": 10600.0
+    },
+    {
+      "symbol": "KEJU.JK",
+      "date": "2026-11-10",
+      "open": 550.0,
+      "high": 560.0,
+      "low": 550.0,
+      "close": 560.0,
+      "volume": 2500.0
+    },
+    {
+      "symbol": "KEJU.JK",
+      "date": "2026-11-11",
+      "open": 545.0,
+      "high": 560.0,
+      "low": 540.0,
+      "close": 555.0,
+      "volume": 113400.0
+    },
+    {
+      "symbol": "KEJU.JK",
+      "date": "2026-11-12",
+      "open": 550.0,
+      "high": 565.0,
+      "low": 550.0,
+      "close": 550.0,
+      "volume": 6800.0
+    },
+    {
+      "symbol": "KEJU.JK",
+      "date": "2026-11-13",
+      "open": 550.0,
+      "high": 555.0,
+      "low": 550.0,
+      "close": 555.0,
+      "volume": 11400.0
+    },
+    {
+      "symbol": "KEJU.JK",
+      "date": "2026-11-16",
+      "open": 550.0,
+      "high": 555.0,
+      "low": 550.0,
+      "close": 550.0,
+      "volume": 7300.0
+    },
+    {
+      "symbol": "KEJU.JK",
+      "date": "2026-11-17",
+      "open": 565.0,
+      "high": 600.0,
+      "low": 540.0,
+      "close": 550.0,
+      "volume": 10900.0
+    },
+    {
+      "symbol": "KEJU.JK",
+      "date": "2026-11-18",
+      "open": 550.0,
+      "high": 550.0,
+      "low": 545.0,
+      "close": 545.0,
+      "volume": 12600.0
+    },
+    {
+      "symbol": "KEJU.JK",
+      "date": "2026-11-19",
+      "open": 545.0,
+      "high": 580.0,
+      "low": 540.0,
+      "close": 550.0,
+      "volume": 33100.0
+    },
+    {
+      "symbol": "KEJU.JK",
+      "date": "2026-11-20",
+      "open": 550.0,
+      "high": 550.0,
+      "low": 540.0,
+      "close": 540.0,
+      "volume": 108200.0
+    },
+    {
+      "symbol": "KEJU.JK",
+      "date": "2026-11-23",
+      "open": 540.0,
+      "high": 550.0,
+      "low": 540.0,
+      "close": 550.0,
+      "volume": 58100.0
+    },
+    {
+      "symbol": "KEJU.JK",
+      "date": "2026-11-24",
+      "open": 550.0,
+      "high": 555.0,
+      "low": 540.0,
+      "close": 550.0,
+      "volume": 39100.0
+    },
+    {
+      "symbol": "KEJU.JK",
+      "date": "2026-11-25",
+      "open": 555.0,
+      "high": 555.0,
+      "low": 545.0,
+      "close": 550.0,
+      "volume": 500.0
+    },
+    {
+      "symbol": "KEJU.JK",
+      "date": "2026-11-26",
+      "open": 550.0,
+      "high": 565.0,
+      "low": 550.0,
+      "close": 565.0,
+      "volume": 47700.0
+    },
+    {
+      "symbol": "KEJU.JK",
+      "date": "2026-11-27",
+      "open": 560.0,
+      "high": 575.0,
+      "low": 560.0,
+      "close": 575.0,
+      "volume": 31600.0
+    },
+    {
+      "symbol": "KEJU.JK",
+      "date": "2026-11-30",
+      "open": 580.0,
+      "high": 580.0,
+      "low": 570.0,
+      "close": 580.0,
+      "volume": 113900.0
     }
   ],
   "KETR.JK": [
@@ -997027,24 +997036,6 @@
   "KING.JK": [
     {
       "symbol": "KING.JK",
-      "date": "2025-11-27",
-      "open": 212.0,
-      "high": 212.0,
-      "low": 204.0,
-      "close": 206.0,
-      "volume": 588800.0
-    },
-    {
-      "symbol": "KING.JK",
-      "date": "2025-11-28",
-      "open": 206.0,
-      "high": 210.0,
-      "low": 206.0,
-      "close": 208.0,
-      "volume": 803000.0
-    },
-    {
-      "symbol": "KING.JK",
       "date": "2025-12-01",
       "open": 206.0,
       "high": 210.0,
@@ -999175,6 +999166,24 @@
       "low": 191.0,
       "close": 198.0,
       "volume": 2165200.0
+    },
+    {
+      "symbol": "KING.JK",
+      "date": "2026-11-27",
+      "open": 198.0,
+      "high": 198.0,
+      "low": 198.0,
+      "close": 198.0,
+      "volume": 0.0
+    },
+    {
+      "symbol": "KING.JK",
+      "date": "2026-11-30",
+      "open": 198.0,
+      "high": 198.0,
+      "low": 198.0,
+      "close": 198.0,
+      "volume": 0.0
     }
   ],
   "KINO.JK": [
@@ -1005666,24 +1005675,6 @@
   "KKES.JK": [
     {
       "symbol": "KKES.JK",
-      "date": "2025-11-27",
-      "open": 28.0,
-      "high": 30.0,
-      "low": 28.0,
-      "close": 30.0,
-      "volume": 4482000.0
-    },
-    {
-      "symbol": "KKES.JK",
-      "date": "2025-11-28",
-      "open": 31.0,
-      "high": 32.0,
-      "low": 31.0,
-      "close": 32.0,
-      "volume": 3769700.0
-    },
-    {
-      "symbol": "KKES.JK",
       "date": "2025-12-01",
       "open": 35.0,
       "high": 35.0,
@@ -1007814,6 +1007805,24 @@
       "low": 53.0,
       "close": 54.0,
       "volume": 17254900.0
+    },
+    {
+      "symbol": "KKES.JK",
+      "date": "2026-11-27",
+      "open": 54.0,
+      "high": 54.0,
+      "low": 52.0,
+      "close": 53.0,
+      "volume": 10524700.0
+    },
+    {
+      "symbol": "KKES.JK",
+      "date": "2026-11-30",
+      "open": 54.0,
+      "high": 54.0,
+      "low": 52.0,
+      "close": 52.0,
+      "volume": 8349700.0
     }
   ],
   "KKGI.JK": [
@@ -1009981,24 +1009990,6 @@
   "KLAS.JK": [
     {
       "symbol": "KLAS.JK",
-      "date": "2025-11-27",
-      "open": 130.0,
-      "high": 134.0,
-      "low": 130.0,
-      "close": 132.0,
-      "volume": 6664900.0
-    },
-    {
-      "symbol": "KLAS.JK",
-      "date": "2025-11-28",
-      "open": 132.0,
-      "high": 133.0,
-      "low": 130.0,
-      "close": 130.0,
-      "volume": 6349100.0
-    },
-    {
-      "symbol": "KLAS.JK",
       "date": "2025-12-01",
       "open": 132.0,
       "high": 136.0,
@@ -1012129,6 +1012120,24 @@
       "low": 69.0,
       "close": 69.0,
       "volume": 2160400.0
+    },
+    {
+      "symbol": "KLAS.JK",
+      "date": "2026-11-27",
+      "open": 70.0,
+      "high": 71.0,
+      "low": 68.0,
+      "close": 69.0,
+      "volume": 1259300.0
+    },
+    {
+      "symbol": "KLAS.JK",
+      "date": "2026-11-30",
+      "open": 69.0,
+      "high": 71.0,
+      "low": 68.0,
+      "close": 69.0,
+      "volume": 1494500.0
     }
   ],
   "KLBF.JK": [
@@ -1014296,24 +1014305,6 @@
   "KLIN.JK": [
     {
       "symbol": "KLIN.JK",
-      "date": "2025-11-27",
-      "open": 165.0,
-      "high": 173.0,
-      "low": 164.0,
-      "close": 171.0,
-      "volume": 124300.0
-    },
-    {
-      "symbol": "KLIN.JK",
-      "date": "2025-11-28",
-      "open": 170.0,
-      "high": 171.0,
-      "low": 166.0,
-      "close": 171.0,
-      "volume": 64400.0
-    },
-    {
-      "symbol": "KLIN.JK",
       "date": "2025-12-01",
       "open": 180.0,
       "high": 180.0,
@@ -1016444,6 +1016435,24 @@
       "low": 96.0,
       "close": 98.0,
       "volume": 122000.0
+    },
+    {
+      "symbol": "KLIN.JK",
+      "date": "2026-11-27",
+      "open": 101.0,
+      "high": 101.0,
+      "low": 96.0,
+      "close": 98.0,
+      "volume": 31100.0
+    },
+    {
+      "symbol": "KLIN.JK",
+      "date": "2026-11-30",
+      "open": 98.0,
+      "high": 101.0,
+      "low": 98.0,
+      "close": 100.0,
+      "volume": 52400.0
     }
   ],
   "KMDS.JK": [
@@ -1022935,24 +1022944,6 @@
   "KOCI.JK": [
     {
       "symbol": "KOCI.JK",
-      "date": "2025-11-27",
-      "open": 90.0,
-      "high": 91.0,
-      "low": 86.0,
-      "close": 88.0,
-      "volume": 15183200.0
-    },
-    {
-      "symbol": "KOCI.JK",
-      "date": "2025-11-28",
-      "open": 90.0,
-      "high": 91.0,
-      "low": 88.0,
-      "close": 90.0,
-      "volume": 6083200.0
-    },
-    {
-      "symbol": "KOCI.JK",
       "date": "2025-12-01",
       "open": 90.0,
       "high": 92.0,
@@ -1025083,6 +1025074,24 @@
       "low": 74.0,
       "close": 76.0,
       "volume": 67524900.0
+    },
+    {
+      "symbol": "KOCI.JK",
+      "date": "2026-11-27",
+      "open": 77.0,
+      "high": 78.0,
+      "low": 74.0,
+      "close": 77.0,
+      "volume": 6435700.0
+    },
+    {
+      "symbol": "KOCI.JK",
+      "date": "2026-11-30",
+      "open": 77.0,
+      "high": 77.0,
+      "low": 72.0,
+      "close": 75.0,
+      "volume": 15401000.0
     }
   ],
   "KOIN.JK": [
@@ -1027241,24 +1027250,6 @@
   "KOKA.JK": [
     {
       "symbol": "KOKA.JK",
-      "date": "2025-11-27",
-      "open": 286.0,
-      "high": 290.0,
-      "low": 260.0,
-      "close": 264.0,
-      "volume": 30232600.0
-    },
-    {
-      "symbol": "KOKA.JK",
-      "date": "2025-11-28",
-      "open": 264.0,
-      "high": 266.0,
-      "low": 250.0,
-      "close": 252.0,
-      "volume": 22379700.0
-    },
-    {
-      "symbol": "KOKA.JK",
       "date": "2025-12-01",
       "open": 252.0,
       "high": 256.0,
@@ -1029389,6 +1029380,24 @@
       "low": 115.0,
       "close": 117.0,
       "volume": 22534000.0
+    },
+    {
+      "symbol": "KOKA.JK",
+      "date": "2026-11-27",
+      "open": 119.0,
+      "high": 119.0,
+      "low": 115.0,
+      "close": 117.0,
+      "volume": 4233800.0
+    },
+    {
+      "symbol": "KOKA.JK",
+      "date": "2026-11-30",
+      "open": 116.0,
+      "high": 120.0,
+      "low": 116.0,
+      "close": 118.0,
+      "volume": 5106700.0
     }
   ],
   "KONI.JK": [
@@ -1042366,24 +1042375,6 @@
   "KRYA.JK": [
     {
       "symbol": "KRYA.JK",
-      "date": "2025-11-27",
-      "open": 188.0,
-      "high": 193.0,
-      "low": 184.0,
-      "close": 187.0,
-      "volume": 10449700.0
-    },
-    {
-      "symbol": "KRYA.JK",
-      "date": "2025-11-28",
-      "open": 187.0,
-      "high": 188.0,
-      "low": 183.0,
-      "close": 187.0,
-      "volume": 9751900.0
-    },
-    {
-      "symbol": "KRYA.JK",
       "date": "2025-12-01",
       "open": 187.0,
       "high": 208.0,
@@ -1044514,27 +1044505,27 @@
       "low": 40.0,
       "close": 40.0,
       "volume": 14435700.0
+    },
+    {
+      "symbol": "KRYA.JK",
+      "date": "2026-11-27",
+      "open": 41.0,
+      "high": 41.0,
+      "low": 40.0,
+      "close": 41.0,
+      "volume": 1738400.0
+    },
+    {
+      "symbol": "KRYA.JK",
+      "date": "2026-11-30",
+      "open": 41.0,
+      "high": 42.0,
+      "low": 40.0,
+      "close": 41.0,
+      "volume": 3348900.0
     }
   ],
   "KSIX.JK": [
-    {
-      "symbol": "KSIX.JK",
-      "date": "2025-11-27",
-      "open": 402.0,
-      "high": 416.0,
-      "low": 400.0,
-      "close": 414.0,
-      "volume": 10434500.0
-    },
-    {
-      "symbol": "KSIX.JK",
-      "date": "2025-11-28",
-      "open": 414.0,
-      "high": 444.0,
-      "low": 410.0,
-      "close": 432.0,
-      "volume": 25551400.0
-    },
     {
       "symbol": "KSIX.JK",
       "date": "2025-12-01",
@@ -1046667,6 +1046658,24 @@
       "low": 334.0,
       "close": 374.0,
       "volume": 15200.0
+    },
+    {
+      "symbol": "KSIX.JK",
+      "date": "2026-11-27",
+      "open": 350.0,
+      "high": 370.0,
+      "low": 350.0,
+      "close": 366.0,
+      "volume": 16000.0
+    },
+    {
+      "symbol": "KSIX.JK",
+      "date": "2026-11-30",
+      "open": 366.0,
+      "high": 370.0,
+      "low": 354.0,
+      "close": 364.0,
+      "volume": 3100.0
     }
   ],
   "KUAS.JK": [
@@ -1050996,24 +1051005,6 @@
   "LABS.JK": [
     {
       "symbol": "LABS.JK",
-      "date": "2025-11-27",
-      "open": 141.0,
-      "high": 146.0,
-      "low": 141.0,
-      "close": 145.0,
-      "volume": 1499900.0
-    },
-    {
-      "symbol": "LABS.JK",
-      "date": "2025-11-28",
-      "open": 145.0,
-      "high": 145.0,
-      "low": 143.0,
-      "close": 145.0,
-      "volume": 777100.0
-    },
-    {
-      "symbol": "LABS.JK",
       "date": "2025-12-01",
       "open": 145.0,
       "high": 145.0,
@@ -1053144,27 +1053135,27 @@
       "low": 133.0,
       "close": 135.0,
       "volume": 579900.0
+    },
+    {
+      "symbol": "LABS.JK",
+      "date": "2026-11-27",
+      "open": 136.0,
+      "high": 138.0,
+      "low": 135.0,
+      "close": 138.0,
+      "volume": 182400.0
+    },
+    {
+      "symbol": "LABS.JK",
+      "date": "2026-11-30",
+      "open": 139.0,
+      "high": 143.0,
+      "low": 138.0,
+      "close": 143.0,
+      "volume": 1045200.0
     }
   ],
   "LAJU.JK": [
-    {
-      "symbol": "LAJU.JK",
-      "date": "2025-11-27",
-      "open": 69.0,
-      "high": 69.0,
-      "low": 66.0,
-      "close": 67.0,
-      "volume": 12406200.0
-    },
-    {
-      "symbol": "LAJU.JK",
-      "date": "2025-11-28",
-      "open": 67.0,
-      "high": 69.0,
-      "low": 66.0,
-      "close": 67.0,
-      "volume": 7136900.0
-    },
     {
       "symbol": "LAJU.JK",
       "date": "2025-12-01",
@@ -1055297,6 +1055288,24 @@
       "low": 42.0,
       "close": 43.0,
       "volume": 1404600.0
+    },
+    {
+      "symbol": "LAJU.JK",
+      "date": "2026-11-27",
+      "open": 43.0,
+      "high": 44.0,
+      "low": 42.0,
+      "close": 42.0,
+      "volume": 1861000.0
+    },
+    {
+      "symbol": "LAJU.JK",
+      "date": "2026-11-30",
+      "open": 43.0,
+      "high": 44.0,
+      "low": 42.0,
+      "close": 43.0,
+      "volume": 1959600.0
     }
   ],
   "LAND.JK": [
@@ -1057464,24 +1057473,6 @@
   "LAPD.JK": [
     {
       "symbol": "LAPD.JK",
-      "date": "2025-11-27",
-      "open": 242.0,
-      "high": 242.0,
-      "low": 200.0,
-      "close": 200.0,
-      "volume": 23153300.0
-    },
-    {
-      "symbol": "LAPD.JK",
-      "date": "2025-11-28",
-      "open": 230.0,
-      "high": 232.0,
-      "low": 193.0,
-      "close": 208.0,
-      "volume": 80388400.0
-    },
-    {
-      "symbol": "LAPD.JK",
       "date": "2025-12-01",
       "open": 204.0,
       "high": 204.0,
@@ -1059612,6 +1059603,24 @@
       "low": 39.0,
       "close": 39.0,
       "volume": 526600.0
+    },
+    {
+      "symbol": "LAPD.JK",
+      "date": "2026-11-27",
+      "open": 38.0,
+      "high": 38.0,
+      "low": 37.0,
+      "close": 37.0,
+      "volume": 1204800.0
+    },
+    {
+      "symbol": "LAPD.JK",
+      "date": "2026-11-30",
+      "open": 36.0,
+      "high": 36.0,
+      "low": 36.0,
+      "close": 36.0,
+      "volume": 1596600.0
     }
   ],
   "LCKM.JK": [
@@ -1063932,24 +1063941,6 @@
   "LFLO.JK": [
     {
       "symbol": "LFLO.JK",
-      "date": "2025-11-27",
-      "open": 845.0,
-      "high": 845.0,
-      "low": 845.0,
-      "close": 845.0,
-      "volume": 293400.0
-    },
-    {
-      "symbol": "LFLO.JK",
-      "date": "2025-11-28",
-      "open": 765.0,
-      "high": 765.0,
-      "low": 765.0,
-      "close": 765.0,
-      "volume": 151200.0
-    },
-    {
-      "symbol": "LFLO.JK",
       "date": "2025-12-01",
       "open": 690.0,
       "high": 690.0,
@@ -1066080,6 +1066071,24 @@
       "low": 635.0,
       "close": 670.0,
       "volume": 500.0
+    },
+    {
+      "symbol": "LFLO.JK",
+      "date": "2026-11-27",
+      "open": 670.0,
+      "high": 685.0,
+      "low": 670.0,
+      "close": 685.0,
+      "volume": 7800.0
+    },
+    {
+      "symbol": "LFLO.JK",
+      "date": "2026-11-30",
+      "open": 690.0,
+      "high": 690.0,
+      "low": 690.0,
+      "close": 690.0,
+      "volume": 100.0
     }
   ],
   "LIFE.JK": [
@@ -1072571,24 +1072580,6 @@
   "LIVE.JK": [
     {
       "symbol": "LIVE.JK",
-      "date": "2025-11-27",
-      "open": 191.0,
-      "high": 196.0,
-      "low": 189.0,
-      "close": 195.0,
-      "volume": 4375000.0
-    },
-    {
-      "symbol": "LIVE.JK",
-      "date": "2025-11-28",
-      "open": 196.0,
-      "high": 196.0,
-      "low": 184.0,
-      "close": 192.0,
-      "volume": 2236200.0
-    },
-    {
-      "symbol": "LIVE.JK",
       "date": "2025-12-01",
       "open": 190.0,
       "high": 192.0,
@@ -1074719,27 +1074710,27 @@
       "low": 99.0,
       "close": 101.0,
       "volume": 333300.0
+    },
+    {
+      "symbol": "LIVE.JK",
+      "date": "2026-11-27",
+      "open": 101.0,
+      "high": 103.0,
+      "low": 99.0,
+      "close": 102.0,
+      "volume": 121500.0
+    },
+    {
+      "symbol": "LIVE.JK",
+      "date": "2026-11-30",
+      "open": 103.0,
+      "high": 104.0,
+      "low": 100.0,
+      "close": 101.0,
+      "volume": 110700.0
     }
   ],
   "LMAX.JK": [
-    {
-      "symbol": "LMAX.JK",
-      "date": "2025-11-27",
-      "open": 80.0,
-      "high": 82.0,
-      "low": 79.0,
-      "close": 81.0,
-      "volume": 887500.0
-    },
-    {
-      "symbol": "LMAX.JK",
-      "date": "2025-11-28",
-      "open": 81.0,
-      "high": 88.0,
-      "low": 80.0,
-      "close": 88.0,
-      "volume": 8430500.0
-    },
     {
       "symbol": "LMAX.JK",
       "date": "2025-12-01",
@@ -1076872,6 +1076863,24 @@
       "low": 69.0,
       "close": 70.0,
       "volume": 157800.0
+    },
+    {
+      "symbol": "LMAX.JK",
+      "date": "2026-11-27",
+      "open": 70.0,
+      "high": 73.0,
+      "low": 68.0,
+      "close": 70.0,
+      "volume": 143800.0
+    },
+    {
+      "symbol": "LMAX.JK",
+      "date": "2026-11-30",
+      "open": 70.0,
+      "high": 76.0,
+      "low": 70.0,
+      "close": 75.0,
+      "volume": 658700.0
     }
   ],
   "LMPI.JK": [
@@ -1081192,24 +1081201,6 @@
   "LOPI.JK": [
     {
       "symbol": "LOPI.JK",
-      "date": "2025-11-27",
-      "open": 121.0,
-      "high": 127.0,
-      "low": 117.0,
-      "close": 127.0,
-      "volume": 22449800.0
-    },
-    {
-      "symbol": "LOPI.JK",
-      "date": "2025-11-28",
-      "open": 131.0,
-      "high": 139.0,
-      "low": 123.0,
-      "close": 137.0,
-      "volume": 13449200.0
-    },
-    {
-      "symbol": "LOPI.JK",
       "date": "2025-12-01",
       "open": 137.0,
       "high": 150.0,
@@ -1083340,6 +1083331,24 @@
       "low": 38.0,
       "close": 39.0,
       "volume": 36535400.0
+    },
+    {
+      "symbol": "LOPI.JK",
+      "date": "2026-11-27",
+      "open": 40.0,
+      "high": 40.0,
+      "low": 36.0,
+      "close": 38.0,
+      "volume": 12160000.0
+    },
+    {
+      "symbol": "LOPI.JK",
+      "date": "2026-11-30",
+      "open": 39.0,
+      "high": 40.0,
+      "low": 37.0,
+      "close": 40.0,
+      "volume": 7459400.0
     }
   ],
   "LPCK.JK": [
@@ -1113604,24 +1113613,6 @@
   "MANG.JK": [
     {
       "symbol": "MANG.JK",
-      "date": "2025-11-27",
-      "open": 61.0,
-      "high": 62.0,
-      "low": 59.0,
-      "close": 61.0,
-      "volume": 5696000.0
-    },
-    {
-      "symbol": "MANG.JK",
-      "date": "2025-11-28",
-      "open": 61.0,
-      "high": 67.0,
-      "low": 59.0,
-      "close": 67.0,
-      "volume": 24978900.0
-    },
-    {
-      "symbol": "MANG.JK",
       "date": "2025-12-01",
       "open": 70.0,
       "high": 73.0,
@@ -1115752,6 +1115743,24 @@
       "low": 59.0,
       "close": 66.0,
       "volume": 160185300.0
+    },
+    {
+      "symbol": "MANG.JK",
+      "date": "2026-11-27",
+      "open": 67.0,
+      "high": 72.0,
+      "low": 67.0,
+      "close": 72.0,
+      "volume": 41725200.0
+    },
+    {
+      "symbol": "MANG.JK",
+      "date": "2026-11-30",
+      "open": 79.0,
+      "high": 79.0,
+      "low": 74.0,
+      "close": 79.0,
+      "volume": 53748500.0
     }
   ],
   "MAPA.JK": [
@@ -1128720,24 +1128729,6 @@
   "MAXI.JK": [
     {
       "symbol": "MAXI.JK",
-      "date": "2025-11-27",
-      "open": 53.0,
-      "high": 54.0,
-      "low": 52.0,
-      "close": 53.0,
-      "volume": 3954500.0
-    },
-    {
-      "symbol": "MAXI.JK",
-      "date": "2025-11-28",
-      "open": 53.0,
-      "high": 54.0,
-      "low": 50.0,
-      "close": 52.0,
-      "volume": 24675500.0
-    },
-    {
-      "symbol": "MAXI.JK",
       "date": "2025-12-01",
       "open": 52.0,
       "high": 54.0,
@@ -1130868,6 +1130859,24 @@
       "low": 17.0,
       "close": 17.0,
       "volume": 15515300.0
+    },
+    {
+      "symbol": "MAXI.JK",
+      "date": "2026-11-27",
+      "open": 17.0,
+      "high": 20.0,
+      "low": 17.0,
+      "close": 19.0,
+      "volume": 31489400.0
+    },
+    {
+      "symbol": "MAXI.JK",
+      "date": "2026-11-30",
+      "open": 19.0,
+      "high": 19.0,
+      "low": 18.0,
+      "close": 18.0,
+      "volume": 19020000.0
     }
   ],
   "MAYA.JK": [
@@ -1165456,24 +1165465,6 @@
   "MEDS.JK": [
     {
       "symbol": "MEDS.JK",
-      "date": "2025-11-27",
-      "open": 104.0,
-      "high": 107.0,
-      "low": 89.0,
-      "close": 91.0,
-      "volume": 123385500.0
-    },
-    {
-      "symbol": "MEDS.JK",
-      "date": "2025-11-28",
-      "open": 92.0,
-      "high": 101.0,
-      "low": 91.0,
-      "close": 93.0,
-      "volume": 59159100.0
-    },
-    {
-      "symbol": "MEDS.JK",
       "date": "2025-12-01",
       "open": 93.0,
       "high": 94.0,
@@ -1167604,6 +1167595,24 @@
       "low": 59.0,
       "close": 60.0,
       "volume": 6228000.0
+    },
+    {
+      "symbol": "MEDS.JK",
+      "date": "2026-11-27",
+      "open": 60.0,
+      "high": 63.0,
+      "low": 58.0,
+      "close": 61.0,
+      "volume": 21800100.0
+    },
+    {
+      "symbol": "MEDS.JK",
+      "date": "2026-11-30",
+      "open": 60.0,
+      "high": 63.0,
+      "low": 60.0,
+      "close": 61.0,
+      "volume": 14348300.0
     }
   ],
   "MEGA.JK": [
@@ -1169771,24 +1169780,6 @@
   "MEJA.JK": [
     {
       "symbol": "MEJA.JK",
-      "date": "2025-11-27",
-      "open": 90.0,
-      "high": 90.85713958740234,
-      "low": 80.57142639160156,
-      "close": 82.28571319580078,
-      "volume": 102856250.0
-    },
-    {
-      "symbol": "MEJA.JK",
-      "date": "2025-11-28",
-      "open": 82.28571319580078,
-      "high": 84.0,
-      "low": 78.0,
-      "close": 81.42857360839844,
-      "volume": 48215533.0
-    },
-    {
-      "symbol": "MEJA.JK",
       "date": "2025-12-01",
       "open": 82.28571319580078,
       "high": 83.14286041259766,
@@ -1171919,27 +1171910,27 @@
       "low": 84.0,
       "close": 88.0,
       "volume": 14212400.0
+    },
+    {
+      "symbol": "MEJA.JK",
+      "date": "2026-11-27",
+      "open": 88.0,
+      "high": 90.0,
+      "low": 84.0,
+      "close": 89.0,
+      "volume": 4934400.0
+    },
+    {
+      "symbol": "MEJA.JK",
+      "date": "2026-11-30",
+      "open": 89.0,
+      "high": 92.0,
+      "low": 88.0,
+      "close": 90.0,
+      "volume": 12563200.0
     }
   ],
   "MENN.JK": [
-    {
-      "symbol": "MENN.JK",
-      "date": "2025-11-27",
-      "open": 53.0,
-      "high": 53.0,
-      "low": 53.0,
-      "close": 53.0,
-      "volume": 0.0
-    },
-    {
-      "symbol": "MENN.JK",
-      "date": "2025-11-28",
-      "open": 53.0,
-      "high": 53.0,
-      "low": 53.0,
-      "close": 53.0,
-      "volume": 0.0
-    },
     {
       "symbol": "MENN.JK",
       "date": "2025-12-01",
@@ -1174072,27 +1174063,27 @@
       "low": 53.0,
       "close": 53.0,
       "volume": 0.0
+    },
+    {
+      "symbol": "MENN.JK",
+      "date": "2026-11-27",
+      "open": 53.0,
+      "high": 53.0,
+      "low": 53.0,
+      "close": 53.0,
+      "volume": 0.0
+    },
+    {
+      "symbol": "MENN.JK",
+      "date": "2026-11-30",
+      "open": 53.0,
+      "high": 53.0,
+      "low": 53.0,
+      "close": 53.0,
+      "volume": 0.0
     }
   ],
   "MERI.JK": [
-    {
-      "symbol": "MERI.JK",
-      "date": "2025-11-27",
-      "open": 204.0,
-      "high": 210.0,
-      "low": 202.0,
-      "close": 206.0,
-      "volume": 3011500.0
-    },
-    {
-      "symbol": "MERI.JK",
-      "date": "2025-11-28",
-      "open": 204.0,
-      "high": 206.0,
-      "low": 200.0,
-      "close": 202.0,
-      "volume": 1242300.0
-    },
     {
       "symbol": "MERI.JK",
       "date": "2025-12-01",
@@ -1176225,6 +1176216,24 @@
       "low": 82.0,
       "close": 87.0,
       "volume": 9360100.0
+    },
+    {
+      "symbol": "MERI.JK",
+      "date": "2026-11-27",
+      "open": 89.0,
+      "high": 92.0,
+      "low": 86.0,
+      "close": 90.0,
+      "volume": 1608700.0
+    },
+    {
+      "symbol": "MERI.JK",
+      "date": "2026-11-30",
+      "open": 90.0,
+      "high": 93.0,
+      "low": 90.0,
+      "close": 92.0,
+      "volume": 1154000.0
     }
   ],
   "MERK.JK": [
@@ -1232424,24 +1232433,6 @@
   "MPIX.JK": [
     {
       "symbol": "MPIX.JK",
-      "date": "2025-11-27",
-      "open": 69.0,
-      "high": 70.0,
-      "low": 66.0,
-      "close": 67.0,
-      "volume": 20746300.0
-    },
-    {
-      "symbol": "MPIX.JK",
-      "date": "2025-11-28",
-      "open": 67.0,
-      "high": 69.0,
-      "low": 67.0,
-      "close": 69.0,
-      "volume": 6705000.0
-    },
-    {
-      "symbol": "MPIX.JK",
       "date": "2025-12-01",
       "open": 70.0,
       "high": 70.0,
@@ -1234572,6 +1234563,24 @@
       "low": 161.0,
       "close": 165.0,
       "volume": 1560800.0
+    },
+    {
+      "symbol": "MPIX.JK",
+      "date": "2026-11-27",
+      "open": 165.0,
+      "high": 178.0,
+      "low": 165.0,
+      "close": 176.0,
+      "volume": 9746700.0
+    },
+    {
+      "symbol": "MPIX.JK",
+      "date": "2026-11-30",
+      "open": 178.0,
+      "high": 182.0,
+      "low": 175.0,
+      "close": 179.0,
+      "volume": 8077100.0
     }
   ],
   "MPMX.JK": [
@@ -1243216,24 +1243225,6 @@
   "MPXL.JK": [
     {
       "symbol": "MPXL.JK",
-      "date": "2025-11-27",
-      "open": 236.0,
-      "high": 272.0,
-      "low": 228.0,
-      "close": 242.0,
-      "volume": 51569600.0
-    },
-    {
-      "symbol": "MPXL.JK",
-      "date": "2025-11-28",
-      "open": 238.0,
-      "high": 246.0,
-      "low": 232.0,
-      "close": 234.0,
-      "volume": 7027900.0
-    },
-    {
-      "symbol": "MPXL.JK",
       "date": "2025-12-01",
       "open": 234.0,
       "high": 234.0,
@@ -1245364,6 +1245355,24 @@
       "low": 302.0,
       "close": 302.0,
       "volume": 11809800.0
+    },
+    {
+      "symbol": "MPXL.JK",
+      "date": "2026-11-27",
+      "open": 282.0,
+      "high": 310.0,
+      "low": 282.0,
+      "close": 306.0,
+      "volume": 24724900.0
+    },
+    {
+      "symbol": "MPXL.JK",
+      "date": "2026-11-30",
+      "open": 308.0,
+      "high": 310.0,
+      "low": 286.0,
+      "close": 286.0,
+      "volume": 5131300.0
     }
   ],
   "MRAT.JK": [
@@ -1249675,24 +1249684,6 @@
   "MSIE.JK": [
     {
       "symbol": "MSIE.JK",
-      "date": "2025-11-27",
-      "open": 46.0,
-      "high": 48.0,
-      "low": 46.0,
-      "close": 47.0,
-      "volume": 2484800.0
-    },
-    {
-      "symbol": "MSIE.JK",
-      "date": "2025-11-28",
-      "open": 46.0,
-      "high": 47.0,
-      "low": 45.0,
-      "close": 46.0,
-      "volume": 3581200.0
-    },
-    {
-      "symbol": "MSIE.JK",
       "date": "2025-12-01",
       "open": 45.0,
       "high": 50.0,
@@ -1251823,6 +1251814,24 @@
       "low": 70.0,
       "close": 71.0,
       "volume": 3577500.0
+    },
+    {
+      "symbol": "MSIE.JK",
+      "date": "2026-11-27",
+      "open": 74.0,
+      "high": 78.0,
+      "low": 71.0,
+      "close": 78.0,
+      "volume": 1742600.0
+    },
+    {
+      "symbol": "MSIE.JK",
+      "date": "2026-11-30",
+      "open": 82.0,
+      "high": 85.0,
+      "low": 82.0,
+      "close": 85.0,
+      "volume": 1507400.0
     }
   ],
   "MSIN.JK": [
@@ -1277745,24 +1277754,6 @@
   "MUTU.JK": [
     {
       "symbol": "MUTU.JK",
-      "date": "2025-11-27",
-      "open": 121.0,
-      "high": 126.0,
-      "low": 120.0,
-      "close": 124.0,
-      "volume": 8708000.0
-    },
-    {
-      "symbol": "MUTU.JK",
-      "date": "2025-11-28",
-      "open": 126.0,
-      "high": 128.0,
-      "low": 123.0,
-      "close": 123.0,
-      "volume": 7761400.0
-    },
-    {
-      "symbol": "MUTU.JK",
       "date": "2025-12-01",
       "open": 126.0,
       "high": 126.0,
@@ -1279893,6 +1279884,24 @@
       "low": 100.0,
       "close": 104.0,
       "volume": 7984500.0
+    },
+    {
+      "symbol": "MUTU.JK",
+      "date": "2026-11-27",
+      "open": 103.0,
+      "high": 109.0,
+      "low": 103.0,
+      "close": 105.0,
+      "volume": 9514300.0
+    },
+    {
+      "symbol": "MUTU.JK",
+      "date": "2026-11-30",
+      "open": 106.0,
+      "high": 109.0,
+      "low": 105.0,
+      "close": 106.0,
+      "volume": 11614000.0
     }
   ],
   "MYOH.JK": [
@@ -1297185,24 +1297194,6 @@
   "NAYZ.JK": [
     {
       "symbol": "NAYZ.JK",
-      "date": "2025-11-27",
-      "open": 64.0,
-      "high": 68.0,
-      "low": 59.0,
-      "close": 65.0,
-      "volume": 61427700.0
-    },
-    {
-      "symbol": "NAYZ.JK",
-      "date": "2025-11-28",
-      "open": 67.0,
-      "high": 68.0,
-      "low": 63.0,
-      "close": 63.0,
-      "volume": 13485400.0
-    },
-    {
-      "symbol": "NAYZ.JK",
       "date": "2025-12-01",
       "open": 59.0,
       "high": 64.0,
@@ -1299333,6 +1299324,24 @@
       "low": 82.0,
       "close": 82.0,
       "volume": 115756000.0
+    },
+    {
+      "symbol": "NAYZ.JK",
+      "date": "2026-11-27",
+      "open": 83.0,
+      "high": 83.0,
+      "low": 74.0,
+      "close": 74.0,
+      "volume": 118243200.0
+    },
+    {
+      "symbol": "NAYZ.JK",
+      "date": "2026-11-30",
+      "open": 75.0,
+      "high": 76.0,
+      "low": 69.0,
+      "close": 73.0,
+      "volume": 53301700.0
     }
   ],
   "NCKL.JK": [
@@ -1318796,24 +1318805,6 @@
   "NINE.JK": [
     {
       "symbol": "NINE.JK",
-      "date": "2025-11-27",
-      "open": 310.0,
-      "high": 310.0,
-      "low": 310.0,
-      "close": 310.0,
-      "volume": 0.0
-    },
-    {
-      "symbol": "NINE.JK",
-      "date": "2025-11-28",
-      "open": 310.0,
-      "high": 310.0,
-      "low": 310.0,
-      "close": 310.0,
-      "volume": 0.0
-    },
-    {
-      "symbol": "NINE.JK",
       "date": "2025-12-01",
       "open": 310.0,
       "high": 310.0,
@@ -1320944,6 +1320935,24 @@
       "low": 59.0,
       "close": 59.0,
       "volume": 10271000.0
+    },
+    {
+      "symbol": "NINE.JK",
+      "date": "2026-11-27",
+      "open": 64.0,
+      "high": 64.0,
+      "low": 59.0,
+      "close": 60.0,
+      "volume": 2292700.0
+    },
+    {
+      "symbol": "NINE.JK",
+      "date": "2026-11-30",
+      "open": 61.0,
+      "high": 62.0,
+      "low": 60.0,
+      "close": 61.0,
+      "volume": 1824900.0
     }
   ],
   "NIRO.JK": [
@@ -1340407,24 +1340416,6 @@
   "OBAT.JK": [
     {
       "symbol": "OBAT.JK",
-      "date": "2025-11-27",
-      "open": 422.0,
-      "high": 426.0,
-      "low": 420.0,
-      "close": 426.0,
-      "volume": 806700.0
-    },
-    {
-      "symbol": "OBAT.JK",
-      "date": "2025-11-28",
-      "open": 426.0,
-      "high": 426.0,
-      "low": 420.0,
-      "close": 424.0,
-      "volume": 438200.0
-    },
-    {
-      "symbol": "OBAT.JK",
       "date": "2025-12-01",
       "open": 424.0,
       "high": 428.0,
@@ -1342555,27 +1342546,27 @@
       "low": 242.0,
       "close": 242.0,
       "volume": 39800.0
+    },
+    {
+      "symbol": "OBAT.JK",
+      "date": "2026-11-27",
+      "open": 242.0,
+      "high": 246.0,
+      "low": 242.0,
+      "close": 242.0,
+      "volume": 65400.0
+    },
+    {
+      "symbol": "OBAT.JK",
+      "date": "2026-11-30",
+      "open": 244.0,
+      "high": 248.0,
+      "low": 238.0,
+      "close": 242.0,
+      "volume": 165000.0
     }
   ],
   "OBMD.JK": [
-    {
-      "symbol": "OBMD.JK",
-      "date": "2025-11-27",
-      "open": 260.0,
-      "high": 262.0,
-      "low": 252.0,
-      "close": 254.0,
-      "volume": 1244300.0
-    },
-    {
-      "symbol": "OBMD.JK",
-      "date": "2025-11-28",
-      "open": 258.0,
-      "high": 258.0,
-      "low": 236.0,
-      "close": 248.0,
-      "volume": 1346700.0
-    },
     {
       "symbol": "OBMD.JK",
       "date": "2025-12-01",
@@ -1344708,27 +1344699,27 @@
       "low": 141.0,
       "close": 143.0,
       "volume": 449000.0
+    },
+    {
+      "symbol": "OBMD.JK",
+      "date": "2026-11-27",
+      "open": 143.0,
+      "high": 148.0,
+      "low": 141.0,
+      "close": 143.0,
+      "volume": 225600.0
+    },
+    {
+      "symbol": "OBMD.JK",
+      "date": "2026-11-30",
+      "open": 149.0,
+      "high": 149.0,
+      "low": 143.0,
+      "close": 145.0,
+      "volume": 59900.0
     }
   ],
   "OILS.JK": [
-    {
-      "symbol": "OILS.JK",
-      "date": "2025-11-27",
-      "open": 256.0,
-      "high": 302.0,
-      "low": 254.0,
-      "close": 288.0,
-      "volume": 121129700.0
-    },
-    {
-      "symbol": "OILS.JK",
-      "date": "2025-11-28",
-      "open": 288.0,
-      "high": 290.0,
-      "low": 264.0,
-      "close": 266.0,
-      "volume": 20496800.0
-    },
     {
       "symbol": "OILS.JK",
       "date": "2025-12-01",
@@ -1346861,6 +1346852,24 @@
       "low": 230.0,
       "close": 238.0,
       "volume": 834300.0
+    },
+    {
+      "symbol": "OILS.JK",
+      "date": "2026-11-27",
+      "open": 240.0,
+      "high": 240.0,
+      "low": 230.0,
+      "close": 232.0,
+      "volume": 847600.0
+    },
+    {
+      "symbol": "OILS.JK",
+      "date": "2026-11-30",
+      "open": 234.0,
+      "high": 242.0,
+      "low": 232.0,
+      "close": 238.0,
+      "volume": 1275500.0
     }
   ],
   "OKAS.JK": [
@@ -1359838,24 +1359847,6 @@
   "PADA.JK": [
     {
       "symbol": "PADA.JK",
-      "date": "2025-11-27",
-      "open": 178.0,
-      "high": 178.0,
-      "low": 178.0,
-      "close": 178.0,
-      "volume": 0.0
-    },
-    {
-      "symbol": "PADA.JK",
-      "date": "2025-11-28",
-      "open": 198.0,
-      "high": 230.0,
-      "low": 170.0,
-      "close": 200.0,
-      "volume": 480172000.0
-    },
-    {
-      "symbol": "PADA.JK",
       "date": "2025-12-01",
       "open": 200.0,
       "high": 200.0,
@@ -1361986,6 +1361977,24 @@
       "low": 83.0,
       "close": 86.0,
       "volume": 18343500.0
+    },
+    {
+      "symbol": "PADA.JK",
+      "date": "2026-11-27",
+      "open": 86.0,
+      "high": 88.0,
+      "low": 84.0,
+      "close": 86.0,
+      "volume": 3762400.0
+    },
+    {
+      "symbol": "PADA.JK",
+      "date": "2026-11-30",
+      "open": 88.0,
+      "high": 90.0,
+      "low": 86.0,
+      "close": 89.0,
+      "volume": 9093900.0
     }
   ],
   "PADI.JK": [
@@ -1374963,24 +1374972,6 @@
   "PART.JK": [
     {
       "symbol": "PART.JK",
-      "date": "2025-11-27",
-      "open": 130.0,
-      "high": 130.0,
-      "low": 125.0,
-      "close": 128.0,
-      "volume": 40273100.0
-    },
-    {
-      "symbol": "PART.JK",
-      "date": "2025-11-28",
-      "open": 128.0,
-      "high": 129.0,
-      "low": 126.0,
-      "close": 128.0,
-      "volume": 8144300.0
-    },
-    {
-      "symbol": "PART.JK",
       "date": "2025-12-01",
       "open": 128.0,
       "high": 129.0,
@@ -1377111,6 +1377102,24 @@
       "low": 74.0,
       "close": 74.0,
       "volume": 6067200.0
+    },
+    {
+      "symbol": "PART.JK",
+      "date": "2026-11-27",
+      "open": 74.0,
+      "high": 74.0,
+      "low": 69.0,
+      "close": 72.0,
+      "volume": 17698900.0
+    },
+    {
+      "symbol": "PART.JK",
+      "date": "2026-11-30",
+      "open": 72.0,
+      "high": 96.0,
+      "low": 72.0,
+      "close": 88.0,
+      "volume": 259069500.0
     }
   ],
   "PBID.JK": [
@@ -1394403,24 +1394412,6 @@
   "PEVE.JK": [
     {
       "symbol": "PEVE.JK",
-      "date": "2025-11-27",
-      "open": 500.0,
-      "high": 505.0,
-      "low": 498.0,
-      "close": 505.0,
-      "volume": 43900.0
-    },
-    {
-      "symbol": "PEVE.JK",
-      "date": "2025-11-28",
-      "open": 505.0,
-      "high": 505.0,
-      "low": 498.0,
-      "close": 505.0,
-      "volume": 185300.0
-    },
-    {
-      "symbol": "PEVE.JK",
       "date": "2025-12-01",
       "open": 498.0,
       "high": 505.0,
@@ -1396551,6 +1396542,24 @@
       "low": 306.0,
       "close": 320.0,
       "volume": 137300.0
+    },
+    {
+      "symbol": "PEVE.JK",
+      "date": "2026-11-27",
+      "open": 320.0,
+      "high": 320.0,
+      "low": 310.0,
+      "close": 312.0,
+      "volume": 4400.0
+    },
+    {
+      "symbol": "PEVE.JK",
+      "date": "2026-11-30",
+      "open": 312.0,
+      "high": 348.0,
+      "low": 312.0,
+      "close": 320.0,
+      "volume": 47500.0
     }
   ],
   "PGAS.JK": [
@@ -1413852,24 +1413861,6 @@
   "PJHB.JK": [
     {
       "symbol": "PJHB.JK",
-      "date": "2025-11-27",
-      "open": 575.0,
-      "high": 625.0,
-      "low": 555.0,
-      "close": 595.0,
-      "volume": 115030300.0
-    },
-    {
-      "symbol": "PJHB.JK",
-      "date": "2025-11-28",
-      "open": 595.0,
-      "high": 615.0,
-      "low": 590.0,
-      "close": 595.0,
-      "volume": 89453600.0
-    },
-    {
-      "symbol": "PJHB.JK",
       "date": "2025-12-01",
       "open": 595.0,
       "high": 610.0,
@@ -1416000,6 +1415991,24 @@
       "low": 110.0,
       "close": 111.0,
       "volume": 544500.0
+    },
+    {
+      "symbol": "PJHB.JK",
+      "date": "2026-11-27",
+      "open": 112.0,
+      "high": 113.0,
+      "low": 111.0,
+      "close": 113.0,
+      "volume": 695300.0
+    },
+    {
+      "symbol": "PJHB.JK",
+      "date": "2026-11-30",
+      "open": 113.0,
+      "high": 116.0,
+      "low": 110.0,
+      "close": 112.0,
+      "volume": 1535900.0
     }
   ],
   "PKPK.JK": [
@@ -1426797,24 +1426806,6 @@
   "PMUI.JK": [
     {
       "symbol": "PMUI.JK",
-      "date": "2025-11-27",
-      "open": 146.0,
-      "high": 147.0,
-      "low": 145.0,
-      "close": 145.0,
-      "volume": 2565200.0
-    },
-    {
-      "symbol": "PMUI.JK",
-      "date": "2025-11-28",
-      "open": 147.0,
-      "high": 149.0,
-      "low": 144.0,
-      "close": 149.0,
-      "volume": 7568700.0
-    },
-    {
-      "symbol": "PMUI.JK",
       "date": "2025-12-01",
       "open": 149.0,
       "high": 154.0,
@@ -1428945,6 +1428936,24 @@
       "low": 79.0,
       "close": 80.0,
       "volume": 491400.0
+    },
+    {
+      "symbol": "PMUI.JK",
+      "date": "2026-11-27",
+      "open": 79.0,
+      "high": 81.0,
+      "low": 79.0,
+      "close": 80.0,
+      "volume": 601200.0
+    },
+    {
+      "symbol": "PMUI.JK",
+      "date": "2026-11-30",
+      "open": 80.0,
+      "high": 82.0,
+      "low": 79.0,
+      "close": 79.0,
+      "volume": 699900.0
     }
   ],
   "PNBN.JK": [
@@ -1461344,24 +1461353,6 @@
   "PPRI.JK": [
     {
       "symbol": "PPRI.JK",
-      "date": "2025-11-27",
-      "open": 330.0,
-      "high": 332.0,
-      "low": 310.0,
-      "close": 312.0,
-      "volume": 12615100.0
-    },
-    {
-      "symbol": "PPRI.JK",
-      "date": "2025-11-28",
-      "open": 312.0,
-      "high": 318.0,
-      "low": 300.0,
-      "close": 310.0,
-      "volume": 8838700.0
-    },
-    {
-      "symbol": "PPRI.JK",
       "date": "2025-12-01",
       "open": 312.0,
       "high": 312.0,
@@ -1463492,6 +1463483,24 @@
       "low": 74.0,
       "close": 75.0,
       "volume": 20818000.0
+    },
+    {
+      "symbol": "PPRI.JK",
+      "date": "2026-11-27",
+      "open": 77.0,
+      "high": 79.0,
+      "low": 70.0,
+      "close": 71.0,
+      "volume": 42624200.0
+    },
+    {
+      "symbol": "PPRI.JK",
+      "date": "2026-11-30",
+      "open": 72.0,
+      "high": 74.0,
+      "low": 67.0,
+      "close": 67.0,
+      "volume": 62655000.0
     }
   ],
   "PPRO.JK": [
@@ -1470862,6 +1470871,24 @@
       "low": 101.0,
       "close": 103.0,
       "volume": 919700.0
+    },
+    {
+      "symbol": "PRDL.JK",
+      "date": "2026-11-27",
+      "open": 102.0,
+      "high": 104.0,
+      "low": 101.0,
+      "close": 103.0,
+      "volume": 1248000.0
+    },
+    {
+      "symbol": "PRDL.JK",
+      "date": "2026-11-30",
+      "open": 103.0,
+      "high": 105.0,
+      "low": 102.0,
+      "close": 104.0,
+      "volume": 2654900.0
     }
   ],
   "PRIM.JK": [
@@ -1494640,24 +1494667,6 @@
   "PTMR.JK": [
     {
       "symbol": "PTMR.JK",
-      "date": "2025-11-27",
-      "open": 374.0,
-      "high": 374.0,
-      "low": 374.0,
-      "close": 374.0,
-      "volume": 0.0
-    },
-    {
-      "symbol": "PTMR.JK",
-      "date": "2025-11-28",
-      "open": 374.0,
-      "high": 374.0,
-      "low": 374.0,
-      "close": 374.0,
-      "volume": 0.0
-    },
-    {
-      "symbol": "PTMR.JK",
       "date": "2025-12-01",
       "open": 374.0,
       "high": 374.0,
@@ -1496783,6 +1496792,24 @@
     {
       "symbol": "PTMR.JK",
       "date": "2026-11-26",
+      "open": 374.0,
+      "high": 374.0,
+      "low": 374.0,
+      "close": 374.0,
+      "volume": 0.0
+    },
+    {
+      "symbol": "PTMR.JK",
+      "date": "2026-11-27",
+      "open": 374.0,
+      "high": 374.0,
+      "low": 374.0,
+      "close": 374.0,
+      "volume": 0.0
+    },
+    {
+      "symbol": "PTMR.JK",
+      "date": "2026-11-30",
       "open": 374.0,
       "high": 374.0,
       "low": 374.0,
@@ -1498946,24 +1498973,6 @@
   "PTPS.JK": [
     {
       "symbol": "PTPS.JK",
-      "date": "2025-11-27",
-      "open": 204.0,
-      "high": 204.0,
-      "low": 199.0,
-      "close": 202.0,
-      "volume": 17581900.0
-    },
-    {
-      "symbol": "PTPS.JK",
-      "date": "2025-11-28",
-      "open": 199.0,
-      "high": 206.0,
-      "low": 199.0,
-      "close": 202.0,
-      "volume": 11960600.0
-    },
-    {
-      "symbol": "PTPS.JK",
       "date": "2025-12-01",
       "open": 202.0,
       "high": 202.0,
@@ -1501094,6 +1501103,24 @@
       "low": 117.0,
       "close": 118.0,
       "volume": 482600.0
+    },
+    {
+      "symbol": "PTPS.JK",
+      "date": "2026-11-27",
+      "open": 118.0,
+      "high": 121.0,
+      "low": 118.0,
+      "close": 120.0,
+      "volume": 468500.0
+    },
+    {
+      "symbol": "PTPS.JK",
+      "date": "2026-11-30",
+      "open": 120.0,
+      "high": 124.0,
+      "low": 120.0,
+      "close": 122.0,
+      "volume": 989300.0
     }
   ],
   "PTPW.JK": [
@@ -1524881,24 +1524908,6 @@
   "RAFI.JK": [
     {
       "symbol": "RAFI.JK",
-      "date": "2025-11-27",
-      "open": 30.0,
-      "high": 35.0,
-      "low": 30.0,
-      "close": 35.0,
-      "volume": 24727000.0
-    },
-    {
-      "symbol": "RAFI.JK",
-      "date": "2025-11-28",
-      "open": 34.0,
-      "high": 34.0,
-      "low": 32.0,
-      "close": 32.0,
-      "volume": 13546200.0
-    },
-    {
-      "symbol": "RAFI.JK",
       "date": "2025-12-01",
       "open": 32.0,
       "high": 34.0,
@@ -1527024,6 +1527033,24 @@
     {
       "symbol": "RAFI.JK",
       "date": "2026-11-26",
+      "open": 36.0,
+      "high": 36.0,
+      "low": 36.0,
+      "close": 36.0,
+      "volume": 0.0
+    },
+    {
+      "symbol": "RAFI.JK",
+      "date": "2026-11-27",
+      "open": 36.0,
+      "high": 36.0,
+      "low": 36.0,
+      "close": 36.0,
+      "volume": 0.0
+    },
+    {
+      "symbol": "RAFI.JK",
+      "date": "2026-11-30",
       "open": 36.0,
       "high": 36.0,
       "low": 36.0,
@@ -1538602,24 +1538629,6 @@
   "RCCC.JK": [
     {
       "symbol": "RCCC.JK",
-      "date": "2025-11-27",
-      "open": 195.0,
-      "high": 214.0,
-      "low": 195.0,
-      "close": 214.0,
-      "volume": 7032600.0
-    },
-    {
-      "symbol": "RCCC.JK",
-      "date": "2025-11-28",
-      "open": 214.0,
-      "high": 234.0,
-      "low": 214.0,
-      "close": 234.0,
-      "volume": 3000400.0
-    },
-    {
-      "symbol": "RCCC.JK",
       "date": "2025-12-01",
       "open": 252.0,
       "high": 252.0,
@@ -1540750,6 +1540759,24 @@
       "low": 65.0,
       "close": 67.0,
       "volume": 441100.0
+    },
+    {
+      "symbol": "RCCC.JK",
+      "date": "2026-11-27",
+      "open": 66.0,
+      "high": 67.0,
+      "low": 65.0,
+      "close": 67.0,
+      "volume": 700400.0
+    },
+    {
+      "symbol": "RCCC.JK",
+      "date": "2026-11-30",
+      "open": 67.0,
+      "high": 68.0,
+      "low": 66.0,
+      "close": 68.0,
+      "volume": 1684700.0
     }
   ],
   "RDTX.JK": [
@@ -1545070,24 +1545097,6 @@
   "RELF.JK": [
     {
       "symbol": "RELF.JK",
-      "date": "2025-11-27",
-      "open": 43.0,
-      "high": 43.0,
-      "low": 41.0,
-      "close": 43.0,
-      "volume": 3113800.0
-    },
-    {
-      "symbol": "RELF.JK",
-      "date": "2025-11-28",
-      "open": 43.0,
-      "high": 43.0,
-      "low": 41.0,
-      "close": 42.0,
-      "volume": 4654000.0
-    },
-    {
-      "symbol": "RELF.JK",
       "date": "2025-12-01",
       "open": 42.0,
       "high": 43.0,
@@ -1547218,6 +1547227,24 @@
       "low": 30.0,
       "close": 33.0,
       "volume": 32618100.0
+    },
+    {
+      "symbol": "RELF.JK",
+      "date": "2026-11-27",
+      "open": 33.0,
+      "high": 34.0,
+      "low": 32.0,
+      "close": 34.0,
+      "volume": 2824000.0
+    },
+    {
+      "symbol": "RELF.JK",
+      "date": "2026-11-30",
+      "open": 33.0,
+      "high": 37.0,
+      "low": 33.0,
+      "close": 34.0,
+      "volume": 17196200.0
     }
   ],
   "RELI.JK": [
@@ -1549385,24 +1549412,6 @@
   "RGAS.JK": [
     {
       "symbol": "RGAS.JK",
-      "date": "2025-11-27",
-      "open": 99.0,
-      "high": 100.0,
-      "low": 98.0,
-      "close": 100.0,
-      "volume": 4812500.0
-    },
-    {
-      "symbol": "RGAS.JK",
-      "date": "2025-11-28",
-      "open": 100.0,
-      "high": 100.0,
-      "low": 99.0,
-      "close": 99.0,
-      "volume": 1665300.0
-    },
-    {
-      "symbol": "RGAS.JK",
       "date": "2025-12-01",
       "open": 100.0,
       "high": 102.0,
@@ -1551533,6 +1551542,24 @@
       "low": 63.0,
       "close": 65.0,
       "volume": 4434300.0
+    },
+    {
+      "symbol": "RGAS.JK",
+      "date": "2026-11-27",
+      "open": 70.0,
+      "high": 76.0,
+      "low": 67.0,
+      "close": 68.0,
+      "volume": 37642100.0
+    },
+    {
+      "symbol": "RGAS.JK",
+      "date": "2026-11-30",
+      "open": 70.0,
+      "high": 71.0,
+      "low": 67.0,
+      "close": 67.0,
+      "volume": 7802000.0
     }
   ],
   "RICY.JK": [
@@ -1572942,24 +1572969,6 @@
   "RSCH.JK": [
     {
       "symbol": "RSCH.JK",
-      "date": "2025-11-27",
-      "open": 408.0,
-      "high": 412.0,
-      "low": 400.0,
-      "close": 404.0,
-      "volume": 9682800.0
-    },
-    {
-      "symbol": "RSCH.JK",
-      "date": "2025-11-28",
-      "open": 404.0,
-      "high": 412.0,
-      "low": 392.0,
-      "close": 398.0,
-      "volume": 7211600.0
-    },
-    {
-      "symbol": "RSCH.JK",
       "date": "2025-12-01",
       "open": 398.0,
       "high": 402.0,
@@ -1575090,6 +1575099,24 @@
       "low": 212.0,
       "close": 218.0,
       "volume": 6753600.0
+    },
+    {
+      "symbol": "RSCH.JK",
+      "date": "2026-11-27",
+      "open": 218.0,
+      "high": 218.0,
+      "low": 208.0,
+      "close": 218.0,
+      "volume": 5787800.0
+    },
+    {
+      "symbol": "RSCH.JK",
+      "date": "2026-11-30",
+      "open": 218.0,
+      "high": 220.0,
+      "low": 214.0,
+      "close": 218.0,
+      "volume": 10891200.0
     }
   ],
   "RSGK.JK": [
@@ -1657215,24 +1657242,6 @@
   "SMGA.JK": [
     {
       "symbol": "SMGA.JK",
-      "date": "2025-11-27",
-      "open": 103.0,
-      "high": 106.0,
-      "low": 102.0,
-      "close": 104.0,
-      "volume": 44960800.0
-    },
-    {
-      "symbol": "SMGA.JK",
-      "date": "2025-11-28",
-      "open": 105.0,
-      "high": 115.0,
-      "low": 103.0,
-      "close": 115.0,
-      "volume": 207262200.0
-    },
-    {
-      "symbol": "SMGA.JK",
       "date": "2025-12-01",
       "open": 116.0,
       "high": 117.0,
@@ -1659363,6 +1659372,24 @@
       "low": 58.0,
       "close": 59.0,
       "volume": 3435700.0
+    },
+    {
+      "symbol": "SMGA.JK",
+      "date": "2026-11-27",
+      "open": 60.0,
+      "high": 60.0,
+      "low": 57.0,
+      "close": 59.0,
+      "volume": 3244100.0
+    },
+    {
+      "symbol": "SMGA.JK",
+      "date": "2026-11-30",
+      "open": 59.0,
+      "high": 60.0,
+      "low": 58.0,
+      "close": 59.0,
+      "volume": 7421900.0
     }
   ],
   "SMGR.JK": [
@@ -1668016,24 +1668043,6 @@
   "SMLE.JK": [
     {
       "symbol": "SMLE.JK",
-      "date": "2025-11-27",
-      "open": 272.0,
-      "high": 276.0,
-      "low": 258.0,
-      "close": 272.0,
-      "volume": 13548800.0
-    },
-    {
-      "symbol": "SMLE.JK",
-      "date": "2025-11-28",
-      "open": 274.0,
-      "high": 284.0,
-      "low": 272.0,
-      "close": 274.0,
-      "volume": 14437100.0
-    },
-    {
-      "symbol": "SMLE.JK",
       "date": "2025-12-01",
       "open": 274.0,
       "high": 276.0,
@@ -1670164,6 +1670173,24 @@
       "low": 113.0,
       "close": 113.0,
       "volume": 8911900.0
+    },
+    {
+      "symbol": "SMLE.JK",
+      "date": "2026-11-27",
+      "open": 112.0,
+      "high": 118.0,
+      "low": 110.0,
+      "close": 116.0,
+      "volume": 7759900.0
+    },
+    {
+      "symbol": "SMLE.JK",
+      "date": "2026-11-30",
+      "open": 115.0,
+      "high": 125.0,
+      "low": 113.0,
+      "close": 121.0,
+      "volume": 3171200.0
     }
   ],
   "SMMA.JK": [
@@ -1687465,24 +1687492,6 @@
   "SOLA.JK": [
     {
       "symbol": "SOLA.JK",
-      "date": "2025-11-27",
-      "open": 129.0,
-      "high": 130.0,
-      "low": 128.0,
-      "close": 128.0,
-      "volume": 5632100.0
-    },
-    {
-      "symbol": "SOLA.JK",
-      "date": "2025-11-28",
-      "open": 129.0,
-      "high": 131.0,
-      "low": 126.0,
-      "close": 127.0,
-      "volume": 9632000.0
-    },
-    {
-      "symbol": "SOLA.JK",
       "date": "2025-12-01",
       "open": 128.0,
       "high": 128.0,
@@ -1689613,6 +1689622,24 @@
       "low": 68.0,
       "close": 68.0,
       "volume": 2850000.0
+    },
+    {
+      "symbol": "SOLA.JK",
+      "date": "2026-11-27",
+      "open": 68.0,
+      "high": 69.0,
+      "low": 66.0,
+      "close": 67.0,
+      "volume": 3324900.0
+    },
+    {
+      "symbol": "SOLA.JK",
+      "date": "2026-11-30",
+      "open": 68.0,
+      "high": 69.0,
+      "low": 66.0,
+      "close": 67.0,
+      "volume": 3747500.0
     }
   ],
   "SONA.JK": [
@@ -1696104,24 +1696131,6 @@
   "SOUL.JK": [
     {
       "symbol": "SOUL.JK",
-      "date": "2025-11-27",
-      "open": 89.0,
-      "high": 91.0,
-      "low": 87.0,
-      "close": 91.0,
-      "volume": 1361600.0
-    },
-    {
-      "symbol": "SOUL.JK",
-      "date": "2025-11-28",
-      "open": 91.0,
-      "high": 91.0,
-      "low": 87.0,
-      "close": 89.0,
-      "volume": 1185000.0
-    },
-    {
-      "symbol": "SOUL.JK",
       "date": "2025-12-01",
       "open": 89.0,
       "high": 92.0,
@@ -1698247,6 +1698256,24 @@
     {
       "symbol": "SOUL.JK",
       "date": "2026-11-26",
+      "open": 37.0,
+      "high": 37.0,
+      "low": 37.0,
+      "close": 37.0,
+      "volume": 0.0
+    },
+    {
+      "symbol": "SOUL.JK",
+      "date": "2026-11-27",
+      "open": 37.0,
+      "high": 37.0,
+      "low": 37.0,
+      "close": 37.0,
+      "volume": 0.0
+    },
+    {
+      "symbol": "SOUL.JK",
+      "date": "2026-11-30",
       "open": 37.0,
       "high": 37.0,
       "low": 37.0,
@@ -1700419,24 +1700446,6 @@
   "SPRE.JK": [
     {
       "symbol": "SPRE.JK",
-      "date": "2025-11-27",
-      "open": 116.0,
-      "high": 121.0,
-      "low": 116.0,
-      "close": 119.0,
-      "volume": 1546200.0
-    },
-    {
-      "symbol": "SPRE.JK",
-      "date": "2025-11-28",
-      "open": 119.0,
-      "high": 122.0,
-      "low": 117.0,
-      "close": 120.0,
-      "volume": 3220000.0
-    },
-    {
-      "symbol": "SPRE.JK",
       "date": "2025-12-01",
       "open": 108.0,
       "high": 120.0,
@@ -1702567,6 +1702576,24 @@
       "low": 77.0,
       "close": 79.0,
       "volume": 3878400.0
+    },
+    {
+      "symbol": "SPRE.JK",
+      "date": "2026-11-27",
+      "open": 84.0,
+      "high": 86.0,
+      "low": 79.0,
+      "close": 86.0,
+      "volume": 1501800.0
+    },
+    {
+      "symbol": "SPRE.JK",
+      "date": "2026-11-30",
+      "open": 94.0,
+      "high": 94.0,
+      "low": 92.0,
+      "close": 94.0,
+      "volume": 6232800.0
     }
   ],
   "SPTO.JK": [
@@ -1743353,24 +1743380,6 @@
   "SWID.JK": [
     {
       "symbol": "SWID.JK",
-      "date": "2025-11-27",
-      "open": 133.0,
-      "high": 145.0,
-      "low": 129.0,
-      "close": 133.0,
-      "volume": 27464400.0
-    },
-    {
-      "symbol": "SWID.JK",
-      "date": "2025-11-28",
-      "open": 133.0,
-      "high": 133.0,
-      "low": 122.0,
-      "close": 123.0,
-      "volume": 9455400.0
-    },
-    {
-      "symbol": "SWID.JK",
       "date": "2025-12-01",
       "open": 124.0,
       "high": 141.0,
@@ -1745501,6 +1745510,24 @@
       "low": 89.0,
       "close": 89.0,
       "volume": 404300.0
+    },
+    {
+      "symbol": "SWID.JK",
+      "date": "2026-11-27",
+      "open": 89.0,
+      "high": 91.0,
+      "low": 89.0,
+      "close": 90.0,
+      "volume": 149400.0
+    },
+    {
+      "symbol": "SWID.JK",
+      "date": "2026-11-30",
+      "open": 91.0,
+      "high": 92.0,
+      "low": 89.0,
+      "close": 90.0,
+      "volume": 406600.0
     }
   ],
   "TALF.JK": [
@@ -1784368,24 +1784395,6 @@
   "TGUK.JK": [
     {
       "symbol": "TGUK.JK",
-      "date": "2025-11-27",
-      "open": 137.0,
-      "high": 137.0,
-      "low": 137.0,
-      "close": 137.0,
-      "volume": 0.0
-    },
-    {
-      "symbol": "TGUK.JK",
-      "date": "2025-11-28",
-      "open": 137.0,
-      "high": 137.0,
-      "low": 137.0,
-      "close": 137.0,
-      "volume": 0.0
-    },
-    {
-      "symbol": "TGUK.JK",
       "date": "2025-12-01",
       "open": 137.0,
       "high": 137.0,
@@ -1786516,6 +1786525,24 @@
       "low": 87.0,
       "close": 90.0,
       "volume": 18079300.0
+    },
+    {
+      "symbol": "TGUK.JK",
+      "date": "2026-11-27",
+      "open": 90.0,
+      "high": 91.0,
+      "low": 85.0,
+      "close": 87.0,
+      "volume": 14102700.0
+    },
+    {
+      "symbol": "TGUK.JK",
+      "date": "2026-11-30",
+      "open": 88.0,
+      "high": 92.0,
+      "low": 86.0,
+      "close": 87.0,
+      "volume": 14289300.0
     }
   ],
   "TIFA.JK": [
@@ -1810285,24 +1810312,6 @@
   "TOOL.JK": [
     {
       "symbol": "TOOL.JK",
-      "date": "2025-11-27",
-      "open": 65.0,
-      "high": 65.0,
-      "low": 63.0,
-      "close": 63.0,
-      "volume": 7069500.0
-    },
-    {
-      "symbol": "TOOL.JK",
-      "date": "2025-11-28",
-      "open": 63.0,
-      "high": 64.0,
-      "low": 62.0,
-      "close": 63.0,
-      "volume": 3399900.0
-    },
-    {
-      "symbol": "TOOL.JK",
       "date": "2025-12-01",
       "open": 63.0,
       "high": 64.0,
@@ -1812433,6 +1812442,24 @@
       "low": 40.0,
       "close": 41.0,
       "volume": 1621900.0
+    },
+    {
+      "symbol": "TOOL.JK",
+      "date": "2026-11-27",
+      "open": 41.0,
+      "high": 45.0,
+      "low": 40.0,
+      "close": 40.0,
+      "volume": 10779400.0
+    },
+    {
+      "symbol": "TOOL.JK",
+      "date": "2026-11-30",
+      "open": 40.0,
+      "high": 42.0,
+      "low": 40.0,
+      "close": 41.0,
+      "volume": 2104900.0
     }
   ],
   "TOPS.JK": [
@@ -1814591,24 +1814618,6 @@
   "TOSK.JK": [
     {
       "symbol": "TOSK.JK",
-      "date": "2025-11-27",
-      "open": 72.0,
-      "high": 72.0,
-      "low": 69.0,
-      "close": 70.0,
-      "volume": 23470200.0
-    },
-    {
-      "symbol": "TOSK.JK",
-      "date": "2025-11-28",
-      "open": 71.0,
-      "high": 71.0,
-      "low": 68.0,
-      "close": 68.0,
-      "volume": 25072800.0
-    },
-    {
-      "symbol": "TOSK.JK",
       "date": "2025-12-01",
       "open": 68.0,
       "high": 74.0,
@@ -1816739,6 +1816748,24 @@
       "low": 62.0,
       "close": 63.0,
       "volume": 5210100.0
+    },
+    {
+      "symbol": "TOSK.JK",
+      "date": "2026-11-27",
+      "open": 63.0,
+      "high": 67.0,
+      "low": 62.0,
+      "close": 63.0,
+      "volume": 7531300.0
+    },
+    {
+      "symbol": "TOSK.JK",
+      "date": "2026-11-30",
+      "open": 63.0,
+      "high": 64.0,
+      "low": 63.0,
+      "close": 63.0,
+      "volume": 4727900.0
     }
   ],
   "TOTL.JK": [
@@ -1840517,24 +1840544,6 @@
   "TRON.JK": [
     {
       "symbol": "TRON.JK",
-      "date": "2025-11-27",
-      "open": 91.0,
-      "high": 91.0,
-      "low": 85.0,
-      "close": 87.0,
-      "volume": 26864100.0
-    },
-    {
-      "symbol": "TRON.JK",
-      "date": "2025-11-28",
-      "open": 87.0,
-      "high": 87.0,
-      "low": 82.0,
-      "close": 84.0,
-      "volume": 14735600.0
-    },
-    {
-      "symbol": "TRON.JK",
       "date": "2025-12-01",
       "open": 84.0,
       "high": 88.0,
@@ -1842665,6 +1842674,24 @@
       "low": 76.0,
       "close": 78.0,
       "volume": 38474300.0
+    },
+    {
+      "symbol": "TRON.JK",
+      "date": "2026-11-27",
+      "open": 82.0,
+      "high": 89.0,
+      "low": 77.0,
+      "close": 80.0,
+      "volume": 109696100.0
+    },
+    {
+      "symbol": "TRON.JK",
+      "date": "2026-11-30",
+      "open": 82.0,
+      "high": 82.0,
+      "low": 79.0,
+      "close": 80.0,
+      "volume": 20626200.0
     }
   ],
   "TRST.JK": [
@@ -1855624,24 +1855651,6 @@
   "TYRE.JK": [
     {
       "symbol": "TYRE.JK",
-      "date": "2025-11-27",
-      "open": 125.0,
-      "high": 125.0,
-      "low": 122.0,
-      "close": 125.0,
-      "volume": 127200.0
-    },
-    {
-      "symbol": "TYRE.JK",
-      "date": "2025-11-28",
-      "open": 125.0,
-      "high": 129.0,
-      "low": 123.0,
-      "close": 126.0,
-      "volume": 418400.0
-    },
-    {
-      "symbol": "TYRE.JK",
       "date": "2025-12-01",
       "open": 125.0,
       "high": 132.0,
@@ -1857772,6 +1857781,24 @@
       "low": 86.0,
       "close": 89.0,
       "volume": 606500.0
+    },
+    {
+      "symbol": "TYRE.JK",
+      "date": "2026-11-27",
+      "open": 92.0,
+      "high": 95.0,
+      "low": 88.0,
+      "close": 91.0,
+      "volume": 1282000.0
+    },
+    {
+      "symbol": "TYRE.JK",
+      "date": "2026-11-30",
+      "open": 90.0,
+      "high": 91.0,
+      "low": 89.0,
+      "close": 91.0,
+      "volume": 380000.0
     }
   ],
   "UANG.JK": [
@@ -1885883,24 +1885910,6 @@
   "VAST.JK": [
     {
       "symbol": "VAST.JK",
-      "date": "2025-11-27",
-      "open": 148.0,
-      "high": 150.0,
-      "low": 144.0,
-      "close": 148.0,
-      "volume": 59300.0
-    },
-    {
-      "symbol": "VAST.JK",
-      "date": "2025-11-28",
-      "open": 147.0,
-      "high": 149.0,
-      "low": 147.0,
-      "close": 148.0,
-      "volume": 46700.0
-    },
-    {
-      "symbol": "VAST.JK",
       "date": "2025-12-01",
       "open": 147.0,
       "high": 148.0,
@@ -1888031,27 +1888040,27 @@
       "low": 96.0,
       "close": 96.0,
       "volume": 96800.0
+    },
+    {
+      "symbol": "VAST.JK",
+      "date": "2026-11-27",
+      "open": 98.0,
+      "high": 110.0,
+      "low": 95.0,
+      "close": 95.0,
+      "volume": 6648900.0
+    },
+    {
+      "symbol": "VAST.JK",
+      "date": "2026-11-30",
+      "open": 97.0,
+      "high": 100.0,
+      "low": 95.0,
+      "close": 100.0,
+      "volume": 917300.0
     }
   ],
   "VERN.JK": [
-    {
-      "symbol": "VERN.JK",
-      "date": "2025-11-27",
-      "open": 128.0,
-      "high": 132.0,
-      "low": 126.0,
-      "close": 129.0,
-      "volume": 2070000.0
-    },
-    {
-      "symbol": "VERN.JK",
-      "date": "2025-11-28",
-      "open": 129.0,
-      "high": 135.0,
-      "low": 126.0,
-      "close": 126.0,
-      "volume": 5269700.0
-    },
     {
       "symbol": "VERN.JK",
       "date": "2025-12-01",
@@ -1890184,6 +1890193,24 @@
       "low": 115.0,
       "close": 122.0,
       "volume": 1974700.0
+    },
+    {
+      "symbol": "VERN.JK",
+      "date": "2026-11-27",
+      "open": 121.0,
+      "high": 122.0,
+      "low": 117.0,
+      "close": 119.0,
+      "volume": 202000.0
+    },
+    {
+      "symbol": "VERN.JK",
+      "date": "2026-11-30",
+      "open": 120.0,
+      "high": 125.0,
+      "low": 118.0,
+      "close": 121.0,
+      "volume": 13151000.0
     }
   ],
   "VICI.JK": [
@@ -1921737,24 +1921764,6 @@
   "WIDI.JK": [
     {
       "symbol": "WIDI.JK",
-      "date": "2025-11-27",
-      "open": 40.0,
-      "high": 41.0,
-      "low": 37.0,
-      "close": 39.0,
-      "volume": 17897100.0
-    },
-    {
-      "symbol": "WIDI.JK",
-      "date": "2025-11-28",
-      "open": 38.0,
-      "high": 39.0,
-      "low": 37.0,
-      "close": 38.0,
-      "volume": 9810700.0
-    },
-    {
-      "symbol": "WIDI.JK",
       "date": "2025-12-01",
       "open": 38.0,
       "high": 39.0,
@@ -1923885,6 +1923894,24 @@
       "low": 24.0,
       "close": 24.0,
       "volume": 7870400.0
+    },
+    {
+      "symbol": "WIDI.JK",
+      "date": "2026-11-27",
+      "open": 24.0,
+      "high": 24.0,
+      "low": 22.0,
+      "close": 24.0,
+      "volume": 1924200.0
+    },
+    {
+      "symbol": "WIDI.JK",
+      "date": "2026-11-30",
+      "open": 23.0,
+      "high": 26.0,
+      "low": 23.0,
+      "close": 26.0,
+      "volume": 13679700.0
     }
   ],
   "WIFI.JK": [
@@ -1956302,24 +1956329,6 @@
   "YOII.JK": [
     {
       "symbol": "YOII.JK",
-      "date": "2025-11-27",
-      "open": 100.0,
-      "high": 100.0,
-      "low": 98.0,
-      "close": 99.0,
-      "volume": 2864600.0
-    },
-    {
-      "symbol": "YOII.JK",
-      "date": "2025-11-28",
-      "open": 99.0,
-      "high": 100.0,
-      "low": 98.0,
-      "close": 99.0,
-      "volume": 4119400.0
-    },
-    {
-      "symbol": "YOII.JK",
       "date": "2025-12-01",
       "open": 99.0,
       "high": 100.0,
@@ -1958450,6 +1958459,24 @@
       "low": 59.0,
       "close": 61.0,
       "volume": 1237100.0
+    },
+    {
+      "symbol": "YOII.JK",
+      "date": "2026-11-27",
+      "open": 60.0,
+      "high": 62.0,
+      "low": 60.0,
+      "close": 62.0,
+      "volume": 172900.0
+    },
+    {
+      "symbol": "YOII.JK",
+      "date": "2026-11-30",
+      "open": 61.0,
+      "high": 63.0,
+      "low": 60.0,
+      "close": 62.0,
+      "volume": 1869900.0
     }
   ],
   "YPAS.JK": [
@@ -1964932,24 +1964959,6 @@
   "ZATA.JK": [
     {
       "symbol": "ZATA.JK",
-      "date": "2025-11-27",
-      "open": 64.0,
-      "high": 65.0,
-      "low": 63.0,
-      "close": 64.0,
-      "volume": 16571800.0
-    },
-    {
-      "symbol": "ZATA.JK",
-      "date": "2025-11-28",
-      "open": 64.0,
-      "high": 64.0,
-      "low": 62.0,
-      "close": 63.0,
-      "volume": 18040200.0
-    },
-    {
-      "symbol": "ZATA.JK",
       "date": "2025-12-01",
       "open": 63.0,
       "high": 64.0,
@@ -1967080,6 +1967089,24 @@
       "low": 38.0,
       "close": 39.0,
       "volume": 136025600.0
+    },
+    {
+      "symbol": "ZATA.JK",
+      "date": "2026-11-27",
+      "open": 39.0,
+      "high": 40.0,
+      "low": 38.0,
+      "close": 39.0,
+      "volume": 10845200.0
+    },
+    {
+      "symbol": "ZATA.JK",
+      "date": "2026-11-30",
+      "open": 39.0,
+      "high": 40.0,
+      "low": 39.0,
+      "close": 40.0,
+      "volume": 9472400.0
     }
   ],
   "ZBRA.JK": [

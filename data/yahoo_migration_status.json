@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-27T20:11:17.378716+00:00",
+  "generated_at": "2026-12-01T00:15:47.598680+00:00",
   "source": "Yahoo Finance via yfinance",
   "universe_size": 962,
-  "batch_start": 326,
+  "batch_start": 476,
   "symbols_requested": 150,
-  "next_offset": 476,
+  "next_offset": 626,
   "published": true,
   "reports_requested": true,
   "fundamentals_cached": 921,
@@ -17,11 +17,11 @@
       "total": 921
     },
     "roe_ttm": {
-      "available": 866,
+      "available": 867,
       "total": 921
     },
     "roa_ttm": {
-      "available": 900,
+      "available": 901,
       "total": 921
     },
     "pe_ttm": {
@@ -41,7 +41,7 @@
       "total": 921
     },
     "dividend_ttm": {
-      "available": 404,
+      "available": 405,
       "total": 921
     },
     "yoy_quarter_revenue_growth": {
@@ -54,111 +54,6 @@
     }
   },
   "failures": {
-    "FWCT.JK": {
-      "report": "Yahoo returned no statement, TTM or EPS evidence"
-    },
-    "GAMA.JK": {
-      "fundamentals": "Yahoo returned no usable fundamental fields",
-      "profile": "Yahoo returned no company identity",
-      "daily": "Yahoo returned no price history",
-      "report": "Yahoo returned no statement, TTM or EPS evidence"
-    },
-    "GOLL.JK": {
-      "fundamentals": "Yahoo returned no usable fundamental fields",
-      "profile": "Yahoo returned no company identity",
-      "daily": "Yahoo returned no price history",
-      "report": "Yahoo returned no statement, TTM or EPS evidence"
-    },
-    "GRPH.JK": {
-      "report": "Yahoo returned no statement, TTM or EPS evidence"
-    },
-    "GRPM.JK": {
-      "report": "Yahoo returned no statement, TTM or EPS evidence"
-    },
-    "GTRA.JK": {
-      "report": "Yahoo returned no statement, TTM or EPS evidence"
-    },
-    "GULA.JK": {
-      "report": "Yahoo returned no statement, TTM or EPS evidence"
-    },
-    "GUNA.JK": {
-      "report": "Yahoo returned no statement, TTM or EPS evidence"
-    },
-    "HAJJ.JK": {
-      "report": "Yahoo returned no statement, TTM or EPS evidence"
-    },
-    "HALO.JK": {
-      "report": "Yahoo returned no statement, TTM or EPS evidence"
-    },
-    "HBAT.JK": {
-      "report": "Yahoo returned no statement, TTM or EPS evidence"
-    },
-    "HGII.JK": {
-      "report": "Yahoo returned no statement, TTM or EPS evidence"
-    },
-    "HKMU.JK": {
-      "fundamentals": "Yahoo returned no usable fundamental fields",
-      "profile": "Yahoo returned no company identity",
-      "daily": "Yahoo returned no price history",
-      "report": "Yahoo returned no statement, TTM or EPS evidence"
-    },
-    "HOME.JK": {
-      "fundamentals": "Yahoo returned no usable fundamental fields",
-      "profile": "Yahoo returned no company identity",
-      "daily": "Yahoo returned no price history",
-      "report": "Yahoo returned no statement, TTM or EPS evidence"
-    },
-    "HOTL.JK": {
-      "fundamentals": "Yahoo returned no usable fundamental fields",
-      "profile": "Yahoo returned no company identity",
-      "daily": "Yahoo returned no price history",
-      "report": "Yahoo returned no statement, TTM or EPS evidence"
-    },
-    "HYGN.JK": {
-      "report": "Yahoo returned no statement, TTM or EPS evidence"
-    },
-    "IIKP.JK": {
-      "fundamentals": "Yahoo returned no usable fundamental fields",
-      "profile": "Yahoo returned no company identity",
-      "daily": "Yahoo returned no price history",
-      "report": "Yahoo returned no statement, TTM or EPS evidence"
-    },
-    "IKPM.JK": {
-      "report": "Yahoo returned no statement, TTM or EPS evidence"
-    },
-    "IOTF.JK": {
-      "report": "Yahoo returned no statement, TTM or EPS evidence"
-    },
-    "ISAP.JK": {
-      "report": "Yahoo returned no statement, TTM or EPS evidence"
-    },
-    "ISEA.JK": {
-      "report": "Yahoo returned no statement, TTM or EPS evidence"
-    },
-    "JATI.JK": {
-      "report": "Yahoo returned no statement, TTM or EPS evidence"
-    },
-    "JSKY.JK": {
-      "fundamentals": "Yahoo returned no usable fundamental fields",
-      "profile": "Yahoo returned no company identity",
-      "daily": "Yahoo returned no price history",
-      "report": "Yahoo returned no statement, TTM or EPS evidence"
-    },
-    "KAQI.JK": {
-      "report": "Yahoo returned no statement, TTM or EPS evidence"
-    },
-    "KAYU.JK": {
-      "report": "Yahoo returned no statement, TTM or EPS evidence"
-    },
-    "KBRI.JK": {
-      "fundamentals": "Yahoo returned no usable fundamental fields",
-      "profile": "Yahoo returned no company identity",
-      "daily": "Yahoo returned no price history",
-      "report": "Yahoo returned no statement, TTM or EPS evidence"
-    },
-    "KDTN.JK": {
-      "report": "Yahoo returned no statement, TTM or EPS evidence"
-    },
     "KING.JK": {
       "report": "Yahoo returned no statement, TTM or EPS evidence"
     },
@@ -610,6 +505,111 @@
       "fundamentals": "Yahoo returned no usable fundamental fields",
       "profile": "Yahoo returned no company identity",
       "daily": "Yahoo returned no price history",
+      "report": "Yahoo returned no statement, TTM or EPS evidence"
+    },
+    "FWCT.JK": {
+      "report": "Yahoo returned no statement, TTM or EPS evidence"
+    },
+    "GAMA.JK": {
+      "fundamentals": "Yahoo returned no usable fundamental fields",
+      "profile": "Yahoo returned no company identity",
+      "daily": "Yahoo returned no price history",
+      "report": "Yahoo returned no statement, TTM or EPS evidence"
+    },
+    "GOLL.JK": {
+      "fundamentals": "Yahoo returned no usable fundamental fields",
+      "profile": "Yahoo returned no company identity",
+      "daily": "Yahoo returned no price history",
+      "report": "Yahoo returned no statement, TTM or EPS evidence"
+    },
+    "GRPH.JK": {
+      "report": "Yahoo returned no statement, TTM or EPS evidence"
+    },
+    "GRPM.JK": {
+      "report": "Yahoo returned no statement, TTM or EPS evidence"
+    },
+    "GTRA.JK": {
+      "report": "Yahoo returned no statement, TTM or EPS evidence"
+    },
+    "GULA.JK": {
+      "report": "Yahoo returned no statement, TTM or EPS evidence"
+    },
+    "GUNA.JK": {
+      "report": "Yahoo returned no statement, TTM or EPS evidence"
+    },
+    "HAJJ.JK": {
+      "report": "Yahoo returned no statement, TTM or EPS evidence"
+    },
+    "HALO.JK": {
+      "report": "Yahoo returned no statement, TTM or EPS evidence"
+    },
+    "HBAT.JK": {
+      "report": "Yahoo returned no statement, TTM or EPS evidence"
+    },
+    "HGII.JK": {
+      "report": "Yahoo returned no statement, TTM or EPS evidence"
+    },
+    "HKMU.JK": {
+      "fundamentals": "Yahoo returned no usable fundamental fields",
+      "profile": "Yahoo returned no company identity",
+      "daily": "Yahoo returned no price history",
+      "report": "Yahoo returned no statement, TTM or EPS evidence"
+    },
+    "HOME.JK": {
+      "fundamentals": "Yahoo returned no usable fundamental fields",
+      "profile": "Yahoo returned no company identity",
+      "daily": "Yahoo returned no price history",
+      "report": "Yahoo returned no statement, TTM or EPS evidence"
+    },
+    "HOTL.JK": {
+      "fundamentals": "Yahoo returned no usable fundamental fields",
+      "profile": "Yahoo returned no company identity",
+      "daily": "Yahoo returned no price history",
+      "report": "Yahoo returned no statement, TTM or EPS evidence"
+    },
+    "HYGN.JK": {
+      "report": "Yahoo returned no statement, TTM or EPS evidence"
+    },
+    "IIKP.JK": {
+      "fundamentals": "Yahoo returned no usable fundamental fields",
+      "profile": "Yahoo returned no company identity",
+      "daily": "Yahoo returned no price history",
+      "report": "Yahoo returned no statement, TTM or EPS evidence"
+    },
+    "IKPM.JK": {
+      "report": "Yahoo returned no statement, TTM or EPS evidence"
+    },
+    "IOTF.JK": {
+      "report": "Yahoo returned no statement, TTM or EPS evidence"
+    },
+    "ISAP.JK": {
+      "report": "Yahoo returned no statement, TTM or EPS evidence"
+    },
+    "ISEA.JK": {
+      "report": "Yahoo returned no statement, TTM or EPS evidence"
+    },
+    "JATI.JK": {
+      "report": "Yahoo returned no statement, TTM or EPS evidence"
+    },
+    "JSKY.JK": {
+      "fundamentals": "Yahoo returned no usable fundamental fields",
+      "profile": "Yahoo returned no company identity",
+      "daily": "Yahoo returned no price history",
+      "report": "Yahoo returned no statement, TTM or EPS evidence"
+    },
+    "KAQI.JK": {
+      "report": "Yahoo returned no statement, TTM or EPS evidence"
+    },
+    "KAYU.JK": {
+      "report": "Yahoo returned no statement, TTM or EPS evidence"
+    },
+    "KBRI.JK": {
+      "fundamentals": "Yahoo returned no usable fundamental fields",
+      "profile": "Yahoo returned no company identity",
+      "daily": "Yahoo returned no price history",
+      "report": "Yahoo returned no statement, TTM or EPS evidence"
+    },
+    "KDTN.JK": {
       "report": "Yahoo returned no statement, TTM or EPS evidence"
     }
   }
