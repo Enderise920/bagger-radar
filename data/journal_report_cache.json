@@ -25179,7 +25179,7 @@
   },
   "BOSS.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-02T09:18:44.882748+00:00",
+    "fetched_at": "2026-12-03T13:42:01.825733+00:00",
     "api_status": "ok",
     "schema_version": 2,
     "report": {
@@ -25271,7 +25271,7 @@
       ],
       "ttm_financials": null,
       "financial_period_note": "FY records are completed annual statements; TTM is the latest four available quarters and is not a completed fiscal year.",
-      "retrieved_at": "2026-12-02T09:18:44.882669+00:00",
+      "retrieved_at": "2026-12-03T13:42:01.825679+00:00",
       "historical_eps": {
         "2021": {
           "eps": -118.0,
@@ -32734,7 +32734,7 @@
   },
   "DEAL.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-02T09:18:58.113875+00:00",
+    "fetched_at": "2026-12-03T13:42:18.122959+00:00",
     "api_status": "ok",
     "schema_version": 2,
     "report": {
@@ -32790,7 +32790,7 @@
       ],
       "ttm_financials": null,
       "financial_period_note": "FY records are completed annual statements; TTM is the latest four available quarters and is not a completed fiscal year.",
-      "retrieved_at": "2026-12-02T09:18:58.113808+00:00",
+      "retrieved_at": "2026-12-03T13:42:18.122888+00:00",
       "historical_eps": {
         "2021": {
           "eps": -2.492,
@@ -38253,7 +38253,7 @@
   },
   "ETWA.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-02T09:19:06.839430+00:00",
+    "fetched_at": "2026-12-03T13:42:28.672871+00:00",
     "api_status": "ok",
     "schema_version": 2,
     "report": {
@@ -38309,7 +38309,7 @@
       ],
       "ttm_financials": null,
       "financial_period_note": "FY records are completed annual statements; TTM is the latest four available quarters and is not a completed fiscal year.",
-      "retrieved_at": "2026-12-02T09:19:06.839366+00:00",
+      "retrieved_at": "2026-12-03T13:42:28.672809+00:00",
       "historical_eps": {
         "2021": {
           "eps": -97.43,
@@ -53542,7 +53542,7 @@
   },
   "LAPD.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-02T09:19:48.511947+00:00",
+    "fetched_at": "2026-12-03T13:43:19.747475+00:00",
     "api_status": "ok",
     "schema_version": 2,
     "report": {
@@ -53555,8 +53555,8 @@
       "sector": null,
       "industry": null,
       "sub_industry": null,
-      "market_cap": 142788608000,
-      "last_close_price": 36.0,
+      "market_cap": 154687651840,
+      "last_close_price": 39.0,
       "latest_close_date": null,
       "historical_financials": [
         {
@@ -53644,7 +53644,7 @@
         "eps": null
       },
       "financial_period_note": "FY records are completed annual statements; TTM is the latest four available quarters and is not a completed fiscal year.",
-      "retrieved_at": "2026-12-02T09:19:48.511870+00:00",
+      "retrieved_at": "2026-12-03T13:43:19.747400+00:00",
       "historical_eps": {},
       "company_growth_forecasts": [],
       "dividend": {
@@ -53665,7 +53665,7 @@
       },
       "valuation": {
         "pe_ttm": null,
-        "pb_mrq": -4.0120363,
+        "pb_mrq": -4.3463726,
         "forward_pe": null,
         "intrinsic_value": null
       },
@@ -74626,7 +74626,7 @@
   },
   "SCNP.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-11-06T03:38:06.789189+00:00",
+    "fetched_at": "2026-12-03T13:44:26.047266+00:00",
     "api_status": "ok",
     "schema_version": 2,
     "report": {
@@ -74639,27 +74639,29 @@
       "sector": "Technology",
       "industry": "Consumer Electronics",
       "sub_industry": null,
-      "market_cap": 359995768832,
-      "last_close_price": 156.0,
+      "market_cap": 353072775168,
+      "last_close_price": 153.0,
       "latest_close_date": null,
       "historical_financials": [],
       "ttm_financials": null,
       "financial_period_note": "FY records are completed annual statements; TTM is the latest four available quarters and is not a completed fiscal year.",
-      "retrieved_at": "2026-11-06T03:38:06.789189+00:00",
+      "retrieved_at": "2026-12-03T13:44:26.047239+00:00",
       "historical_eps": {
         "2026": {
           "eps": -1.999,
           "source": "Yahoo trailing EPS",
           "period_type": "TTM",
-          "as_of": "2026-11-06"
+          "as_of": "2026-12-03"
         }
       },
       "company_growth_forecasts": [],
       "dividend": {
         "dividend_ttm": 4.33,
-        "yield_ttm": 0.0276,
+        "yield_ttm": 0.0285,
         "payout_ratio": null,
         "cash_payout_ratio": null,
+        "cash_payout_ratio_year": null,
+        "cash_payout_ratio_source": null,
         "last_ex_dividend_date": 1781827200,
         "historical_dividends": {
           "2024": {
@@ -74681,7 +74683,7 @@
       },
       "valuation": {
         "pe_ttm": null,
-        "pb_mrq": 1.018689,
+        "pb_mrq": 0.99909884,
         "forward_pe": null,
         "intrinsic_value": null
       },
