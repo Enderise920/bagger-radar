@@ -4181,10 +4181,10 @@
   },
   "KING.JK": {
     "symbol": "KING.JK",
-    "volatility_20d": 0.044696077414361775,
-    "volatility_60d": 0.050515031847933954,
+    "volatility_20d": 0.044565817329461827,
+    "volatility_60d": 0.05046272793623412,
     "max_drawdown_60d": -0.5263157894736843,
-    "zero_return_ratio_20d": 0.4,
+    "zero_return_ratio_20d": 0.45,
     "unique_price_ratio_20d": 0.6,
     "max_daily_gain_20d": 0.10000000000000009,
     "max_daily_loss_20d": -0.09482758620689657
@@ -9401,13 +9401,13 @@
   },
   "VKTR.JK": {
     "symbol": "VKTR.JK",
-    "volatility_20d": 0.0707187942033728,
-    "volatility_60d": 0.06274334991059441,
-    "max_drawdown_60d": -0.7658031088082902,
-    "zero_return_ratio_20d": 0.0,
-    "unique_price_ratio_20d": 1.0,
-    "max_daily_gain_20d": 0.16959064327485374,
-    "max_daily_loss_20d": -0.15000000000000002
+    "volatility_20d": 0.07768387596487306,
+    "volatility_60d": 0.07389394574555962,
+    "max_drawdown_60d": -0.7245508982035929,
+    "zero_return_ratio_20d": 0.05,
+    "unique_price_ratio_20d": 0.9,
+    "max_daily_gain_20d": 0.25,
+    "max_daily_loss_20d": -0.06779661016949157
   },
   "WBSA.JK": {
     "symbol": "WBSA.JK",
