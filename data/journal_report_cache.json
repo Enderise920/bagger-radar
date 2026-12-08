@@ -21777,7 +21777,7 @@
   },
   "BEBS.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-11-06T03:20:14.017410+00:00",
+    "fetched_at": "2026-12-08T00:43:31.410036+00:00",
     "api_status": "ok",
     "schema_version": 2,
     "report": {
@@ -21798,7 +21798,7 @@
           "year": 2021,
           "period_type": "FY",
           "period_end": "2021-12-31",
-          "revenue": 459401131769.0,
+          "revenue": null,
           "earnings": 110080066049.0,
           "ebit": 142225571784.0,
           "ebitda": 142338778962.0,
@@ -21809,13 +21809,14 @@
           "cash_and_equivalents": 26330591178.0,
           "operating_cash_flow": null,
           "capital_expenditure": -227278286323.0,
-          "free_cash_flow": -156330492820.0
+          "free_cash_flow": -156330492820.0,
+          "cash_dividends_paid": null
         },
         {
           "year": 2022,
           "period_type": "FY",
           "period_end": "2022-12-31",
-          "revenue": 647964319677.0,
+          "revenue": null,
           "earnings": 122919047441.0,
           "ebit": 157924026186.0,
           "ebitda": 158216747674.0,
@@ -21826,13 +21827,14 @@
           "cash_and_equivalents": 8102045758.0,
           "operating_cash_flow": null,
           "capital_expenditure": -70306078744.0,
-          "free_cash_flow": 48710273920.0
+          "free_cash_flow": 48710273920.0,
+          "cash_dividends_paid": -33030000000.0
         },
         {
           "year": 2023,
           "period_type": "FY",
           "period_end": "2023-12-31",
-          "revenue": 401910300386.0,
+          "revenue": null,
           "earnings": 43812225561.0,
           "ebit": 55670877998.0,
           "ebitda": 58685881416.0,
@@ -21843,36 +21845,19 @@
           "cash_and_equivalents": 1261105408.0,
           "operating_cash_flow": null,
           "capital_expenditure": -46894558748.0,
-          "free_cash_flow": -36540940349.0
+          "free_cash_flow": -36540940349.0,
+          "cash_dividends_paid": null
         }
       ],
       "ttm_financials": null,
       "financial_period_note": "FY records are completed annual statements; TTM is the latest four available quarters and is not a completed fiscal year.",
-      "retrieved_at": "2026-11-06T03:20:14.017410+00:00",
+      "retrieved_at": "2026-12-08T00:43:31.409980+00:00",
       "historical_eps": {
-        "2021": {
-          "eps": 2.844,
-          "source": "Yahoo annual statement",
-          "period_type": "FY",
-          "period_end": "2021-12-31"
-        },
-        "2022": {
-          "eps": 13.66,
-          "source": "Yahoo annual statement",
-          "period_type": "FY",
-          "period_end": "2022-12-31"
-        },
-        "2023": {
-          "eps": 0.97,
-          "source": "Yahoo annual statement",
-          "period_type": "FY",
-          "period_end": "2023-12-31"
-        },
         "2026": {
           "eps": -0.84,
           "source": "Yahoo trailing EPS",
           "period_type": "TTM",
-          "as_of": "2026-11-06"
+          "as_of": "2026-12-08"
         }
       },
       "company_growth_forecasts": [],
@@ -21880,7 +21865,9 @@
         "dividend_ttm": null,
         "yield_ttm": null,
         "payout_ratio": 0.0,
-        "cash_payout_ratio": null,
+        "cash_payout_ratio": 0.6780910338186003,
+        "cash_payout_ratio_year": 2022,
+        "cash_payout_ratio_source": "Yahoo annual cash dividends paid / free cash flow",
         "last_ex_dividend_date": 1653350400,
         "historical_dividends": {
           "2022": {
@@ -25179,7 +25166,7 @@
   },
   "BOSS.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-04T19:50:47.936915+00:00",
+    "fetched_at": "2026-12-08T00:40:25.855422+00:00",
     "api_status": "ok",
     "schema_version": 2,
     "report": {
@@ -25271,7 +25258,7 @@
       ],
       "ttm_financials": null,
       "financial_period_note": "FY records are completed annual statements; TTM is the latest four available quarters and is not a completed fiscal year.",
-      "retrieved_at": "2026-12-04T19:50:47.936866+00:00",
+      "retrieved_at": "2026-12-08T00:40:25.855377+00:00",
       "historical_eps": {
         "2021": {
           "eps": -118.0,
@@ -32734,7 +32721,7 @@
   },
   "DEAL.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-04T19:51:04.145928+00:00",
+    "fetched_at": "2026-12-08T00:40:40.712003+00:00",
     "api_status": "ok",
     "schema_version": 2,
     "report": {
@@ -32790,7 +32777,7 @@
       ],
       "ttm_financials": null,
       "financial_period_note": "FY records are completed annual statements; TTM is the latest four available quarters and is not a completed fiscal year.",
-      "retrieved_at": "2026-12-04T19:51:04.145830+00:00",
+      "retrieved_at": "2026-12-08T00:40:40.711942+00:00",
       "historical_eps": {
         "2021": {
           "eps": -2.492,
@@ -38253,7 +38240,7 @@
   },
   "ETWA.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-04T19:51:14.476482+00:00",
+    "fetched_at": "2026-12-08T00:40:50.474374+00:00",
     "api_status": "ok",
     "schema_version": 2,
     "report": {
@@ -38309,7 +38296,7 @@
       ],
       "ttm_financials": null,
       "financial_period_note": "FY records are completed annual statements; TTM is the latest four available quarters and is not a completed fiscal year.",
-      "retrieved_at": "2026-12-04T19:51:14.476428+00:00",
+      "retrieved_at": "2026-12-08T00:40:50.474289+00:00",
       "historical_eps": {
         "2021": {
           "eps": -97.43,
@@ -53542,7 +53529,7 @@
   },
   "LAPD.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-04T19:52:02.160591+00:00",
+    "fetched_at": "2026-12-08T00:41:37.613202+00:00",
     "api_status": "ok",
     "schema_version": 2,
     "report": {
@@ -53555,18 +53542,18 @@
       "sector": null,
       "industry": null,
       "sub_industry": null,
-      "market_cap": 166586695680,
-      "last_close_price": 42.0,
+      "market_cap": 150721298432,
+      "last_close_price": 38.0,
       "latest_close_date": null,
       "historical_financials": [
         {
           "year": 2022,
           "period_type": "FY",
           "period_end": "2022-12-31",
-          "revenue": 0.0,
+          "revenue": null,
           "earnings": 233113930682.0,
           "ebit": 233113930682.0,
-          "ebitda": 233113930682.0,
+          "ebitda": -17394250778.0,
           "gross_profit": 0.0,
           "total_assets": 64530833.0,
           "total_equity": -15425411964.0,
@@ -53581,10 +53568,10 @@
           "year": 2023,
           "period_type": "FY",
           "period_end": "2023-12-31",
-          "revenue": 173840919543.0,
+          "revenue": null,
           "earnings": -1303577016.0,
           "ebit": -1728997998.0,
-          "ebitda": -1724850485.0,
+          "ebitda": -3739345102.0,
           "gross_profit": 3227173311.0,
           "total_assets": 203600012669.0,
           "total_equity": -16708071124.0,
@@ -53599,10 +53586,10 @@
           "year": 2024,
           "period_type": "FY",
           "period_end": "2024-12-31",
-          "revenue": 223452157674.0,
+          "revenue": null,
           "earnings": -13683761697.0,
           "ebit": -21033709882.0,
-          "ebitda": -21029509887.0,
+          "ebitda": -13939352031.0,
           "gross_profit": 10356160059.0,
           "total_assets": 225049558299.0,
           "total_equity": -19972867197.0,
@@ -53617,10 +53604,10 @@
           "year": 2025,
           "period_type": "FY",
           "period_end": "2025-12-31",
-          "revenue": 230245960203.0,
+          "revenue": null,
           "earnings": -4205379607.0,
           "ebit": -1227601289.0,
-          "ebitda": -1223401294.0,
+          "ebitda": -572577094.0,
           "gross_profit": 14116763115.0,
           "total_assets": 141672860087.0,
           "total_equity": -21532107454.0,
@@ -53636,15 +53623,15 @@
         "period_type": "TTM",
         "period_end": "2026-09-30",
         "quarters_used": 4,
-        "revenue": 20895828869.0,
+        "revenue": null,
         "earnings": -17090953291.0,
         "ebit": -28238263020.0,
-        "ebitda": -27687672196.0,
+        "ebitda": -28351276937.0,
         "gross_profit": 1380193060.0,
         "eps": null
       },
       "financial_period_note": "FY records are completed annual statements; TTM is the latest four available quarters and is not a completed fiscal year.",
-      "retrieved_at": "2026-12-04T19:52:02.160518+00:00",
+      "retrieved_at": "2026-12-08T00:41:37.613130+00:00",
       "historical_eps": {},
       "company_growth_forecasts": [],
       "dividend": {
@@ -53665,7 +53652,7 @@
       },
       "valuation": {
         "pe_ttm": null,
-        "pb_mrq": -4.680709,
+        "pb_mrq": -4.234927,
         "forward_pe": null,
         "intrinsic_value": null
       },

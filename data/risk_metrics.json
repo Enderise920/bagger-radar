@@ -122,7 +122,7 @@
   "BMBL.JK": {
     "symbol": "BMBL.JK",
     "volatility_20d": 0.04731028359787484,
-    "volatility_60d": 0.04626929520055125,
+    "volatility_60d": 0.04524152328464509,
     "max_drawdown_60d": -0.375,
     "zero_return_ratio_20d": 0.45,
     "unique_price_ratio_20d": 0.45,
@@ -181,11 +181,11 @@
   },
   "WIDI.JK": {
     "symbol": "WIDI.JK",
-    "volatility_20d": 0.05529777353848275,
-    "volatility_60d": 0.053363560415806484,
+    "volatility_20d": 0.057755432981536854,
+    "volatility_60d": 0.054993784734875796,
     "max_drawdown_60d": -0.4242424242424242,
-    "zero_return_ratio_20d": 0.35,
-    "unique_price_ratio_20d": 0.5,
+    "zero_return_ratio_20d": 0.3,
+    "unique_price_ratio_20d": 0.55,
     "max_daily_gain_20d": 0.10000000000000009,
     "max_daily_loss_20d": -0.08333333333333337
   },
@@ -231,13 +231,13 @@
   },
   "AEGS.JK": {
     "symbol": "AEGS.JK",
-    "volatility_20d": 0.053630467890411884,
-    "volatility_60d": 0.04728918992366184,
+    "volatility_20d": 0.05797242399941402,
+    "volatility_60d": 0.05017710795251383,
     "max_drawdown_60d": -0.3137254901960784,
     "zero_return_ratio_20d": 0.3,
     "unique_price_ratio_20d": 0.4,
     "max_daily_gain_20d": 0.09756097560975618,
-    "max_daily_loss_20d": -0.08163265306122447
+    "max_daily_loss_20d": -0.0888888888888889
   },
   "RICY.JK": {
     "symbol": "RICY.JK",
@@ -341,11 +341,11 @@
   },
   "BRRC.JK": {
     "symbol": "BRRC.JK",
-    "volatility_20d": 0.03261284694502374,
-    "volatility_60d": 0.05090475701831613,
-    "max_drawdown_60d": -0.4657534246575342,
-    "zero_return_ratio_20d": 0.35,
-    "unique_price_ratio_20d": 0.35,
+    "volatility_20d": 0.03224782834398213,
+    "volatility_60d": 0.050849737008494475,
+    "max_drawdown_60d": -0.45833333333333337,
+    "zero_return_ratio_20d": 0.4,
+    "unique_price_ratio_20d": 0.25,
     "max_daily_gain_20d": 0.06818181818181812,
     "max_daily_loss_20d": -0.06382978723404253
   },
@@ -371,21 +371,21 @@
   },
   "LMAX.JK": {
     "symbol": "LMAX.JK",
-    "volatility_20d": 0.04989640880141341,
-    "volatility_60d": 0.05339715894241178,
+    "volatility_20d": 0.044128579891591975,
+    "volatility_60d": 0.05354389559823509,
     "max_drawdown_60d": -0.4864864864864865,
     "zero_return_ratio_20d": 0.2,
-    "unique_price_ratio_20d": 0.65,
-    "max_daily_gain_20d": 0.09677419354838701,
+    "unique_price_ratio_20d": 0.6,
+    "max_daily_gain_20d": 0.09333333333333327,
     "max_daily_loss_20d": -0.0641025641025641
   },
   "LOPI.JK": {
     "symbol": "LOPI.JK",
-    "volatility_20d": 0.06471194235851224,
-    "volatility_60d": 0.056248341837156234,
+    "volatility_20d": 0.06469836183952209,
+    "volatility_60d": 0.05736623203165829,
     "max_drawdown_60d": -0.5882352941176471,
-    "zero_return_ratio_20d": 0.05,
-    "unique_price_ratio_20d": 0.65,
+    "zero_return_ratio_20d": 0.1,
+    "unique_price_ratio_20d": 0.6,
     "max_daily_gain_20d": 0.10000000000000009,
     "max_daily_loss_20d": -0.09375
   },
@@ -441,11 +441,11 @@
   },
   "SPRE.JK": {
     "symbol": "SPRE.JK",
-    "volatility_20d": 0.056891196354880394,
-    "volatility_60d": 0.053330517689672806,
+    "volatility_20d": 0.05888479316944604,
+    "volatility_60d": 0.053668795864078446,
     "max_drawdown_60d": -0.47115384615384615,
     "zero_return_ratio_20d": 0.2,
-    "unique_price_ratio_20d": 0.6,
+    "unique_price_ratio_20d": 0.7,
     "max_daily_gain_20d": 0.10000000000000009,
     "max_daily_loss_20d": -0.0957446808510638
   },
@@ -591,11 +591,11 @@
   },
   "RCCC.JK": {
     "symbol": "RCCC.JK",
-    "volatility_20d": 0.04264341141957869,
-    "volatility_60d": 0.04070170708527259,
+    "volatility_20d": 0.040647595313149536,
+    "volatility_60d": 0.04080052682938259,
     "max_drawdown_60d": -0.47457627118644063,
     "zero_return_ratio_20d": 0.25,
-    "unique_price_ratio_20d": 0.5,
+    "unique_price_ratio_20d": 0.6,
     "max_daily_gain_20d": 0.09677419354838701,
     "max_daily_loss_20d": -0.04347826086956519
   },
@@ -681,10 +681,10 @@
   },
   "ISAP.JK": {
     "symbol": "ISAP.JK",
-    "volatility_20d": 0.049272761791955604,
-    "volatility_60d": 0.05197249561735857,
-    "max_drawdown_60d": -0.40740740740740744,
-    "zero_return_ratio_20d": 0.4,
+    "volatility_20d": 0.046620399507297745,
+    "volatility_60d": 0.05111750717144897,
+    "max_drawdown_60d": -0.3846153846153846,
+    "zero_return_ratio_20d": 0.45,
     "unique_price_ratio_20d": 0.25,
     "max_daily_gain_20d": 0.0625,
     "max_daily_loss_20d": -0.09999999999999998
@@ -741,10 +741,10 @@
   },
   "ISEA.JK": {
     "symbol": "ISEA.JK",
-    "volatility_20d": 0.034591869694835894,
-    "volatility_60d": 0.03925106767501884,
+    "volatility_20d": 0.033194823296757374,
+    "volatility_60d": 0.039081581801852554,
     "max_drawdown_60d": -0.3666666666666667,
-    "zero_return_ratio_20d": 0.15,
+    "zero_return_ratio_20d": 0.2,
     "unique_price_ratio_20d": 0.55,
     "max_daily_gain_20d": 0.11111111111111116,
     "max_daily_loss_20d": -0.04166666666666663
@@ -841,12 +841,12 @@
   },
   "KKES.JK": {
     "symbol": "KKES.JK",
-    "volatility_20d": 0.03201624994750635,
-    "volatility_60d": 0.06933224050518955,
+    "volatility_20d": 0.02985483232866226,
+    "volatility_60d": 0.06931059083530831,
     "max_drawdown_60d": -0.48913043478260865,
-    "zero_return_ratio_20d": 0.35,
-    "unique_price_ratio_20d": 0.4,
-    "max_daily_gain_20d": 0.06382978723404253,
+    "zero_return_ratio_20d": 0.3,
+    "unique_price_ratio_20d": 0.35,
+    "max_daily_gain_20d": 0.06000000000000005,
     "max_daily_loss_20d": -0.05660377358490565
   },
   "WINR.JK": {
@@ -871,18 +871,18 @@
   },
   "MEDS.JK": {
     "symbol": "MEDS.JK",
-    "volatility_20d": 0.02129494831612143,
-    "volatility_60d": 0.04450644373403065,
+    "volatility_20d": 0.021180176576128345,
+    "volatility_60d": 0.04410704582887619,
     "max_drawdown_60d": -0.367816091954023,
     "zero_return_ratio_20d": 0.45,
-    "unique_price_ratio_20d": 0.35,
+    "unique_price_ratio_20d": 0.3,
     "max_daily_gain_20d": 0.06666666666666665,
     "max_daily_loss_20d": -0.032258064516129004
   },
   "GRPH.JK": {
     "symbol": "GRPH.JK",
-    "volatility_20d": 0.020848248782695995,
-    "volatility_60d": 0.0742750326975267,
+    "volatility_20d": 0.021262357002505068,
+    "volatility_60d": 0.07430796942532808,
     "max_drawdown_60d": -0.4014598540145985,
     "zero_return_ratio_20d": 0.2,
     "unique_price_ratio_20d": 0.4,
@@ -911,12 +911,12 @@
   },
   "OILS.JK": {
     "symbol": "OILS.JK",
-    "volatility_20d": 0.034303957171881505,
-    "volatility_60d": 0.05450805380664896,
+    "volatility_20d": 0.02759009918466516,
+    "volatility_60d": 0.05406483427985448,
     "max_drawdown_60d": -0.42131979695431476,
     "zero_return_ratio_20d": 0.15,
-    "unique_price_ratio_20d": 0.65,
-    "max_daily_gain_20d": 0.09322033898305082,
+    "unique_price_ratio_20d": 0.7,
+    "max_daily_gain_20d": 0.0625,
     "max_daily_loss_20d": -0.03968253968253965
   },
   "PTIS.JK": {
@@ -961,23 +961,23 @@
   },
   "LAJU.JK": {
     "symbol": "LAJU.JK",
-    "volatility_20d": 0.03301928867645641,
-    "volatility_60d": 0.041130376696187756,
+    "volatility_20d": 0.03209731219543592,
+    "volatility_60d": 0.04105010910775888,
     "max_drawdown_60d": -0.47887323943661975,
-    "zero_return_ratio_20d": 0.35,
-    "unique_price_ratio_20d": 0.3,
+    "zero_return_ratio_20d": 0.4,
+    "unique_price_ratio_20d": 0.25,
     "max_daily_gain_20d": 0.10526315789473695,
-    "max_daily_loss_20d": -0.02631578947368418
+    "max_daily_loss_20d": -0.02564102564102566
   },
   "MANG.JK": {
     "symbol": "MANG.JK",
-    "volatility_20d": 0.05020908641405109,
-    "volatility_60d": 0.05297829595709374,
-    "max_drawdown_60d": -0.275,
-    "zero_return_ratio_20d": 0.1,
-    "unique_price_ratio_20d": 0.8,
+    "volatility_20d": 0.05834626912818798,
+    "volatility_60d": 0.05447876056662691,
+    "max_drawdown_60d": -0.2564102564102564,
+    "zero_return_ratio_20d": 0.05,
+    "unique_price_ratio_20d": 0.85,
     "max_daily_gain_20d": 0.10000000000000009,
-    "max_daily_loss_20d": -0.05555555555555558
+    "max_daily_loss_20d": -0.0957446808510638
   },
   "RBMS.JK": {
     "symbol": "RBMS.JK",
@@ -1001,21 +1001,21 @@
   },
   "FWCT.JK": {
     "symbol": "FWCT.JK",
-    "volatility_20d": 0.011726197299110149,
-    "volatility_60d": 0.0376963737812834,
+    "volatility_20d": 0.010838624389019984,
+    "volatility_60d": 0.0376187904675964,
     "max_drawdown_60d": -0.26086956521739135,
-    "zero_return_ratio_20d": 0.45,
+    "zero_return_ratio_20d": 0.55,
     "unique_price_ratio_20d": 0.15,
     "max_daily_gain_20d": 0.01388888888888884,
     "max_daily_loss_20d": -0.027027027027026973
   },
   "PPRI.JK": {
     "symbol": "PPRI.JK",
-    "volatility_20d": 0.07044947320958422,
-    "volatility_60d": 0.07521581919273598,
+    "volatility_20d": 0.07110381146460398,
+    "volatility_60d": 0.0754341292398432,
     "max_drawdown_60d": -0.6397849462365591,
     "zero_return_ratio_20d": 0.0,
-    "unique_price_ratio_20d": 0.75,
+    "unique_price_ratio_20d": 0.8,
     "max_daily_gain_20d": 0.18181818181818188,
     "max_daily_loss_20d": -0.06999999999999995
   },
@@ -1031,21 +1031,21 @@
   },
   "DKHH.JK": {
     "symbol": "DKHH.JK",
-    "volatility_20d": 0.05893034840906734,
-    "volatility_60d": 0.06250198941879893,
+    "volatility_20d": 0.05929850393527011,
+    "volatility_60d": 0.06346170467267229,
     "max_drawdown_60d": -0.4285714285714286,
     "zero_return_ratio_20d": 0.15,
     "unique_price_ratio_20d": 0.75,
     "max_daily_gain_20d": 0.13953488372093026,
-    "max_daily_loss_20d": -0.06730769230769229
+    "max_daily_loss_20d": -0.06666666666666665
   },
   "NINE.JK": {
     "symbol": "NINE.JK",
-    "volatility_20d": 0.040240962379089515,
-    "volatility_60d": 0.0542490801362072,
-    "max_drawdown_60d": -0.46808510638297873,
+    "volatility_20d": 0.03959420851597709,
+    "volatility_60d": 0.05411426234516887,
+    "max_drawdown_60d": -0.4505494505494505,
     "zero_return_ratio_20d": 0.3,
-    "unique_price_ratio_20d": 0.55,
+    "unique_price_ratio_20d": 0.5,
     "max_daily_gain_20d": 0.10000000000000009,
     "max_daily_loss_20d": -0.07462686567164178
   },
@@ -1171,10 +1171,10 @@
   },
   "NAYZ.JK": {
     "symbol": "NAYZ.JK",
-    "volatility_20d": 0.07425941628772806,
-    "volatility_60d": 0.06632734494586258,
+    "volatility_20d": 0.07445772920642452,
+    "volatility_60d": 0.06781038092510876,
     "max_drawdown_60d": -0.5739130434782609,
-    "zero_return_ratio_20d": 0.1,
+    "zero_return_ratio_20d": 0.05,
     "unique_price_ratio_20d": 0.8,
     "max_daily_gain_20d": 0.10000000000000009,
     "max_daily_loss_20d": -0.09900990099009899
@@ -1271,10 +1271,10 @@
   },
   "ACRO.JK": {
     "symbol": "ACRO.JK",
-    "volatility_20d": 0.017518643339376746,
-    "volatility_60d": 0.03644669609138209,
+    "volatility_20d": 0.016808482913245736,
+    "volatility_60d": 0.03641015879994736,
     "max_drawdown_60d": -0.3538461538461538,
-    "zero_return_ratio_20d": 0.65,
+    "zero_return_ratio_20d": 0.7,
     "unique_price_ratio_20d": 0.2,
     "max_daily_gain_20d": 0.04347826086956519,
     "max_daily_loss_20d": -0.04081632653061229
@@ -1301,11 +1301,11 @@
   },
   "RELF.JK": {
     "symbol": "RELF.JK",
-    "volatility_20d": 0.05547941052851192,
-    "volatility_60d": 0.0566365493942042,
+    "volatility_20d": 0.053181093072128136,
+    "volatility_60d": 0.05634505743588654,
     "max_drawdown_60d": -0.4444444444444444,
-    "zero_return_ratio_20d": 0.2,
-    "unique_price_ratio_20d": 0.45,
+    "zero_return_ratio_20d": 0.25,
+    "unique_price_ratio_20d": 0.35,
     "max_daily_gain_20d": 0.09677419354838701,
     "max_daily_loss_20d": -0.08333333333333337
   },
@@ -1451,8 +1451,8 @@
   },
   "GRPM.JK": {
     "symbol": "GRPM.JK",
-    "volatility_20d": 0.04266992702804979,
-    "volatility_60d": 0.060786128881860975,
+    "volatility_20d": 0.04571075510599295,
+    "volatility_60d": 0.06139179017507259,
     "max_drawdown_60d": -0.5087719298245614,
     "zero_return_ratio_20d": 0.3,
     "unique_price_ratio_20d": 0.5,
@@ -1571,12 +1571,12 @@
   },
   "MSIE.JK": {
     "symbol": "MSIE.JK",
-    "volatility_20d": 0.05989611973618391,
-    "volatility_60d": 0.060205651239778175,
+    "volatility_20d": 0.05470271227200023,
+    "volatility_60d": 0.05847194098208728,
     "max_drawdown_60d": -0.6216216216216216,
-    "zero_return_ratio_20d": 0.1,
+    "zero_return_ratio_20d": 0.15,
     "unique_price_ratio_20d": 0.65,
-    "max_daily_gain_20d": 0.10000000000000009,
+    "max_daily_gain_20d": 0.09859154929577474,
     "max_daily_loss_20d": -0.07792207792207795
   },
   "CGAS.JK": {
@@ -1631,21 +1631,21 @@
   },
   "HAJJ.JK": {
     "symbol": "HAJJ.JK",
-    "volatility_20d": 0.03500739508321342,
-    "volatility_60d": 0.043834977926237306,
+    "volatility_20d": 0.032989850584160665,
+    "volatility_60d": 0.0437329148286999,
     "max_drawdown_60d": -0.3650793650793651,
     "zero_return_ratio_20d": 0.15,
-    "unique_price_ratio_20d": 0.5,
+    "unique_price_ratio_20d": 0.55,
     "max_daily_gain_20d": 0.09473684210526323,
-    "max_daily_loss_20d": -0.04761904761904767
+    "max_daily_loss_20d": -0.028037383177570097
   },
   "AMMS.JK": {
     "symbol": "AMMS.JK",
-    "volatility_20d": 0.04792031889912033,
-    "volatility_60d": 0.052214629136914166,
+    "volatility_20d": 0.05226107013834188,
+    "volatility_60d": 0.05274514948665237,
     "max_drawdown_60d": -0.6422413793103448,
-    "zero_return_ratio_20d": 0.35,
-    "unique_price_ratio_20d": 0.65,
+    "zero_return_ratio_20d": 0.25,
+    "unique_price_ratio_20d": 0.7,
     "max_daily_gain_20d": 0.0990990990990992,
     "max_daily_loss_20d": -0.09836065573770492
   },
@@ -1691,9 +1691,9 @@
   },
   "SOLA.JK": {
     "symbol": "SOLA.JK",
-    "volatility_20d": 0.08614189716096876,
-    "volatility_60d": 0.07622275626984455,
-    "max_drawdown_60d": -0.39560439560439564,
+    "volatility_20d": 0.08419122699346333,
+    "volatility_60d": 0.07616217303695846,
+    "max_drawdown_60d": -0.38888888888888884,
     "zero_return_ratio_20d": 0.2,
     "unique_price_ratio_20d": 0.6,
     "max_daily_gain_20d": 0.3389830508474576,
@@ -1701,10 +1701,10 @@
   },
   "BATR.JK": {
     "symbol": "BATR.JK",
-    "volatility_20d": 0.017234109640016204,
-    "volatility_60d": 0.017580077765763414,
+    "volatility_20d": 0.017520770058678144,
+    "volatility_60d": 0.01774482444255938,
     "max_drawdown_60d": -0.09090909090909094,
-    "zero_return_ratio_20d": 0.25,
+    "zero_return_ratio_20d": 0.3,
     "unique_price_ratio_20d": 0.3,
     "max_daily_gain_20d": 0.03296703296703307,
     "max_daily_loss_20d": -0.04255319148936165
@@ -1721,53 +1721,53 @@
   },
   "MEJA.JK": {
     "symbol": "MEJA.JK",
-    "volatility_20d": 0.04004360180390982,
-    "volatility_60d": 0.06331390106077613,
+    "volatility_20d": 0.03981922053042672,
+    "volatility_60d": 0.06311511408686198,
     "max_drawdown_60d": -0.5060975609756098,
-    "zero_return_ratio_20d": 0.1,
-    "unique_price_ratio_20d": 0.6,
+    "zero_return_ratio_20d": 0.15,
+    "unique_price_ratio_20d": 0.55,
     "max_daily_gain_20d": 0.09411764705882364,
     "max_daily_loss_20d": -0.06593406593406592
   },
   "KLAS.JK": {
     "symbol": "KLAS.JK",
-    "volatility_20d": 0.027015165654833292,
-    "volatility_60d": 0.037488678373882124,
+    "volatility_20d": 0.026385414319620503,
+    "volatility_60d": 0.03753131670010196,
     "max_drawdown_60d": -0.2325581395348837,
     "zero_return_ratio_20d": 0.2,
-    "unique_price_ratio_20d": 0.5,
+    "unique_price_ratio_20d": 0.4,
     "max_daily_gain_20d": 0.05797101449275366,
     "max_daily_loss_20d": -0.04166666666666663
   },
   "BEER.JK": {
     "symbol": "BEER.JK",
-    "volatility_20d": 0.047233366291674864,
-    "volatility_60d": 0.051990022507975624,
-    "max_drawdown_60d": -0.4810126582278481,
-    "zero_return_ratio_20d": 0.2,
-    "unique_price_ratio_20d": 0.5,
+    "volatility_20d": 0.04148114355338795,
+    "volatility_60d": 0.0519166697888025,
+    "max_drawdown_60d": -0.4675324675324676,
+    "zero_return_ratio_20d": 0.3,
+    "unique_price_ratio_20d": 0.45,
     "max_daily_gain_20d": 0.11111111111111116,
     "max_daily_loss_20d": -0.05660377358490565
   },
   "MPIX.JK": {
     "symbol": "MPIX.JK",
-    "volatility_20d": 0.04449571519326315,
-    "volatility_60d": 0.07214428257853638,
+    "volatility_20d": 0.04495884722100564,
+    "volatility_60d": 0.0636194818095098,
     "max_drawdown_60d": -0.4017857142857143,
-    "zero_return_ratio_20d": 0.1,
+    "zero_return_ratio_20d": 0.05,
     "unique_price_ratio_20d": 0.9,
     "max_daily_gain_20d": 0.13461538461538458,
     "max_daily_loss_20d": -0.05813953488372092
   },
   "IKPM.JK": {
     "symbol": "IKPM.JK",
-    "volatility_20d": 0.04998550334081523,
-    "volatility_60d": 0.04539230132259547,
+    "volatility_20d": 0.046716567069515075,
+    "volatility_60d": 0.045536862709734824,
     "max_drawdown_60d": -0.33513513513513515,
     "zero_return_ratio_20d": 0.15,
-    "unique_price_ratio_20d": 0.6,
+    "unique_price_ratio_20d": 0.55,
     "max_daily_gain_20d": 0.12698412698412698,
-    "max_daily_loss_20d": -0.0699300699300699
+    "max_daily_loss_20d": -0.06666666666666665
   },
   "KBAG.JK": {
     "symbol": "KBAG.JK",
@@ -1791,11 +1791,11 @@
   },
   "TRON.JK": {
     "symbol": "TRON.JK",
-    "volatility_20d": 0.10731265246485557,
-    "volatility_60d": 0.09016256742769392,
+    "volatility_20d": 0.10780377697894311,
+    "volatility_60d": 0.09017233369949428,
     "max_drawdown_60d": -0.47619047619047616,
-    "zero_return_ratio_20d": 0.25,
-    "unique_price_ratio_20d": 0.7,
+    "zero_return_ratio_20d": 0.2,
+    "unique_price_ratio_20d": 0.6,
     "max_daily_gain_20d": 0.3448275862068966,
     "max_daily_loss_20d": -0.06896551724137934
   },
@@ -1821,33 +1821,33 @@
   },
   "DOSS.JK": {
     "symbol": "DOSS.JK",
-    "volatility_20d": 0.03318398194721194,
-    "volatility_60d": 0.03583848281001766,
+    "volatility_20d": 0.03274758535804719,
+    "volatility_60d": 0.03628790193906494,
     "max_drawdown_60d": -0.34426229508196726,
     "zero_return_ratio_20d": 0.2,
-    "unique_price_ratio_20d": 0.65,
+    "unique_price_ratio_20d": 0.6,
     "max_daily_gain_20d": 0.0901639344262295,
-    "max_daily_loss_20d": -0.06201550387596899
+    "max_daily_loss_20d": -0.05797101449275366
   },
   "BAIK.JK": {
     "symbol": "BAIK.JK",
-    "volatility_20d": 0.036153163273315796,
-    "volatility_60d": 0.05658379178827884,
+    "volatility_20d": 0.039146004277021675,
+    "volatility_60d": 0.05708464154958469,
     "max_drawdown_60d": -0.45744680851063835,
     "zero_return_ratio_20d": 0.1,
-    "unique_price_ratio_20d": 0.5,
+    "unique_price_ratio_20d": 0.55,
     "max_daily_gain_20d": 0.10989010989010994,
-    "max_daily_loss_20d": -0.04278074866310155
+    "max_daily_loss_20d": -0.03888888888888886
   },
   "LAPD.JK": {
     "symbol": "LAPD.JK",
-    "volatility_20d": 0.05604676034225545,
-    "volatility_60d": 0.07157094244472721,
-    "max_drawdown_60d": -0.6451612903225806,
+    "volatility_20d": 0.054430002205299435,
+    "volatility_60d": 0.05656514113907931,
+    "max_drawdown_60d": -0.6162790697674418,
     "zero_return_ratio_20d": 0.2,
-    "unique_price_ratio_20d": 0.45,
+    "unique_price_ratio_20d": 0.5,
     "max_daily_gain_20d": 0.09090909090909083,
-    "max_daily_loss_20d": -0.09999999999999998
+    "max_daily_loss_20d": -0.09523809523809523
   },
   "TARA.JK": {
     "symbol": "TARA.JK",
@@ -1891,11 +1891,11 @@
   },
   "PART.JK": {
     "symbol": "PART.JK",
-    "volatility_20d": 0.05854255622184558,
-    "volatility_60d": 0.05251977370215948,
+    "volatility_20d": 0.058787082043893185,
+    "volatility_60d": 0.05254266089802037,
     "max_drawdown_60d": -0.4418604651162791,
     "zero_return_ratio_20d": 0.05,
-    "unique_price_ratio_20d": 0.7,
+    "unique_price_ratio_20d": 0.75,
     "max_daily_gain_20d": 0.22222222222222232,
     "max_daily_loss_20d": -0.06818181818181823
   },
@@ -1931,10 +1931,10 @@
   },
   "YOII.JK": {
     "symbol": "YOII.JK",
-    "volatility_20d": 0.029397894332314482,
-    "volatility_60d": 0.039853332263485024,
+    "volatility_20d": 0.029691557978281154,
+    "volatility_60d": 0.03974085351666061,
     "max_drawdown_60d": -0.3176470588235294,
-    "zero_return_ratio_20d": 0.3,
+    "zero_return_ratio_20d": 0.25,
     "unique_price_ratio_20d": 0.4,
     "max_daily_gain_20d": 0.08064516129032251,
     "max_daily_loss_20d": -0.04477611940298509
@@ -1991,33 +1991,33 @@
   },
   "IOTF.JK": {
     "symbol": "IOTF.JK",
-    "volatility_20d": 0.03301059268547819,
-    "volatility_60d": 0.04748336948999236,
+    "volatility_20d": 0.02594008362112206,
+    "volatility_60d": 0.04684531949171038,
     "max_drawdown_60d": -0.49230769230769234,
-    "zero_return_ratio_20d": 0.3,
-    "unique_price_ratio_20d": 0.35,
-    "max_daily_gain_20d": 0.08823529411764697,
+    "zero_return_ratio_20d": 0.4,
+    "unique_price_ratio_20d": 0.25,
+    "max_daily_gain_20d": 0.05128205128205132,
     "max_daily_loss_20d": -0.04878048780487809
   },
   "MPXL.JK": {
     "symbol": "MPXL.JK",
-    "volatility_20d": 0.04802982708385186,
-    "volatility_60d": 0.07578884143242941,
+    "volatility_20d": 0.04972472924096835,
+    "volatility_60d": 0.07640362384734947,
     "max_drawdown_60d": -0.29885057471264365,
     "zero_return_ratio_20d": 0.15,
-    "unique_price_ratio_20d": 0.75,
+    "unique_price_ratio_20d": 0.7,
     "max_daily_gain_20d": 0.10828025477707004,
     "max_daily_loss_20d": -0.06896551724137934
   },
   "PJHB.JK": {
     "symbol": "PJHB.JK",
-    "volatility_20d": 0.04741495345456093,
-    "volatility_60d": 0.041536119603692946,
-    "max_drawdown_60d": -0.425414364640884,
+    "volatility_20d": 0.04617873911410892,
+    "volatility_60d": 0.04157397972803206,
+    "max_drawdown_60d": -0.4189944134078212,
     "zero_return_ratio_20d": 0.2,
-    "unique_price_ratio_20d": 0.75,
+    "unique_price_ratio_20d": 0.65,
     "max_daily_gain_20d": 0.17757009345794383,
-    "max_daily_loss_20d": -0.04587155963302747
+    "max_daily_loss_20d": -0.04065040650406504
   },
   "CNKO.JK": {
     "symbol": "CNKO.JK",
@@ -2051,21 +2051,21 @@
   },
   "PTPS.JK": {
     "symbol": "PTPS.JK",
-    "volatility_20d": 0.017690596040970976,
-    "volatility_60d": 0.028919779559042277,
-    "max_drawdown_60d": -0.296969696969697,
-    "zero_return_ratio_20d": 0.15,
+    "volatility_20d": 0.014929499548058955,
+    "volatility_60d": 0.0289761445749204,
+    "max_drawdown_60d": -0.2883435582822086,
+    "zero_return_ratio_20d": 0.2,
     "unique_price_ratio_20d": 0.35,
     "max_daily_gain_20d": 0.04237288135593231,
-    "max_daily_loss_20d": -0.033333333333333326
+    "max_daily_loss_20d": -0.016949152542372836
   },
   "PRDL.JK": {
     "symbol": "PRDL.JK",
-    "volatility_20d": 0.0848340038339591,
-    "volatility_60d": 0.06152966683327825,
-    "max_drawdown_60d": -0.5805084745762712,
+    "volatility_20d": 0.08574662290251325,
+    "volatility_60d": 0.06195449434392264,
+    "max_drawdown_60d": -0.5580357142857143,
     "zero_return_ratio_20d": 0.1,
-    "unique_price_ratio_20d": 0.55,
+    "unique_price_ratio_20d": 0.6,
     "max_daily_gain_20d": 0.3457943925233644,
     "max_daily_loss_20d": -0.06944444444444442
   },
@@ -2151,13 +2151,13 @@
   },
   "VAST.JK": {
     "symbol": "VAST.JK",
-    "volatility_20d": 0.020315829664642987,
-    "volatility_60d": 0.0452161901375914,
+    "volatility_20d": 0.023481010490270928,
+    "volatility_60d": 0.04563318587159236,
     "max_drawdown_60d": -0.35074626865671643,
     "zero_return_ratio_20d": 0.2,
-    "unique_price_ratio_20d": 0.45,
+    "unique_price_ratio_20d": 0.5,
     "max_daily_gain_20d": 0.05263157894736836,
-    "max_daily_loss_20d": -0.020408163265306145
+    "max_daily_loss_20d": -0.04123711340206182
   },
   "PPGL.JK": {
     "symbol": "PPGL.JK",
@@ -2181,13 +2181,13 @@
   },
   "TOSK.JK": {
     "symbol": "TOSK.JK",
-    "volatility_20d": 0.021576168293469877,
-    "volatility_60d": 0.035300524317933644,
+    "volatility_20d": 0.018388373601378242,
+    "volatility_60d": 0.03531883843441912,
     "max_drawdown_60d": -0.313953488372093,
-    "zero_return_ratio_20d": 0.35,
-    "unique_price_ratio_20d": 0.35,
+    "zero_return_ratio_20d": 0.4,
+    "unique_price_ratio_20d": 0.25,
     "max_daily_gain_20d": 0.04761904761904767,
-    "max_daily_loss_20d": -0.048387096774193505
+    "max_daily_loss_20d": -0.03125
   },
   "NASA.JK": {
     "symbol": "NASA.JK",
@@ -2201,8 +2201,8 @@
   },
   "ASPR.JK": {
     "symbol": "ASPR.JK",
-    "volatility_20d": 0.05055759823028411,
-    "volatility_60d": 0.05928526707342968,
+    "volatility_20d": 0.05089238816021727,
+    "volatility_60d": 0.059287644287936765,
     "max_drawdown_60d": -0.2292993630573248,
     "zero_return_ratio_20d": 0.0,
     "unique_price_ratio_20d": 0.8,
@@ -2241,11 +2241,11 @@
   },
   "DEWI.JK": {
     "symbol": "DEWI.JK",
-    "volatility_20d": 0.017418639138399878,
-    "volatility_60d": 0.04662667209514794,
+    "volatility_20d": 0.017073916524515977,
+    "volatility_60d": 0.04666806685586588,
     "max_drawdown_60d": -0.22307692307692306,
     "zero_return_ratio_20d": 0.0,
-    "unique_price_ratio_20d": 0.35,
+    "unique_price_ratio_20d": 0.4,
     "max_daily_gain_20d": 0.039682539682539764,
     "max_daily_loss_20d": -0.016260162601625994
   },
@@ -2301,22 +2301,22 @@
   },
   "JATI.JK": {
     "symbol": "JATI.JK",
-    "volatility_20d": 0.014437948134177902,
-    "volatility_60d": 0.03808413175973785,
-    "max_drawdown_60d": -0.4838709677419355,
-    "zero_return_ratio_20d": 0.25,
-    "unique_price_ratio_20d": 0.35,
+    "volatility_20d": 0.013923672928732029,
+    "volatility_60d": 0.034494029578544964,
+    "max_drawdown_60d": -0.4576271186440678,
+    "zero_return_ratio_20d": 0.3,
+    "unique_price_ratio_20d": 0.3,
     "max_daily_gain_20d": 0.028169014084507005,
     "max_daily_loss_20d": -0.027027027027026973
   },
   "TYRE.JK": {
     "symbol": "TYRE.JK",
-    "volatility_20d": 0.025416072428619294,
-    "volatility_60d": 0.02907140607183907,
+    "volatility_20d": 0.020021890956399988,
+    "volatility_60d": 0.029415924183339544,
     "max_drawdown_60d": -0.2931034482758621,
-    "zero_return_ratio_20d": 0.35,
-    "unique_price_ratio_20d": 0.3,
-    "max_daily_gain_20d": 0.0843373493975903,
+    "zero_return_ratio_20d": 0.3,
+    "unique_price_ratio_20d": 0.25,
+    "max_daily_gain_20d": 0.04494382022471921,
     "max_daily_loss_20d": -0.03260869565217395
   },
   "PNSE.JK": {
@@ -2351,12 +2351,12 @@
   },
   "CRSN.JK": {
     "symbol": "CRSN.JK",
-    "volatility_20d": 0.03420862350765202,
-    "volatility_60d": 0.04115826216494413,
-    "max_drawdown_60d": -0.33112582781456956,
+    "volatility_20d": 0.020505837648710435,
+    "volatility_60d": 0.03995979582475799,
+    "max_drawdown_60d": -0.3377483443708609,
     "zero_return_ratio_20d": 0.15,
-    "unique_price_ratio_20d": 0.4,
-    "max_daily_gain_20d": 0.10784313725490202,
+    "unique_price_ratio_20d": 0.45,
+    "max_daily_gain_20d": 0.03703703703703698,
     "max_daily_loss_20d": -0.05555555555555558
   },
   "INAF.JK": {
@@ -2461,11 +2461,11 @@
   },
   "HBAT.JK": {
     "symbol": "HBAT.JK",
-    "volatility_20d": 0.04810705216623936,
-    "volatility_60d": 0.047991299038254866,
-    "max_drawdown_60d": -0.2990196078431373,
+    "volatility_20d": 0.04737644649470863,
+    "volatility_60d": 0.04771051966610263,
+    "max_drawdown_60d": -0.3137254901960784,
     "zero_return_ratio_20d": 0.15,
-    "unique_price_ratio_20d": 0.75,
+    "unique_price_ratio_20d": 0.8,
     "max_daily_gain_20d": 0.09770114942528729,
     "max_daily_loss_20d": -0.09852216748768472
   },
@@ -2491,8 +2491,8 @@
   },
   "CRAB.JK": {
     "symbol": "CRAB.JK",
-    "volatility_20d": 0.01905167125985589,
-    "volatility_60d": 0.021013611746245817,
+    "volatility_20d": 0.01929172504386522,
+    "volatility_60d": 0.02100351279209635,
     "max_drawdown_60d": -0.16666666666666663,
     "zero_return_ratio_20d": 0.2,
     "unique_price_ratio_20d": 0.45,
@@ -2501,30 +2501,30 @@
   },
   "HALO.JK": {
     "symbol": "HALO.JK",
-    "volatility_20d": 0.02329697081902481,
-    "volatility_60d": 0.03802190070687065,
+    "volatility_20d": 0.020581736326431625,
+    "volatility_60d": 0.03785126490450226,
     "max_drawdown_60d": -0.3783783783783784,
-    "zero_return_ratio_20d": 0.15,
-    "unique_price_ratio_20d": 0.45,
-    "max_daily_gain_20d": 0.04347826086956519,
+    "zero_return_ratio_20d": 0.25,
+    "unique_price_ratio_20d": 0.35,
+    "max_daily_gain_20d": 0.04166666666666674,
     "max_daily_loss_20d": -0.03703703703703709
   },
   "MUTU.JK": {
     "symbol": "MUTU.JK",
-    "volatility_20d": 0.02412594576835101,
-    "volatility_60d": 0.04750121777484829,
+    "volatility_20d": 0.024531867524220357,
+    "volatility_60d": 0.04289291479987918,
     "max_drawdown_60d": -0.3237410071942446,
-    "zero_return_ratio_20d": 0.2,
-    "unique_price_ratio_20d": 0.45,
+    "zero_return_ratio_20d": 0.15,
+    "unique_price_ratio_20d": 0.55,
     "max_daily_gain_20d": 0.05607476635514019,
     "max_daily_loss_20d": -0.04587155963302747
   },
   "TGUK.JK": {
     "symbol": "TGUK.JK",
-    "volatility_20d": 0.08711814252621089,
-    "volatility_60d": 0.08498593525449435,
+    "volatility_20d": 0.08603217881633654,
+    "volatility_60d": 0.08419691088235752,
     "max_drawdown_60d": -0.40944881889763785,
-    "zero_return_ratio_20d": 0.25,
+    "zero_return_ratio_20d": 0.2,
     "unique_price_ratio_20d": 0.65,
     "max_daily_gain_20d": 0.3417721518987342,
     "max_daily_loss_20d": -0.06603773584905659
@@ -2611,9 +2611,9 @@
   },
   "HYGN.JK": {
     "symbol": "HYGN.JK",
-    "volatility_20d": 0.015427798080892693,
-    "volatility_60d": 0.019092988338865302,
-    "max_drawdown_60d": -0.1767676767676768,
+    "volatility_20d": 0.015384608484221917,
+    "volatility_60d": 0.018696759845760722,
+    "max_drawdown_60d": -0.16410256410256407,
     "zero_return_ratio_20d": 0.3,
     "unique_price_ratio_20d": 0.45,
     "max_daily_gain_20d": 0.030303030303030276,
@@ -2621,8 +2621,8 @@
   },
   "KDTN.JK": {
     "symbol": "KDTN.JK",
-    "volatility_20d": 0.07675646647523113,
-    "volatility_60d": 0.08259247244413302,
+    "volatility_20d": 0.07579745139439943,
+    "volatility_60d": 0.08381482548829101,
     "max_drawdown_60d": -0.7404580152671756,
     "zero_return_ratio_20d": 0.0,
     "unique_price_ratio_20d": 0.9,
@@ -2721,11 +2721,11 @@
   },
   "MAXI.JK": {
     "symbol": "MAXI.JK",
-    "volatility_20d": 0.04555830297437779,
-    "volatility_60d": 0.05697443715585461,
+    "volatility_20d": 0.04579473764949245,
+    "volatility_60d": 0.05715455967778606,
     "max_drawdown_60d": -0.6799999999999999,
     "zero_return_ratio_20d": 0.5,
-    "unique_price_ratio_20d": 0.25,
+    "unique_price_ratio_20d": 0.2,
     "max_daily_gain_20d": 0.11764705882352944,
     "max_daily_loss_20d": -0.05555555555555558
   },
@@ -2751,20 +2751,20 @@
   },
   "ZATA.JK": {
     "symbol": "ZATA.JK",
-    "volatility_20d": 0.030062802120930675,
-    "volatility_60d": 0.055065427133847024,
+    "volatility_20d": 0.023739654401469253,
+    "volatility_60d": 0.05500160820637953,
     "max_drawdown_60d": -0.5074626865671642,
-    "zero_return_ratio_20d": 0.35,
-    "unique_price_ratio_20d": 0.35,
+    "zero_return_ratio_20d": 0.45,
+    "unique_price_ratio_20d": 0.25,
     "max_daily_gain_20d": 0.05555555555555558,
-    "max_daily_loss_20d": -0.05405405405405406
+    "max_daily_loss_20d": -0.025000000000000022
   },
   "GTRA.JK": {
     "symbol": "GTRA.JK",
-    "volatility_20d": 0.021017272935017216,
-    "volatility_60d": 0.04087633416392095,
+    "volatility_20d": 0.019870611866469094,
+    "volatility_60d": 0.04077176894708848,
     "max_drawdown_60d": -0.23684210526315785,
-    "zero_return_ratio_20d": 0.15,
+    "zero_return_ratio_20d": 0.2,
     "unique_price_ratio_20d": 0.5,
     "max_daily_gain_20d": 0.040983606557376984,
     "max_daily_loss_20d": -0.03937007874015752
@@ -2781,11 +2781,11 @@
   },
   "BOAT.JK": {
     "symbol": "BOAT.JK",
-    "volatility_20d": 0.020494269915391772,
-    "volatility_60d": 0.02977913037952497,
+    "volatility_20d": 0.02060680629507179,
+    "volatility_60d": 0.02979071132658096,
     "max_drawdown_60d": -0.33333333333333337,
     "zero_return_ratio_20d": 0.35,
-    "unique_price_ratio_20d": 0.35,
+    "unique_price_ratio_20d": 0.4,
     "max_daily_gain_20d": 0.05208333333333326,
     "max_daily_loss_20d": -0.04672897196261683
   },
@@ -2811,11 +2811,11 @@
   },
   "KOKA.JK": {
     "symbol": "KOKA.JK",
-    "volatility_20d": 0.046698224011930384,
-    "volatility_60d": 0.0611198638479725,
-    "max_drawdown_60d": -0.46073298429319376,
+    "volatility_20d": 0.047170807782104515,
+    "volatility_60d": 0.0612388168911759,
+    "max_drawdown_60d": -0.45789473684210524,
     "zero_return_ratio_20d": 0.1,
-    "unique_price_ratio_20d": 0.65,
+    "unique_price_ratio_20d": 0.6,
     "max_daily_gain_20d": 0.1517857142857142,
     "max_daily_loss_20d": -0.06976744186046513
   },
@@ -2831,11 +2831,11 @@
   },
   "KOCI.JK": {
     "symbol": "KOCI.JK",
-    "volatility_20d": 0.08707446190537352,
-    "volatility_60d": 0.06416507693513343,
-    "max_drawdown_60d": -0.582089552238806,
+    "volatility_20d": 0.08660490736478357,
+    "volatility_60d": 0.06341489912684706,
+    "max_drawdown_60d": -0.5555555555555556,
     "zero_return_ratio_20d": 0.1,
-    "unique_price_ratio_20d": 0.7,
+    "unique_price_ratio_20d": 0.6,
     "max_daily_gain_20d": 0.33823529411764697,
     "max_daily_loss_20d": -0.06593406593406592
   },
@@ -2931,11 +2931,11 @@
   },
   "SMLE.JK": {
     "symbol": "SMLE.JK",
-    "volatility_20d": 0.04688592414737377,
-    "volatility_60d": 0.06143442658872321,
+    "volatility_20d": 0.04663101809359045,
+    "volatility_60d": 0.060097045772984824,
     "max_drawdown_60d": -0.6676470588235295,
     "zero_return_ratio_20d": 0.15,
-    "unique_price_ratio_20d": 0.75,
+    "unique_price_ratio_20d": 0.7,
     "max_daily_gain_20d": 0.09022556390977443,
     "max_daily_loss_20d": -0.06944444444444442
   },
@@ -3001,43 +3001,43 @@
   },
   "CHEK.JK": {
     "symbol": "CHEK.JK",
-    "volatility_20d": 0.01311650523505245,
-    "volatility_60d": 0.02438903625414331,
+    "volatility_20d": 0.013400881323140846,
+    "volatility_60d": 0.024470577666441368,
     "max_drawdown_60d": -0.25757575757575757,
-    "zero_return_ratio_20d": 0.3,
-    "unique_price_ratio_20d": 0.6,
+    "zero_return_ratio_20d": 0.25,
+    "unique_price_ratio_20d": 0.65,
     "max_daily_gain_20d": 0.029126213592232997,
     "max_daily_loss_20d": -0.01980198019801982
   },
   "PEVE.JK": {
     "symbol": "PEVE.JK",
-    "volatility_20d": 0.018568125047350656,
-    "volatility_60d": 0.0409455990583938,
+    "volatility_20d": 0.01712336761680838,
+    "volatility_60d": 0.04094155590494006,
     "max_drawdown_60d": -0.2524271844660194,
     "zero_return_ratio_20d": 0.2,
     "unique_price_ratio_20d": 0.5,
-    "max_daily_gain_20d": 0.03125,
+    "max_daily_gain_20d": 0.02564102564102555,
     "max_daily_loss_20d": -0.030674846625766916
   },
   "AWAN.JK": {
     "symbol": "AWAN.JK",
-    "volatility_20d": 0.033657737837944825,
-    "volatility_60d": 0.034808347374521056,
+    "volatility_20d": 0.034028680698505835,
+    "volatility_60d": 0.03483173466599002,
     "max_drawdown_60d": -0.22560975609756095,
     "zero_return_ratio_20d": 0.25,
-    "unique_price_ratio_20d": 0.55,
+    "unique_price_ratio_20d": 0.45,
     "max_daily_gain_20d": 0.11363636363636354,
     "max_daily_loss_20d": -0.04347826086956519
   },
   "GUNA.JK": {
     "symbol": "GUNA.JK",
-    "volatility_20d": 0.008948875103703045,
-    "volatility_60d": 0.02065110328207267,
+    "volatility_20d": 0.009931525088394427,
+    "volatility_60d": 0.020820063485059347,
     "max_drawdown_60d": -0.1473214285714286,
-    "zero_return_ratio_20d": 0.45,
-    "unique_price_ratio_20d": 0.15,
+    "zero_return_ratio_20d": 0.4,
+    "unique_price_ratio_20d": 0.2,
     "max_daily_gain_20d": 0.01904761904761898,
-    "max_daily_loss_20d": -0.009433962264150941
+    "max_daily_loss_20d": -0.01869158878504673
   },
   "PIPA.JK": {
     "symbol": "PIPA.JK",
@@ -3071,21 +3071,21 @@
   },
   "ELIT.JK": {
     "symbol": "ELIT.JK",
-    "volatility_20d": 0.030927559723768323,
-    "volatility_60d": 0.05296330877280072,
+    "volatility_20d": 0.03296382205742648,
+    "volatility_60d": 0.04924953133068647,
     "max_drawdown_60d": -0.403448275862069,
-    "zero_return_ratio_20d": 0.15,
-    "unique_price_ratio_20d": 0.6,
+    "zero_return_ratio_20d": 0.2,
+    "unique_price_ratio_20d": 0.55,
     "max_daily_gain_20d": 0.0625,
     "max_daily_loss_20d": -0.0505050505050505
   },
   "BABY.JK": {
     "symbol": "BABY.JK",
-    "volatility_20d": 0.014622461424183044,
-    "volatility_60d": 0.035232169215961,
-    "max_drawdown_60d": -0.3113207547169812,
+    "volatility_20d": 0.01438786873681143,
+    "volatility_60d": 0.03493803929763396,
+    "max_drawdown_60d": -0.2912621359223301,
     "zero_return_ratio_20d": 0.25,
-    "unique_price_ratio_20d": 0.4,
+    "unique_price_ratio_20d": 0.45,
     "max_daily_gain_20d": 0.030674846625766916,
     "max_daily_loss_20d": -0.02941176470588236
   },
@@ -3111,13 +3111,13 @@
   },
   "PADA.JK": {
     "symbol": "PADA.JK",
-    "volatility_20d": 0.04233389596505895,
-    "volatility_60d": 0.052884426600105575,
+    "volatility_20d": 0.03728069814072,
+    "volatility_60d": 0.05319876055687582,
     "max_drawdown_60d": -0.616504854368932,
-    "zero_return_ratio_20d": 0.25,
-    "unique_price_ratio_20d": 0.5,
+    "zero_return_ratio_20d": 0.3,
+    "unique_price_ratio_20d": 0.45,
     "max_daily_gain_20d": 0.10588235294117654,
-    "max_daily_loss_20d": -0.052631578947368474
+    "max_daily_loss_20d": -0.06593406593406592
   },
   "IRRA.JK": {
     "symbol": "IRRA.JK",
@@ -3221,13 +3221,13 @@
   },
   "PMUI.JK": {
     "symbol": "PMUI.JK",
-    "volatility_20d": 0.011853428260192667,
-    "volatility_60d": 0.03314442441367287,
+    "volatility_20d": 0.011348222103948374,
+    "volatility_60d": 0.03313807663178118,
     "max_drawdown_60d": -0.3421052631578947,
-    "zero_return_ratio_20d": 0.6,
+    "zero_return_ratio_20d": 0.65,
     "unique_price_ratio_20d": 0.2,
     "max_daily_gain_20d": 0.025974025974025983,
-    "max_daily_loss_20d": -0.012820512820512775
+    "max_daily_loss_20d": -0.012499999999999956
   },
   "DPUM.JK": {
     "symbol": "DPUM.JK",
@@ -3291,11 +3291,11 @@
   },
   "EMMI.JK": {
     "symbol": "EMMI.JK",
-    "volatility_20d": 0.016965775740079556,
-    "volatility_60d": 0.03199326104464619,
+    "volatility_20d": 0.018547214040072826,
+    "volatility_60d": 0.03181973733080696,
     "max_drawdown_60d": -0.17333333333333334,
-    "zero_return_ratio_20d": 0.05,
-    "unique_price_ratio_20d": 0.55,
+    "zero_return_ratio_20d": 0.1,
+    "unique_price_ratio_20d": 0.5,
     "max_daily_gain_20d": 0.042328042328042326,
     "max_daily_loss_20d": -0.04040404040404044
   },
@@ -3331,8 +3331,8 @@
   },
   "AXIO.JK": {
     "symbol": "AXIO.JK",
-    "volatility_20d": 0.027688789389323804,
-    "volatility_60d": 0.03357704483012812,
+    "volatility_20d": 0.026068533813897538,
+    "volatility_60d": 0.03351341171846963,
     "max_drawdown_60d": -0.13138686131386856,
     "zero_return_ratio_20d": 0.05,
     "unique_price_ratio_20d": 0.8,
@@ -3371,13 +3371,13 @@
   },
   "SWID.JK": {
     "symbol": "SWID.JK",
-    "volatility_20d": 0.014706761899334203,
-    "volatility_60d": 0.045707710266494665,
+    "volatility_20d": 0.016034838843100363,
+    "volatility_60d": 0.04530515374465906,
     "max_drawdown_60d": -0.3700787401574803,
-    "zero_return_ratio_20d": 0.4,
+    "zero_return_ratio_20d": 0.35,
     "unique_price_ratio_20d": 0.35,
     "max_daily_gain_20d": 0.0235294117647058,
-    "max_daily_loss_20d": -0.02298850574712641
+    "max_daily_loss_20d": -0.03296703296703296
   },
   "HDFA.JK": {
     "symbol": "HDFA.JK",
@@ -3391,19 +3391,19 @@
   },
   "LABS.JK": {
     "symbol": "LABS.JK",
-    "volatility_20d": 0.015508210394650213,
-    "volatility_60d": 0.03541621044008633,
+    "volatility_20d": 0.014931448692976081,
+    "volatility_60d": 0.034979385851214496,
     "max_drawdown_60d": -0.3125,
-    "zero_return_ratio_20d": 0.15,
-    "unique_price_ratio_20d": 0.75,
+    "zero_return_ratio_20d": 0.2,
+    "unique_price_ratio_20d": 0.7,
     "max_daily_gain_20d": 0.040322580645161255,
-    "max_daily_loss_20d": -0.016129032258064502
+    "max_daily_loss_20d": -0.013605442176870763
   },
   "CBPE.JK": {
     "symbol": "CBPE.JK",
-    "volatility_20d": 0.03334962517662167,
-    "volatility_60d": 0.05092148932660947,
-    "max_drawdown_60d": -0.43492063492063493,
+    "volatility_20d": 0.03311569859240365,
+    "volatility_60d": 0.05110576585764513,
+    "max_drawdown_60d": -0.4380952380952381,
     "zero_return_ratio_20d": 0.1,
     "unique_price_ratio_20d": 0.9,
     "max_daily_gain_20d": 0.061797752808988804,
@@ -3541,10 +3541,10 @@
   },
   "SMGA.JK": {
     "symbol": "SMGA.JK",
-    "volatility_20d": 0.01769484315581049,
-    "volatility_60d": 0.03324130525603692,
+    "volatility_20d": 0.017971350918542683,
+    "volatility_60d": 0.03328453611022208,
     "max_drawdown_60d": -0.3295454545454546,
-    "zero_return_ratio_20d": 0.4,
+    "zero_return_ratio_20d": 0.35,
     "unique_price_ratio_20d": 0.4,
     "max_daily_gain_20d": 0.03389830508474567,
     "max_daily_loss_20d": -0.031746031746031744
@@ -3581,13 +3581,13 @@
   },
   "LIVE.JK": {
     "symbol": "LIVE.JK",
-    "volatility_20d": 0.02417430590420261,
-    "volatility_60d": 0.04800167837416546,
-    "max_drawdown_60d": -0.5025125628140703,
+    "volatility_20d": 0.039911965562951214,
+    "volatility_60d": 0.05182764202206046,
+    "max_drawdown_60d": -0.467741935483871,
     "zero_return_ratio_20d": 0.05,
-    "unique_price_ratio_20d": 0.4,
-    "max_daily_gain_20d": 0.04950495049504955,
-    "max_daily_loss_20d": -0.06194690265486724
+    "unique_price_ratio_20d": 0.5,
+    "max_daily_gain_20d": 0.13861386138613851,
+    "max_daily_loss_20d": -0.06956521739130439
   },
   "MABA.JK": {
     "symbol": "MABA.JK",
@@ -3631,13 +3631,13 @@
   },
   "LFLO.JK": {
     "symbol": "LFLO.JK",
-    "volatility_20d": 0.031121266060053037,
-    "volatility_60d": 0.03487605710450815,
+    "volatility_20d": 0.02252201553572215,
+    "volatility_60d": 0.035415632605195244,
     "max_drawdown_60d": -0.136,
     "zero_return_ratio_20d": 0.15,
     "unique_price_ratio_20d": 0.45,
-    "max_daily_gain_20d": 0.08064516129032251,
-    "max_daily_loss_20d": -0.07462686567164178
+    "max_daily_gain_20d": 0.05303030303030298,
+    "max_daily_loss_20d": -0.058394160583941646
   },
   "BAJA.JK": {
     "symbol": "BAJA.JK",
@@ -3721,8 +3721,8 @@
   },
   "AREA.JK": {
     "symbol": "AREA.JK",
-    "volatility_20d": 0.1326240969454864,
-    "volatility_60d": 0.08433479473051601,
+    "volatility_20d": 0.13067859472689747,
+    "volatility_60d": 0.08412101885273049,
     "max_drawdown_60d": -0.6005747126436782,
     "zero_return_ratio_20d": 0.0,
     "unique_price_ratio_20d": 0.85,
@@ -3831,11 +3831,11 @@
   },
   "GULA.JK": {
     "symbol": "GULA.JK",
-    "volatility_20d": 0.021526692100424325,
-    "volatility_60d": 0.022896386722279165,
-    "max_drawdown_60d": -0.18343195266272194,
-    "zero_return_ratio_20d": 0.2,
-    "unique_price_ratio_20d": 0.7,
+    "volatility_20d": 0.02161836205034132,
+    "volatility_60d": 0.02210586432897194,
+    "max_drawdown_60d": -0.17365269461077848,
+    "zero_return_ratio_20d": 0.1,
+    "unique_price_ratio_20d": 0.65,
     "max_daily_gain_20d": 0.04761904761904767,
     "max_daily_loss_20d": -0.02684563758389258
   },
@@ -3851,20 +3851,20 @@
   },
   "KSIX.JK": {
     "symbol": "KSIX.JK",
-    "volatility_20d": 0.045227562587950715,
-    "volatility_60d": 0.040275252550756126,
+    "volatility_20d": 0.028248678973170023,
+    "volatility_60d": 0.04119432228532875,
     "max_drawdown_60d": -0.2296650717703349,
-    "zero_return_ratio_20d": 0.0,
-    "unique_price_ratio_20d": 0.9,
-    "max_daily_gain_20d": 0.1578947368421053,
-    "max_daily_loss_20d": -0.0505050505050505
+    "zero_return_ratio_20d": 0.05,
+    "unique_price_ratio_20d": 0.85,
+    "max_daily_gain_20d": 0.05649717514124286,
+    "max_daily_loss_20d": -0.06936416184971095
   },
   "HGII.JK": {
     "symbol": "HGII.JK",
-    "volatility_20d": 0.016148500636338325,
-    "volatility_60d": 0.021548808408519318,
-    "max_drawdown_60d": -0.1527777777777778,
-    "zero_return_ratio_20d": 0.2,
+    "volatility_20d": 0.01527762408389041,
+    "volatility_60d": 0.021483893129322074,
+    "max_drawdown_60d": -0.14685314685314688,
+    "zero_return_ratio_20d": 0.25,
     "unique_price_ratio_20d": 0.35,
     "max_daily_gain_20d": 0.03816793893129766,
     "max_daily_loss_20d": -0.022900763358778664
@@ -4181,11 +4181,11 @@
   },
   "KING.JK": {
     "symbol": "KING.JK",
-    "volatility_20d": 0.044565817329461827,
-    "volatility_60d": 0.05046272793623412,
+    "volatility_20d": 0.04352155519768929,
+    "volatility_60d": 0.050191966326989655,
     "max_drawdown_60d": -0.5263157894736843,
-    "zero_return_ratio_20d": 0.45,
-    "unique_price_ratio_20d": 0.6,
+    "zero_return_ratio_20d": 0.5,
+    "unique_price_ratio_20d": 0.5,
     "max_daily_gain_20d": 0.10000000000000009,
     "max_daily_loss_20d": -0.09482758620689657
   },
@@ -4221,11 +4221,11 @@
   },
   "VERN.JK": {
     "symbol": "VERN.JK",
-    "volatility_20d": 0.032098730740694636,
-    "volatility_60d": 0.043021895097035065,
+    "volatility_20d": 0.0299521660796897,
+    "volatility_60d": 0.042988150268614196,
     "max_drawdown_60d": -0.5327868852459017,
     "zero_return_ratio_20d": 0.15,
-    "unique_price_ratio_20d": 0.7,
+    "unique_price_ratio_20d": 0.65,
     "max_daily_gain_20d": 0.04385964912280693,
     "max_daily_loss_20d": -0.06976744186046513
   },
@@ -4341,13 +4341,13 @@
   },
   "RSCH.JK": {
     "symbol": "RSCH.JK",
-    "volatility_20d": 0.034962125003927806,
-    "volatility_60d": 0.046952096775863046,
+    "volatility_20d": 0.031233799473177067,
+    "volatility_60d": 0.04692331845515753,
     "max_drawdown_60d": -0.6483870967741936,
     "zero_return_ratio_20d": 0.15,
-    "unique_price_ratio_20d": 0.75,
+    "unique_price_ratio_20d": 0.7,
     "max_daily_gain_20d": 0.05504587155963292,
-    "max_daily_loss_20d": -0.06666666666666665
+    "max_daily_loss_20d": -0.06428571428571428
   },
   "ARII.JK": {
     "symbol": "ARII.JK",
@@ -6461,13 +6461,13 @@
   },
   "CHEM.JK": {
     "symbol": "CHEM.JK",
-    "volatility_20d": 0.0329029517424288,
-    "volatility_60d": 0.04761360009801518,
+    "volatility_20d": 0.029644658631066186,
+    "volatility_60d": 0.04744281895055746,
     "max_drawdown_60d": -0.375,
     "zero_return_ratio_20d": 0.35,
     "unique_price_ratio_20d": 0.4,
     "max_daily_gain_20d": 0.061224489795918435,
-    "max_daily_loss_20d": -0.061224489795918324
+    "max_daily_loss_20d": -0.05660377358490565
   },
   "CITA.JK": {
     "symbol": "CITA.JK",
@@ -7451,13 +7451,13 @@
   },
   "KAQI.JK": {
     "symbol": "KAQI.JK",
-    "volatility_20d": 0.022614277671904222,
-    "volatility_60d": 0.03233582805421111,
-    "max_drawdown_60d": -0.4591836734693877,
-    "zero_return_ratio_20d": 0.3,
+    "volatility_20d": 0.024589541854642454,
+    "volatility_60d": 0.03215399977370176,
+    "max_drawdown_60d": -0.4421052631578948,
+    "zero_return_ratio_20d": 0.25,
     "unique_price_ratio_20d": 0.4,
     "max_daily_gain_20d": 0.05263157894736836,
-    "max_daily_loss_20d": -0.016949152542372836
+    "max_daily_loss_20d": -0.032786885245901676
   },
   "KEEN.JK": {
     "symbol": "KEEN.JK",
@@ -7521,11 +7521,11 @@
   },
   "KLIN.JK": {
     "symbol": "KLIN.JK",
-    "volatility_20d": 0.02749764109854197,
-    "volatility_60d": 0.033917856097925296,
+    "volatility_20d": 0.029320359099970383,
+    "volatility_60d": 0.034413393164407495,
     "max_drawdown_60d": -0.3015873015873016,
-    "zero_return_ratio_20d": 0.2,
-    "unique_price_ratio_20d": 0.3,
+    "zero_return_ratio_20d": 0.25,
+    "unique_price_ratio_20d": 0.35,
     "max_daily_gain_20d": 0.042553191489361764,
     "max_daily_loss_20d": -0.08737864077669899
   },
@@ -7561,12 +7561,12 @@
   },
   "KRYA.JK": {
     "symbol": "KRYA.JK",
-    "volatility_20d": 0.0267772466640001,
-    "volatility_60d": 0.04887939385133594,
+    "volatility_20d": 0.02419841718302053,
+    "volatility_60d": 0.048922073349638294,
     "max_drawdown_60d": -0.4285714285714286,
-    "zero_return_ratio_20d": 0.3,
+    "zero_return_ratio_20d": 0.35,
     "unique_price_ratio_20d": 0.2,
-    "max_daily_gain_20d": 0.050000000000000044,
+    "max_daily_gain_20d": 0.04878048780487809,
     "max_daily_loss_20d": -0.024390243902439046
   },
   "LCKM.JK": {
@@ -7841,11 +7841,11 @@
   },
   "MERI.JK": {
     "symbol": "MERI.JK",
-    "volatility_20d": 0.032795138636917257,
-    "volatility_60d": 0.03585483992151308,
+    "volatility_20d": 0.033732092826864075,
+    "volatility_60d": 0.03600705614753707,
     "max_drawdown_60d": -0.3553719008264463,
     "zero_return_ratio_20d": 0.25,
-    "unique_price_ratio_20d": 0.6,
+    "unique_price_ratio_20d": 0.5,
     "max_daily_gain_20d": 0.10465116279069764,
     "max_daily_loss_20d": -0.06382978723404253
   },
@@ -8211,22 +8211,22 @@
   },
   "OBAT.JK": {
     "symbol": "OBAT.JK",
-    "volatility_20d": 0.022665485888360582,
-    "volatility_60d": 0.032482686803668726,
+    "volatility_20d": 0.015464668998012849,
+    "volatility_60d": 0.03247547353532946,
     "max_drawdown_60d": -0.15555555555555556,
     "zero_return_ratio_20d": 0.35,
-    "unique_price_ratio_20d": 0.4,
+    "unique_price_ratio_20d": 0.3,
     "max_daily_gain_20d": 0.05128205128205132,
-    "max_daily_loss_20d": -0.06557377049180324
+    "max_daily_loss_20d": -0.024390243902439046
   },
   "OBMD.JK": {
     "symbol": "OBMD.JK",
-    "volatility_20d": 0.024744628988452744,
-    "volatility_60d": 0.03110017662026815,
+    "volatility_20d": 0.0253641116339444,
+    "volatility_60d": 0.03150848289319098,
     "max_drawdown_60d": -0.33333333333333337,
     "zero_return_ratio_20d": 0.2,
     "unique_price_ratio_20d": 0.75,
-    "max_daily_gain_20d": 0.019108280254777066,
+    "max_daily_gain_20d": 0.027972027972027913,
     "max_daily_loss_20d": -0.0679012345679012
   },
   "OMED.JK": {
@@ -8641,11 +8641,11 @@
   },
   "RGAS.JK": {
     "symbol": "RGAS.JK",
-    "volatility_20d": 0.02914714647077378,
-    "volatility_60d": 0.03596044256008569,
-    "max_drawdown_60d": -0.5,
-    "zero_return_ratio_20d": 0.05,
-    "unique_price_ratio_20d": 0.5,
+    "volatility_20d": 0.028822377248246177,
+    "volatility_60d": 0.03552247870724207,
+    "max_drawdown_60d": -0.4818181818181818,
+    "zero_return_ratio_20d": 0.1,
+    "unique_price_ratio_20d": 0.45,
     "max_daily_gain_20d": 0.048387096774193505,
     "max_daily_loss_20d": -0.04347826086956519
   },
@@ -9231,11 +9231,11 @@
   },
   "TOOL.JK": {
     "symbol": "TOOL.JK",
-    "volatility_20d": 0.028368648206574996,
-    "volatility_60d": 0.04738013882564896,
+    "volatility_20d": 0.029652205899011276,
+    "volatility_60d": 0.04777012892421211,
     "max_drawdown_60d": -0.4933333333333333,
     "zero_return_ratio_20d": 0.3,
-    "unique_price_ratio_20d": 0.25,
+    "unique_price_ratio_20d": 0.35,
     "max_daily_gain_20d": 0.05128205128205132,
     "max_daily_loss_20d": -0.04878048780487809
   },

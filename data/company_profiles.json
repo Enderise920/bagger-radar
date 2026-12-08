@@ -72,7 +72,7 @@
     "website": "https://samcro.co.id",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/ACRO.JK",
-    "retrieved_at": "2026-12-04T19:50:28.055146+00:00"
+    "retrieved_at": "2026-12-08T00:43:15.139781+00:00"
   },
   {
     "symbol": "ACST.JK",
@@ -166,7 +166,7 @@
     "website": "https://www.aegisfilter.co.id",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/AEGS.JK",
-    "retrieved_at": "2026-12-04T19:50:29.397725+00:00"
+    "retrieved_at": "2026-12-08T00:43:16.313787+00:00"
   },
   {
     "symbol": "AGAR.JK",
@@ -406,7 +406,7 @@
     "website": "https://agungmm.com",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/AMMS.JK",
-    "retrieved_at": "2026-12-04T19:50:30.631337+00:00"
+    "retrieved_at": "2026-12-08T00:43:17.383962+00:00"
   },
   {
     "symbol": "AMOR.JK",
@@ -530,7 +530,7 @@
     "website": "https://www.area31.id",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/AREA.JK",
-    "retrieved_at": "2026-12-04T19:50:31.849552+00:00"
+    "retrieved_at": "2026-12-08T00:43:18.351596+00:00"
   },
   {
     "symbol": "ARGO.JK",
@@ -738,7 +738,7 @@
     "website": "https://www.asiapramulia.com",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/ASPR.JK",
-    "retrieved_at": "2026-12-04T19:50:34.753110+00:00"
+    "retrieved_at": "2026-12-08T00:43:20.569877+00:00"
   },
   {
     "symbol": "ASRI.JK",
@@ -831,7 +831,7 @@
     "website": "https://ptedm.com",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/AWAN.JK",
-    "retrieved_at": "2026-12-04T19:50:36.355665+00:00"
+    "retrieved_at": "2026-12-08T00:43:23.286143+00:00"
   },
   {
     "symbol": "AXIO.JK",
@@ -842,7 +842,7 @@
     "website": "https://www.terra.co.id",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/AXIO.JK",
-    "retrieved_at": "2026-12-04T19:50:37.525598+00:00"
+    "retrieved_at": "2026-12-08T00:43:24.368769+00:00"
   },
   {
     "symbol": "AYAM.JK",
@@ -884,7 +884,7 @@
     "website": "https://multitrendindo.com",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/BABY.JK",
-    "retrieved_at": "2026-12-04T19:50:38.908198+00:00"
+    "retrieved_at": "2026-12-08T00:43:25.567973+00:00"
   },
   {
     "symbol": "BACA.JK",
@@ -916,7 +916,7 @@
     "website": "https://ptbersamamencapaipuncak.com",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/BAIK.JK",
-    "retrieved_at": "2026-12-04T19:50:40.088430+00:00"
+    "retrieved_at": "2026-12-08T00:43:26.673381+00:00"
   },
   {
     "symbol": "BAJA.JK",
@@ -989,7 +989,7 @@
     "website": "https://bentengapi.com",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/BATR.JK",
-    "retrieved_at": "2026-12-04T19:50:41.199751+00:00"
+    "retrieved_at": "2026-12-08T00:43:27.897782+00:00"
   },
   {
     "symbol": "BAUT.JK",
@@ -1000,7 +1000,7 @@
     "website": "https://www.masworkspace.com",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/BAUT.JK",
-    "retrieved_at": "2026-12-04T19:50:42.319844+00:00"
+    "retrieved_at": "2026-12-08T00:43:29.323840+00:00"
   },
   {
     "symbol": "BAYU.JK",
@@ -1196,9 +1196,10 @@
     "description": "PT Berkah Beton Sadaya Tbk operates as an integrated material and solutions provider for the industrial, infrastructure, and construction industries in Indonesia. The company produces and supplies ready-mix concrete, precast concrete, stone, and sand products. Its products are used in used in the construction of infrastructure projects such as buildings, roads, bridges and highways. PT Berkah Beton Sadaya Tbk was founded in 2019 and is based in Subang, Indonesia.",
     "sector": "Basic Materials",
     "industry": "Building Materials",
+    "website": "https://www.berkahbetonsadaya.com",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/BEBS.JK",
-    "retrieved_at": "2026-11-06T03:20:12.729283+00:00"
+    "retrieved_at": "2026-12-08T00:43:30.498411+00:00"
   },
   {
     "symbol": "BEEF.JK",
@@ -1220,7 +1221,7 @@
     "website": "https://www.jobubu.com",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/BEER.JK",
-    "retrieved_at": "2026-12-04T19:50:43.456217+00:00"
+    "retrieved_at": "2026-12-08T00:40:21.153602+00:00"
   },
   {
     "symbol": "BEKS.JK",
@@ -1533,7 +1534,7 @@
     "website": "https://lavenderprograms.com",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/BMBL.JK",
-    "retrieved_at": "2026-12-04T19:50:44.473720+00:00"
+    "retrieved_at": "2026-12-08T00:40:22.437757+00:00"
   },
   {
     "symbol": "BMHS.JK",
@@ -1637,7 +1638,7 @@
     "website": "https://nms-ina.com",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/BOAT.JK",
-    "retrieved_at": "2026-12-04T19:50:45.618429+00:00"
+    "retrieved_at": "2026-12-08T00:40:23.728719+00:00"
   },
   {
     "symbol": "BOBA.JK",
@@ -1690,7 +1691,7 @@
     "website": null,
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/BOSS.JK",
-    "retrieved_at": "2026-12-04T19:50:47.031966+00:00"
+    "retrieved_at": "2026-12-08T00:40:25.005837+00:00"
   },
   {
     "symbol": "BPFI.JK",
@@ -1795,7 +1796,7 @@
     "website": "https://rajaroticemerlang.com",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/BRRC.JK",
-    "retrieved_at": "2026-12-04T19:50:48.251663+00:00"
+    "retrieved_at": "2026-12-08T00:40:26.184176+00:00"
   },
   {
     "symbol": "BSBK.JK",
@@ -2127,7 +2128,7 @@
     "website": "https://www.citrabuanaprasida.co.id",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/CBPE.JK",
-    "retrieved_at": "2026-12-04T19:50:52.757558+00:00"
+    "retrieved_at": "2026-12-08T00:40:29.885764+00:00"
   },
   {
     "symbol": "CBRE.JK",
@@ -2221,7 +2222,7 @@
     "website": "https://diastika.co.id",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/CHEK.JK",
-    "retrieved_at": "2026-12-04T19:50:53.979509+00:00"
+    "retrieved_at": "2026-12-08T00:40:30.921490+00:00"
   },
   {
     "symbol": "CHEM.JK",
@@ -2232,7 +2233,7 @@
     "website": "https://www.chemstarindonesia.com",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/CHEM.JK",
-    "retrieved_at": "2026-12-04T19:50:55.119240+00:00"
+    "retrieved_at": "2026-12-08T00:40:32.091407+00:00"
   },
   {
     "symbol": "CHIP.JK",
@@ -2378,7 +2379,7 @@
     "website": "https://www.bdrcoal.co.id",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/COAL.JK",
-    "retrieved_at": "2026-12-04T19:50:56.219057+00:00"
+    "retrieved_at": "2026-12-08T00:40:33.402896+00:00"
   },
   {
     "symbol": "COCO.JK",
@@ -2449,7 +2450,7 @@
     "website": "https://www.tobasurimi.com",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/CRAB.JK",
-    "retrieved_at": "2026-12-04T19:51:00.818552+00:00"
+    "retrieved_at": "2026-12-08T00:40:37.533135+00:00"
   },
   {
     "symbol": "CRSN.JK",
@@ -2460,7 +2461,7 @@
     "website": "https://carsurin.com",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/CRSN.JK",
-    "retrieved_at": "2026-12-04T19:51:02.088838+00:00"
+    "retrieved_at": "2026-12-08T00:40:38.539797+00:00"
   },
   {
     "symbol": "CSAP.JK",
@@ -2625,7 +2626,7 @@
     "website": null,
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/DEAL.JK",
-    "retrieved_at": "2026-12-04T19:51:03.099516+00:00"
+    "retrieved_at": "2026-12-08T00:40:39.873995+00:00"
   },
   {
     "symbol": "DEFI.JK",
@@ -2667,7 +2668,7 @@
     "website": "https://dewishrifarmindo.com",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/DEWI.JK",
-    "retrieved_at": "2026-12-04T19:51:04.481388+00:00"
+    "retrieved_at": "2026-12-08T00:40:41.035338+00:00"
   },
   {
     "symbol": "DFAM.JK",
@@ -2759,7 +2760,7 @@
     "website": "https://dkhhospitals.com",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/DKHH.JK",
-    "retrieved_at": "2026-12-04T19:51:05.775102+00:00"
+    "retrieved_at": "2026-12-08T00:40:42.161348+00:00"
   },
   {
     "symbol": "DLTA.JK",
@@ -2855,7 +2856,7 @@
     "website": "https://globalsuksesdigital.com",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/DOSS.JK",
-    "retrieved_at": "2026-12-04T19:51:07.052944+00:00"
+    "retrieved_at": "2026-12-08T00:40:43.292109+00:00"
   },
   {
     "symbol": "DPNS.JK",
@@ -3018,7 +3019,7 @@
     "website": "https://www.elitery.com",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/ELIT.JK",
-    "retrieved_at": "2026-12-04T19:51:09.841736+00:00"
+    "retrieved_at": "2026-12-08T00:40:45.707728+00:00"
   },
   {
     "symbol": "ELPI.JK",
@@ -3080,7 +3081,7 @@
     "website": "https://www.esamedika.com",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/EMMI.JK",
-    "retrieved_at": "2026-12-04T19:51:11.051284+00:00"
+    "retrieved_at": "2026-12-08T00:40:46.908981+00:00"
   },
   {
     "symbol": "EMTK.JK",
@@ -3233,7 +3234,7 @@
     "website": null,
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/ETWA.JK",
-    "retrieved_at": "2026-12-04T19:51:13.684283+00:00"
+    "retrieved_at": "2026-12-08T00:40:49.471279+00:00"
   },
   {
     "symbol": "EURO.JK",
@@ -3438,7 +3439,7 @@
     "website": "https://wijayacahayatimber.com",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/FWCT.JK",
-    "retrieved_at": "2026-12-04T19:51:14.803650+00:00"
+    "retrieved_at": "2026-12-08T00:40:50.781452+00:00"
   },
   {
     "symbol": "GAMA.JK",
@@ -3676,7 +3677,7 @@
     "website": "https://www.griptha.com",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/GRPH.JK",
-    "retrieved_at": "2026-12-04T19:51:18.783511+00:00"
+    "retrieved_at": "2026-12-08T00:40:54.455534+00:00"
   },
   {
     "symbol": "GRPM.JK",
@@ -3687,7 +3688,7 @@
     "website": "https://grahaprimamentari.co.id",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/GRPM.JK",
-    "retrieved_at": "2026-12-04T19:51:19.895590+00:00"
+    "retrieved_at": "2026-12-08T00:40:55.507852+00:00"
   },
   {
     "symbol": "GSMF.JK",
@@ -3718,7 +3719,7 @@
     "website": "https://grahatrans.com",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/GTRA.JK",
-    "retrieved_at": "2026-12-04T19:51:21.091673+00:00"
+    "retrieved_at": "2026-12-08T00:40:56.636890+00:00"
   },
   {
     "symbol": "GTSI.JK",
@@ -3739,7 +3740,7 @@
     "website": "https://www.amanagrindo.co.id",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/GULA.JK",
-    "retrieved_at": "2026-12-04T19:51:22.424258+00:00"
+    "retrieved_at": "2026-12-08T00:40:57.875791+00:00"
   },
   {
     "symbol": "GUNA.JK",
@@ -3750,7 +3751,7 @@
     "website": "https://www.gunanusafood.com",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/GUNA.JK",
-    "retrieved_at": "2026-12-04T19:51:23.824157+00:00"
+    "retrieved_at": "2026-12-08T00:40:58.971954+00:00"
   },
   {
     "symbol": "GWSA.JK",
@@ -3803,7 +3804,7 @@
     "website": "https://abttravel.id",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/HAJJ.JK",
-    "retrieved_at": "2026-12-04T19:51:24.882768+00:00"
+    "retrieved_at": "2026-12-08T00:41:00.074370+00:00"
   },
   {
     "symbol": "HALO.JK",
@@ -3814,7 +3815,7 @@
     "website": "https://www.halonijane.co.id",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/HALO.JK",
-    "retrieved_at": "2026-12-04T19:51:26.092769+00:00"
+    "retrieved_at": "2026-12-08T00:41:01.097563+00:00"
   },
   {
     "symbol": "HATM.JK",
@@ -3836,7 +3837,7 @@
     "website": "https://mmhebat.co.id",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/HBAT.JK",
-    "retrieved_at": "2026-12-04T19:51:27.366775+00:00"
+    "retrieved_at": "2026-12-08T00:41:02.359129+00:00"
   },
   {
     "symbol": "HDFA.JK",
@@ -3908,7 +3909,7 @@
     "website": "https://heroglobalinvestment.com",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/HGII.JK",
-    "retrieved_at": "2026-12-04T19:51:28.483615+00:00"
+    "retrieved_at": "2026-12-08T00:41:03.546764+00:00"
   },
   {
     "symbol": "HILL.JK",
@@ -4053,7 +4054,7 @@
     "website": "https://www.ecocare.id",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/HYGN.JK",
-    "retrieved_at": "2026-12-04T19:51:34.039886+00:00"
+    "retrieved_at": "2026-12-08T00:41:08.911692+00:00"
   },
   {
     "symbol": "IATA.JK",
@@ -4217,7 +4218,7 @@
     "website": "https://www.ikapharmindo.com",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/IKPM.JK",
-    "retrieved_at": "2026-12-04T19:51:36.809659+00:00"
+    "retrieved_at": "2026-12-08T00:41:11.313614+00:00"
   },
   {
     "symbol": "IMAS.JK",
@@ -4476,7 +4477,7 @@
     "website": "https://foxlogger.com",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/IOTF.JK",
-    "retrieved_at": "2026-12-04T19:51:37.990158+00:00"
+    "retrieved_at": "2026-12-08T00:41:12.580995+00:00"
   },
   {
     "symbol": "IPAC.JK",
@@ -4569,7 +4570,7 @@
     "website": "https://www.isra.co.id",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/ISAP.JK",
-    "retrieved_at": "2026-12-04T19:51:39.102896+00:00"
+    "retrieved_at": "2026-12-08T00:41:14.038606+00:00"
   },
   {
     "symbol": "ISAT.JK",
@@ -4590,7 +4591,7 @@
     "website": "https://www.indoamericanseafoods.com",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/ISEA.JK",
-    "retrieved_at": "2026-12-04T19:51:40.269945+00:00"
+    "retrieved_at": "2026-12-08T00:41:15.222186+00:00"
   },
   {
     "symbol": "ISSP.JK",
@@ -4663,7 +4664,7 @@
     "website": "https://jatismobile.com",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/JATI.JK",
-    "retrieved_at": "2026-12-04T19:51:41.269594+00:00"
+    "retrieved_at": "2026-12-08T00:41:16.441172+00:00"
   },
   {
     "symbol": "JAWA.JK",
@@ -4840,7 +4841,7 @@
     "website": "https://www.jantragrupoindonesia.com",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/KAQI.JK",
-    "retrieved_at": "2026-12-04T19:51:44.019806+00:00"
+    "retrieved_at": "2026-12-08T00:41:20.054678+00:00"
   },
   {
     "symbol": "KARW.JK",
@@ -4862,7 +4863,7 @@
     "website": null,
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/KAYU.JK",
-    "retrieved_at": "2026-12-04T19:51:45.065909+00:00"
+    "retrieved_at": "2026-12-08T00:41:21.369464+00:00"
   },
   {
     "symbol": "KBAG.JK",
@@ -4934,7 +4935,7 @@
     "website": "https://www.kedaton8.com",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/KDTN.JK",
-    "retrieved_at": "2026-12-04T19:51:47.759906+00:00"
+    "retrieved_at": "2026-12-08T00:41:23.733080+00:00"
   },
   {
     "symbol": "KEEN.JK",
@@ -5008,7 +5009,7 @@
     "website": "https://hoffmen.co.id",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/KING.JK",
-    "retrieved_at": "2026-12-04T19:51:49.143613+00:00"
+    "retrieved_at": "2026-12-08T00:41:24.801221+00:00"
   },
   {
     "symbol": "KINO.JK",
@@ -5050,7 +5051,7 @@
     "website": "https://kks-chemicals.com",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/KKES.JK",
-    "retrieved_at": "2026-12-04T19:51:50.249841+00:00"
+    "retrieved_at": "2026-12-08T00:41:25.933828+00:00"
   },
   {
     "symbol": "KKGI.JK",
@@ -5072,7 +5073,7 @@
     "website": "https://www.pelayarankls.co.id",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/KLAS.JK",
-    "retrieved_at": "2026-12-04T19:51:51.557771+00:00"
+    "retrieved_at": "2026-12-08T00:41:27.068871+00:00"
   },
   {
     "symbol": "KLBF.JK",
@@ -5093,7 +5094,7 @@
     "website": "https://klinko.id",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/KLIN.JK",
-    "retrieved_at": "2026-12-04T19:51:52.767330+00:00"
+    "retrieved_at": "2026-12-08T00:41:28.296842+00:00"
   },
   {
     "symbol": "KMDS.JK",
@@ -5134,7 +5135,7 @@
     "website": "https://www.kokohcity.com",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/KOCI.JK",
-    "retrieved_at": "2026-12-04T19:51:54.047517+00:00"
+    "retrieved_at": "2026-12-08T00:41:29.466096+00:00"
   },
   {
     "symbol": "KOIN.JK",
@@ -5156,7 +5157,7 @@
     "website": "https://www.koka.co.id",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/KOKA.JK",
-    "retrieved_at": "2026-12-04T19:51:55.392517+00:00"
+    "retrieved_at": "2026-12-08T00:41:30.655240+00:00"
   },
   {
     "symbol": "KONI.JK",
@@ -5229,7 +5230,7 @@
     "website": "https://www.ptbkpjaya.com",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/KRYA.JK",
-    "retrieved_at": "2026-12-04T19:51:56.512518+00:00"
+    "retrieved_at": "2026-12-08T00:41:31.689705+00:00"
   },
   {
     "symbol": "KSIX.JK",
@@ -5240,7 +5241,7 @@
     "website": "https://www.kentanix.com",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/KSIX.JK",
-    "retrieved_at": "2026-12-04T19:51:57.641102+00:00"
+    "retrieved_at": "2026-12-08T00:41:32.982831+00:00"
   },
   {
     "symbol": "KUAS.JK",
@@ -5271,7 +5272,7 @@
     "website": "https://ubcindonesia.com",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/LABS.JK",
-    "retrieved_at": "2026-12-04T19:51:58.657813+00:00"
+    "retrieved_at": "2026-12-08T00:41:34.135395+00:00"
   },
   {
     "symbol": "LAJU.JK",
@@ -5282,7 +5283,7 @@
     "website": "https://www.jasaberdikari.co.id",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/LAJU.JK",
-    "retrieved_at": "2026-12-04T19:51:59.828089+00:00"
+    "retrieved_at": "2026-12-08T00:41:35.469849+00:00"
   },
   {
     "symbol": "LAND.JK",
@@ -5304,7 +5305,7 @@
     "website": null,
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/LAPD.JK",
-    "retrieved_at": "2026-12-04T19:52:01.132648+00:00"
+    "retrieved_at": "2026-12-08T00:41:36.700664+00:00"
   },
   {
     "symbol": "LCGP.JK",
@@ -5345,7 +5346,7 @@
     "website": "https://www.imago-int.com",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/LFLO.JK",
-    "retrieved_at": "2026-12-04T19:52:03.951582+00:00"
+    "retrieved_at": "2026-12-08T00:41:39.317271+00:00"
   },
   {
     "symbol": "LIFE.JK",
@@ -5387,7 +5388,7 @@
     "website": "https://www.homeco.co.id",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/LIVE.JK",
-    "retrieved_at": "2026-12-04T19:52:05.178122+00:00"
+    "retrieved_at": "2026-12-08T00:41:40.801243+00:00"
   },
   {
     "symbol": "LMAS.JK",
@@ -5408,7 +5409,7 @@
     "website": "https://lupromax.co.id",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/LMAX.JK",
-    "retrieved_at": "2026-12-04T19:52:07.839649+00:00"
+    "retrieved_at": "2026-12-08T00:41:43.257076+00:00"
   },
   {
     "symbol": "LMPI.JK",
@@ -5439,7 +5440,7 @@
     "website": "https://logisticsplus.co.id",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/LOPI.JK",
-    "retrieved_at": "2026-12-04T19:52:09.056261+00:00"
+    "retrieved_at": "2026-12-08T00:41:44.440804+00:00"
   },
   {
     "symbol": "LPCK.JK",
@@ -5614,7 +5615,7 @@
     "website": "https://www.manggungpolahraya.co.id",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/MANG.JK",
-    "retrieved_at": "2026-12-04T19:52:12.982399+00:00"
+    "retrieved_at": "2026-12-08T00:41:48.575959+00:00"
   },
   {
     "symbol": "MAPA.JK",
@@ -5688,7 +5689,7 @@
     "website": "https://www.maxisnacks.com",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/MAXI.JK",
-    "retrieved_at": "2026-12-04T19:52:14.178767+00:00"
+    "retrieved_at": "2026-12-08T00:41:49.874029+00:00"
   },
   {
     "symbol": "MAYA.JK",
@@ -5868,7 +5869,7 @@
     "website": "https://www.evoplusmed.com",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/MEDS.JK",
-    "retrieved_at": "2026-12-04T19:52:15.478976+00:00"
+    "retrieved_at": "2026-12-08T00:41:51.109283+00:00"
   },
   {
     "symbol": "MEGA.JK",
@@ -5890,7 +5891,7 @@
     "website": "https://interra.co.id",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/MEJA.JK",
-    "retrieved_at": "2026-12-04T19:52:16.663376+00:00"
+    "retrieved_at": "2026-12-08T00:41:52.253743+00:00"
   },
   {
     "symbol": "MENN.JK",
@@ -5901,7 +5902,7 @@
     "website": "https://www.menngroup.id",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/MENN.JK",
-    "retrieved_at": "2026-12-04T19:52:17.714935+00:00"
+    "retrieved_at": "2026-12-08T00:41:53.456781+00:00"
   },
   {
     "symbol": "MERI.JK",
@@ -5912,7 +5913,7 @@
     "website": "https://merryrianaeducation.com",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/MERI.JK",
-    "retrieved_at": "2026-12-04T19:52:18.848266+00:00"
+    "retrieved_at": "2026-12-08T00:41:54.709634+00:00"
   },
   {
     "symbol": "MERK.JK",
@@ -6205,7 +6206,7 @@
     "website": "https://mpstore.co.id",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/MPIX.JK",
-    "retrieved_at": "2026-12-04T19:52:21.173187+00:00"
+    "retrieved_at": "2026-12-08T00:41:56.932264+00:00"
   },
   {
     "symbol": "MPMX.JK",
@@ -6258,7 +6259,7 @@
     "website": "https://www.mpxlogistic.com",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/MPXL.JK",
-    "retrieved_at": "2026-12-04T19:52:22.471498+00:00"
+    "retrieved_at": "2026-12-08T00:41:58.260178+00:00"
   },
   {
     "symbol": "MRAT.JK",
@@ -6290,7 +6291,7 @@
     "website": "https://msie.co.id",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/MSIE.JK",
-    "retrieved_at": "2026-12-04T19:52:23.617194+00:00"
+    "retrieved_at": "2026-12-08T00:41:59.229136+00:00"
   },
   {
     "symbol": "MSIN.JK",
@@ -6436,7 +6437,7 @@
     "website": "https://www.mutucertification.com",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/MUTU.JK",
-    "retrieved_at": "2026-12-04T19:52:26.431785+00:00"
+    "retrieved_at": "2026-12-08T00:42:01.468285+00:00"
   },
   {
     "symbol": "MYOH.JK",
@@ -6531,7 +6532,7 @@
     "website": "https://hassana.co.id",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/NAYZ.JK",
-    "retrieved_at": "2026-12-04T19:52:27.563070+00:00"
+    "retrieved_at": "2026-12-08T00:42:02.597757+00:00"
   },
   {
     "symbol": "NCKL.JK",
@@ -6634,7 +6635,7 @@
     "website": "https://www.techno9indonesia.com",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/NINE.JK",
-    "retrieved_at": "2026-12-04T19:52:28.787788+00:00"
+    "retrieved_at": "2026-12-08T00:42:03.733513+00:00"
   },
   {
     "symbol": "NIRO.JK",
@@ -6749,7 +6750,7 @@
     "website": "https://www.brigit.co.id",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/OBAT.JK",
-    "retrieved_at": "2026-12-04T19:52:31.337177+00:00"
+    "retrieved_at": "2026-12-08T00:42:06.496165+00:00"
   },
   {
     "symbol": "OBMD.JK",
@@ -6760,7 +6761,7 @@
     "website": "https://www.drilchem.com",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/OBMD.JK",
-    "retrieved_at": "2026-12-04T19:52:32.558058+00:00"
+    "retrieved_at": "2026-12-08T00:42:07.545631+00:00"
   },
   {
     "symbol": "OCAP.JK",
@@ -6781,7 +6782,7 @@
     "website": "https://indooilperkasa.com",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/OILS.JK",
-    "retrieved_at": "2026-12-04T19:52:35.145030+00:00"
+    "retrieved_at": "2026-12-08T00:42:10.018811+00:00"
   },
   {
     "symbol": "OKAS.JK",
@@ -6853,7 +6854,7 @@
     "website": "https://www.persada.id",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/PADA.JK",
-    "retrieved_at": "2026-12-04T19:52:36.423589+00:00"
+    "retrieved_at": "2026-12-08T00:42:11.223513+00:00"
   },
   {
     "symbol": "PADI.JK",
@@ -6924,7 +6925,7 @@
     "website": "https://www.ciptaperdanalancar.com",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/PART.JK",
-    "retrieved_at": "2026-12-04T19:52:37.752655+00:00"
+    "retrieved_at": "2026-12-08T00:42:12.335370+00:00"
   },
   {
     "symbol": "PBID.JK",
@@ -7018,7 +7019,7 @@
     "website": "https://www.pentavalent.co.id",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/PEVE.JK",
-    "retrieved_at": "2026-12-04T19:52:38.789153+00:00"
+    "retrieved_at": "2026-12-08T00:42:13.622238+00:00"
   },
   {
     "symbol": "PGAS.JK",
@@ -7109,7 +7110,7 @@
     "website": "https://www.pelayaranjayahidupbaru.com",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/PJHB.JK",
-    "retrieved_at": "2026-12-04T19:52:40.251663+00:00"
+    "retrieved_at": "2026-12-08T00:42:14.903711+00:00"
   },
   {
     "symbol": "PKPK.JK",
@@ -7183,7 +7184,7 @@
     "website": "https://www.pmui.co.id",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/PMUI.JK",
-    "retrieved_at": "2026-12-04T19:52:42.785005+00:00"
+    "retrieved_at": "2026-12-08T00:42:18.038050+00:00"
   },
   {
     "symbol": "PNBN.JK",
@@ -7366,7 +7367,7 @@
     "website": "https://paperocks.co.id",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/PPRI.JK",
-    "retrieved_at": "2026-12-04T19:52:47.286464+00:00"
+    "retrieved_at": "2026-12-08T00:42:22.128855+00:00"
   },
   {
     "symbol": "PPRO.JK",
@@ -7407,7 +7408,7 @@
     "website": "https://proline.co.id",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/PRDL.JK",
-    "retrieved_at": "2026-12-04T19:52:48.392355+00:00"
+    "retrieved_at": "2026-12-08T00:42:23.188149+00:00"
   },
   {
     "symbol": "PRIM.JK",
@@ -7531,7 +7532,7 @@
     "website": "https://www.masterprint.co.id",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/PTMR.JK",
-    "retrieved_at": "2026-12-04T19:52:49.494050+00:00"
+    "retrieved_at": "2026-12-08T00:42:24.780146+00:00"
   },
   {
     "symbol": "PTPP.JK",
@@ -7552,7 +7553,7 @@
     "website": "https://www.pulausubur.com",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/PTPS.JK",
-    "retrieved_at": "2026-12-04T19:52:50.682408+00:00"
+    "retrieved_at": "2026-12-08T00:42:26.114837+00:00"
   },
   {
     "symbol": "PTPW.JK",
@@ -7686,7 +7687,7 @@
     "website": "https://skbfood.id",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/RAFI.JK",
-    "retrieved_at": "2026-12-04T19:52:53.308719+00:00"
+    "retrieved_at": "2026-12-08T00:42:28.702841+00:00"
   },
   {
     "symbol": "RAJA.JK",
@@ -7760,7 +7761,7 @@
     "website": "https://www.utamaradarcahaya.com",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/RCCC.JK",
-    "retrieved_at": "2026-12-04T19:52:54.406611+00:00"
+    "retrieved_at": "2026-12-08T00:42:29.792543+00:00"
   },
   {
     "symbol": "RDTX.JK",
@@ -7792,7 +7793,7 @@
     "website": "https://www.relifeasia.com",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/RELF.JK",
-    "retrieved_at": "2026-12-04T19:52:55.694686+00:00"
+    "retrieved_at": "2026-12-08T00:42:31.014247+00:00"
   },
   {
     "symbol": "RELI.JK",
@@ -7813,7 +7814,7 @@
     "website": "https://kianmulia.com",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/RGAS.JK",
-    "retrieved_at": "2026-12-04T19:52:56.912488+00:00"
+    "retrieved_at": "2026-12-08T00:42:32.264527+00:00"
   },
   {
     "symbol": "RICY.JK",
@@ -7938,7 +7939,7 @@
     "website": "https://charliehospital.co.id",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/RSCH.JK",
-    "retrieved_at": "2026-12-04T19:52:59.496572+00:00"
+    "retrieved_at": "2026-12-08T00:42:35.414137+00:00"
   },
   {
     "symbol": "RSGK.JK",
@@ -8373,7 +8374,7 @@
     "website": "https://www.smgagroup.com",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/SMGA.JK",
-    "retrieved_at": "2026-12-04T19:53:05.102987+00:00"
+    "retrieved_at": "2026-12-08T00:42:41.434055+00:00"
   },
   {
     "symbol": "SMGR.JK",
@@ -8425,7 +8426,7 @@
     "website": "https://ptsml.id",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/SMLE.JK",
-    "retrieved_at": "2026-12-04T19:53:06.340063+00:00"
+    "retrieved_at": "2026-12-08T00:42:43.137369+00:00"
   },
   {
     "symbol": "SMMA.JK",
@@ -8527,7 +8528,7 @@
     "website": "https://www.xolare.co.id",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/SOLA.JK",
-    "retrieved_at": "2026-12-04T19:53:08.843463+00:00"
+    "retrieved_at": "2026-12-08T00:42:45.978275+00:00"
   },
   {
     "symbol": "SONA.JK",
@@ -8569,7 +8570,7 @@
     "website": "https://www.hexsoul.co.id",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/SOUL.JK",
-    "retrieved_at": "2026-12-04T19:53:09.769927+00:00"
+    "retrieved_at": "2026-12-08T00:42:46.991478+00:00"
   },
   {
     "symbol": "SPMA.JK",
@@ -8590,7 +8591,7 @@
     "website": "https://sorayaberjaya.id",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/SPRE.JK",
-    "retrieved_at": "2026-12-04T19:53:10.954976+00:00"
+    "retrieved_at": "2026-12-08T00:42:48.324324+00:00"
   },
   {
     "symbol": "SPTO.JK",
@@ -8816,7 +8817,7 @@
     "website": "https://saraswantiproperty.com",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/SWID.JK",
-    "retrieved_at": "2026-12-04T19:53:15.053285+00:00"
+    "retrieved_at": "2026-12-08T00:42:52.457693+00:00"
   },
   {
     "symbol": "TALF.JK",
@@ -9027,7 +9028,7 @@
     "website": "https://teguk.co.id",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/TGUK.JK",
-    "retrieved_at": "2026-12-04T19:53:18.930091+00:00"
+    "retrieved_at": "2026-12-08T00:42:56.591249+00:00"
   },
   {
     "symbol": "TIFA.JK",
@@ -9149,7 +9150,7 @@
     "website": "https://www.nankai.co.id",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/TOOL.JK",
-    "retrieved_at": "2026-12-04T19:53:19.907059+00:00"
+    "retrieved_at": "2026-12-08T00:42:57.732281+00:00"
   },
   {
     "symbol": "TOPS.JK",
@@ -9170,7 +9171,7 @@
     "website": "https://topindoku.co.id",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/TOSK.JK",
-    "retrieved_at": "2026-12-04T19:53:21.005439+00:00"
+    "retrieved_at": "2026-12-08T00:42:58.772241+00:00"
   },
   {
     "symbol": "TOTL.JK",
@@ -9324,7 +9325,7 @@
     "website": "https://tkdn.co.id",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/TRON.JK",
-    "retrieved_at": "2026-12-04T19:53:26.843076+00:00"
+    "retrieved_at": "2026-12-08T00:43:04.028181+00:00"
   },
   {
     "symbol": "TRST.JK",
@@ -9399,7 +9400,7 @@
     "website": "https://kingland.co.id",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/TYRE.JK",
-    "retrieved_at": "2026-12-04T19:53:28.295404+00:00"
+    "retrieved_at": "2026-12-08T00:43:05.163166+00:00"
   },
   {
     "symbol": "UANG.JK",
@@ -9556,7 +9557,7 @@
     "website": "https://vastland.co.id",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/VAST.JK",
-    "retrieved_at": "2026-12-04T19:53:30.983070+00:00"
+    "retrieved_at": "2026-12-08T00:43:07.555797+00:00"
   },
   {
     "symbol": "VERN.JK",
@@ -9567,7 +9568,7 @@
     "website": "https://www.veronapictures.co.id",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/VERN.JK",
-    "retrieved_at": "2026-12-04T19:53:32.080825+00:00"
+    "retrieved_at": "2026-12-08T00:43:08.698157+00:00"
   },
   {
     "symbol": "VICI.JK",
@@ -9734,7 +9735,7 @@
     "website": "https://www.ptwidi.com/",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/WIDI.JK",
-    "retrieved_at": "2026-12-04T19:50:22.463309+00:00"
+    "retrieved_at": "2026-12-08T00:43:09.993523+00:00"
   },
   {
     "symbol": "WIFI.JK",
@@ -9908,7 +9909,7 @@
     "website": "https://adbinsure.com",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/YOII.JK",
-    "retrieved_at": "2026-12-04T19:50:25.568464+00:00"
+    "retrieved_at": "2026-12-08T00:43:12.578456+00:00"
   },
   {
     "symbol": "YPAS.JK",
@@ -9950,7 +9951,7 @@
     "website": "https://elcorps.com",
     "source": "Yahoo Finance via yfinance",
     "source_url": "https://finance.yahoo.com/quote/ZATA.JK",
-    "retrieved_at": "2026-12-04T19:50:26.810286+00:00"
+    "retrieved_at": "2026-12-08T00:43:13.759772+00:00"
   },
   {
     "symbol": "ZBRA.JK",
