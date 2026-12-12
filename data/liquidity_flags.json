@@ -49,7 +49,7 @@
   },
   "KAYU.JK": {
     "symbol": "KAYU.JK",
-    "observations": 239,
+    "observations": 240,
     "average_volume": 0.0,
     "median_volume": 0.0,
     "trading_day_ratio": 0.0,
@@ -146,7 +146,7 @@
   "BMBL.JK": {
     "symbol": "BMBL.JK",
     "observations": 240,
-    "average_volume": 13065418.33,
+    "average_volume": 13080007.5,
     "median_volume": 8674300.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.3167,
@@ -205,20 +205,20 @@
   },
   "SOUL.JK": {
     "symbol": "SOUL.JK",
-    "observations": 239,
-    "average_volume": 1166980.75,
-    "median_volume": 289000.0,
-    "trading_day_ratio": 0.5188,
-    "zero_return_ratio": 0.6067,
+    "observations": 240,
+    "average_volume": 1162118.33,
+    "median_volume": 270650.0,
+    "trading_day_ratio": 0.5167,
+    "zero_return_ratio": 0.6083,
     "recent_zero_return_ratio": 1.0,
-    "unique_price_ratio": 0.1967,
+    "unique_price_ratio": 0.1958,
     "liquidity_state": "STALE",
     "momentum_evidence": "INSUFFICIENT"
   },
   "WIDI.JK": {
     "symbol": "WIDI.JK",
     "observations": 240,
-    "average_volume": 12831238.33,
+    "average_volume": 13018170.42,
     "median_volume": 7930650.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.3,
@@ -278,11 +278,11 @@
   "AEGS.JK": {
     "symbol": "AEGS.JK",
     "observations": 240,
-    "average_volume": 8855557.08,
+    "average_volume": 8862767.08,
     "median_volume": 4526550.0,
     "trading_day_ratio": 1.0,
-    "zero_return_ratio": 0.2375,
-    "recent_zero_return_ratio": 0.3,
+    "zero_return_ratio": 0.2333,
+    "recent_zero_return_ratio": 0.25,
     "unique_price_ratio": 0.1875,
     "liquidity_state": "LOW_ACTIVITY",
     "momentum_evidence": "LIMITED"
@@ -410,7 +410,7 @@
   "BRRC.JK": {
     "symbol": "BRRC.JK",
     "observations": 240,
-    "average_volume": 34128453.75,
+    "average_volume": 34132648.75,
     "median_volume": 12523450.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.1917,
@@ -446,7 +446,7 @@
   "LMAX.JK": {
     "symbol": "LMAX.JK",
     "observations": 240,
-    "average_volume": 2392172.08,
+    "average_volume": 2392189.17,
     "median_volume": 966150.0,
     "trading_day_ratio": 0.9958,
     "zero_return_ratio": 0.1042,
@@ -458,11 +458,11 @@
   "LOPI.JK": {
     "symbol": "LOPI.JK",
     "observations": 240,
-    "average_volume": 11051800.83,
-    "median_volume": 5394050.0,
+    "average_volume": 11093395.42,
+    "median_volume": 5492150.0,
     "trading_day_ratio": 1.0,
-    "zero_return_ratio": 0.1417,
-    "recent_zero_return_ratio": 0.15,
+    "zero_return_ratio": 0.1375,
+    "recent_zero_return_ratio": 0.1,
     "unique_price_ratio": 0.4667,
     "liquidity_state": "ACTIVE",
     "momentum_evidence": "GOOD"
@@ -530,7 +530,7 @@
   "SPRE.JK": {
     "symbol": "SPRE.JK",
     "observations": 240,
-    "average_volume": 7013551.67,
+    "average_volume": 7017730.83,
     "median_volume": 2614700.0,
     "trading_day_ratio": 0.9583,
     "zero_return_ratio": 0.1583,
@@ -565,7 +565,7 @@
   },
   "MENN.JK": {
     "symbol": "MENN.JK",
-    "observations": 239,
+    "observations": 240,
     "average_volume": 0.0,
     "median_volume": 0.0,
     "trading_day_ratio": 0.0,
@@ -710,12 +710,12 @@
   "RCCC.JK": {
     "symbol": "RCCC.JK",
     "observations": 240,
-    "average_volume": 5203450.0,
-    "median_volume": 2207250.0,
+    "average_volume": 5210184.17,
+    "median_volume": 2313050.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.1667,
     "recent_zero_return_ratio": 0.2,
-    "unique_price_ratio": 0.3625,
+    "unique_price_ratio": 0.3583,
     "liquidity_state": "ACTIVE",
     "momentum_evidence": "GOOD"
   },
@@ -818,7 +818,7 @@
   "ISAP.JK": {
     "symbol": "ISAP.JK",
     "observations": 240,
-    "average_volume": 48676406.67,
+    "average_volume": 48712161.25,
     "median_volume": 27971750.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.3208,
@@ -890,7 +890,7 @@
   "ISEA.JK": {
     "symbol": "ISEA.JK",
     "observations": 240,
-    "average_volume": 14549624.17,
+    "average_volume": 14553462.92,
     "median_volume": 3888850.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.2625,
@@ -1010,11 +1010,11 @@
   "KKES.JK": {
     "symbol": "KKES.JK",
     "observations": 240,
-    "average_volume": 26628120.83,
+    "average_volume": 26632614.17,
     "median_volume": 5257850.0,
     "trading_day_ratio": 1.0,
-    "zero_return_ratio": 0.2375,
-    "recent_zero_return_ratio": 0.3,
+    "zero_return_ratio": 0.2333,
+    "recent_zero_return_ratio": 0.25,
     "unique_price_ratio": 0.2458,
     "liquidity_state": "CAUTION",
     "momentum_evidence": "MODERATE"
@@ -1046,11 +1046,11 @@
   "MEDS.JK": {
     "symbol": "MEDS.JK",
     "observations": 240,
-    "average_volume": 83119988.33,
+    "average_volume": 83136579.58,
     "median_volume": 26203050.0,
     "trading_day_ratio": 1.0,
-    "zero_return_ratio": 0.1667,
-    "recent_zero_return_ratio": 0.45,
+    "zero_return_ratio": 0.1625,
+    "recent_zero_return_ratio": 0.4,
     "unique_price_ratio": 0.1917,
     "liquidity_state": "LOW_ACTIVITY",
     "momentum_evidence": "LIMITED"
@@ -1058,7 +1058,7 @@
   "GRPH.JK": {
     "symbol": "GRPH.JK",
     "observations": 240,
-    "average_volume": 32235580.42,
+    "average_volume": 32246250.0,
     "median_volume": 7624200.0,
     "trading_day_ratio": 0.9667,
     "zero_return_ratio": 0.2583,
@@ -1094,7 +1094,7 @@
   "OILS.JK": {
     "symbol": "OILS.JK",
     "observations": 240,
-    "average_volume": 18241122.92,
+    "average_volume": 18242180.0,
     "median_volume": 5690350.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.1375,
@@ -1154,7 +1154,7 @@
   "LAJU.JK": {
     "symbol": "LAJU.JK",
     "observations": 240,
-    "average_volume": 70305726.25,
+    "average_volume": 70309435.0,
     "median_volume": 22229350.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.1917,
@@ -1166,12 +1166,12 @@
   "MANG.JK": {
     "symbol": "MANG.JK",
     "observations": 240,
-    "average_volume": 16972529.58,
+    "average_volume": 17016417.5,
     "median_volume": 10158550.0,
     "trading_day_ratio": 1.0,
-    "zero_return_ratio": 0.2875,
-    "recent_zero_return_ratio": 0.1,
-    "unique_price_ratio": 0.2042,
+    "zero_return_ratio": 0.2833,
+    "recent_zero_return_ratio": 0.05,
+    "unique_price_ratio": 0.2083,
     "liquidity_state": "CAUTION",
     "momentum_evidence": "MODERATE"
   },
@@ -1202,11 +1202,11 @@
   "FWCT.JK": {
     "symbol": "FWCT.JK",
     "observations": 240,
-    "average_volume": 12062257.08,
+    "average_volume": 12063851.67,
     "median_volume": 4163900.0,
     "trading_day_ratio": 1.0,
-    "zero_return_ratio": 0.2042,
-    "recent_zero_return_ratio": 0.6,
+    "zero_return_ratio": 0.2,
+    "recent_zero_return_ratio": 0.55,
     "unique_price_ratio": 0.2667,
     "liquidity_state": "LOW_ACTIVITY",
     "momentum_evidence": "LIMITED"
@@ -1214,12 +1214,12 @@
   "PPRI.JK": {
     "symbol": "PPRI.JK",
     "observations": 240,
-    "average_volume": 13753225.0,
+    "average_volume": 13804584.58,
     "median_volume": 3711100.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.0792,
     "recent_zero_return_ratio": 0.05,
-    "unique_price_ratio": 0.4917,
+    "unique_price_ratio": 0.4875,
     "liquidity_state": "ACTIVE",
     "momentum_evidence": "GOOD"
   },
@@ -1238,8 +1238,8 @@
   "DKHH.JK": {
     "symbol": "DKHH.JK",
     "observations": 240,
-    "average_volume": 45238362.08,
-    "median_volume": 15021600.0,
+    "average_volume": 45276152.5,
+    "median_volume": 15418150.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.1917,
     "recent_zero_return_ratio": 0.1,
@@ -1250,7 +1250,7 @@
   "NINE.JK": {
     "symbol": "NINE.JK",
     "observations": 240,
-    "average_volume": 21869297.92,
+    "average_volume": 21872187.5,
     "median_volume": 11474750.0,
     "trading_day_ratio": 0.9583,
     "zero_return_ratio": 0.125,
@@ -1406,7 +1406,7 @@
   "NAYZ.JK": {
     "symbol": "NAYZ.JK",
     "observations": 240,
-    "average_volume": 36225894.17,
+    "average_volume": 36353202.08,
     "median_volume": 18407000.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.1375,
@@ -1466,7 +1466,7 @@
   "BAUT.JK": {
     "symbol": "BAUT.JK",
     "observations": 240,
-    "average_volume": 10194685.0,
+    "average_volume": 10209645.0,
     "median_volume": 4489900.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.3417,
@@ -1526,7 +1526,7 @@
   "ACRO.JK": {
     "symbol": "ACRO.JK",
     "observations": 240,
-    "average_volume": 19370905.83,
+    "average_volume": 19371736.25,
     "median_volume": 4466150.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.3125,
@@ -1562,7 +1562,7 @@
   "RELF.JK": {
     "symbol": "RELF.JK",
     "observations": 240,
-    "average_volume": 14714646.25,
+    "average_volume": 14740225.42,
     "median_volume": 6902350.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.3583,
@@ -1742,7 +1742,7 @@
   "GRPM.JK": {
     "symbol": "GRPM.JK",
     "observations": 240,
-    "average_volume": 6039040.0,
+    "average_volume": 6039802.92,
     "median_volume": 3982200.0,
     "trading_day_ratio": 0.9583,
     "zero_return_ratio": 0.1292,
@@ -1886,8 +1886,8 @@
   "MSIE.JK": {
     "symbol": "MSIE.JK",
     "observations": 240,
-    "average_volume": 6973050.42,
-    "median_volume": 3514550.0,
+    "average_volume": 6976777.08,
+    "median_volume": 3573450.0,
     "trading_day_ratio": 0.9417,
     "zero_return_ratio": 0.175,
     "recent_zero_return_ratio": 0.1,
@@ -1958,7 +1958,7 @@
   "HAJJ.JK": {
     "symbol": "HAJJ.JK",
     "observations": 240,
-    "average_volume": 9503995.42,
+    "average_volume": 9506672.5,
     "median_volume": 8141700.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.1042,
@@ -1970,7 +1970,7 @@
   "AMMS.JK": {
     "symbol": "AMMS.JK",
     "observations": 240,
-    "average_volume": 1259566.25,
+    "average_volume": 1260015.42,
     "median_volume": 476100.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.1417,
@@ -2030,19 +2030,19 @@
   "SOLA.JK": {
     "symbol": "SOLA.JK",
     "observations": 240,
-    "average_volume": 22345309.58,
+    "average_volume": 22356677.08,
     "median_volume": 6720600.0,
     "trading_day_ratio": 1.0,
-    "zero_return_ratio": 0.1542,
-    "recent_zero_return_ratio": 0.3,
-    "unique_price_ratio": 0.3208,
-    "liquidity_state": "CAUTION",
-    "momentum_evidence": "MODERATE"
+    "zero_return_ratio": 0.15,
+    "recent_zero_return_ratio": 0.25,
+    "unique_price_ratio": 0.325,
+    "liquidity_state": "ACTIVE",
+    "momentum_evidence": "GOOD"
   },
   "BATR.JK": {
     "symbol": "BATR.JK",
     "observations": 240,
-    "average_volume": 3276067.08,
+    "average_volume": 3298236.25,
     "median_volume": 1673800.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.1958,
@@ -2066,7 +2066,7 @@
   "MEJA.JK": {
     "symbol": "MEJA.JK",
     "observations": 240,
-    "average_volume": 53881604.19,
+    "average_volume": 53900999.6,
     "median_volume": 26611750.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.0917,
@@ -2078,11 +2078,11 @@
   "KLAS.JK": {
     "symbol": "KLAS.JK",
     "observations": 240,
-    "average_volume": 29612746.25,
+    "average_volume": 29614045.83,
     "median_volume": 8633650.0,
     "trading_day_ratio": 1.0,
-    "zero_return_ratio": 0.1708,
-    "recent_zero_return_ratio": 0.25,
+    "zero_return_ratio": 0.1667,
+    "recent_zero_return_ratio": 0.2,
     "unique_price_ratio": 0.2333,
     "liquidity_state": "CAUTION",
     "momentum_evidence": "MODERATE"
@@ -2090,7 +2090,7 @@
   "BEER.JK": {
     "symbol": "BEER.JK",
     "observations": 240,
-    "average_volume": 15099552.08,
+    "average_volume": 15108262.5,
     "median_volume": 4707300.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.1917,
@@ -2102,24 +2102,24 @@
   "MPIX.JK": {
     "symbol": "MPIX.JK",
     "observations": 240,
-    "average_volume": 30232454.17,
+    "average_volume": 30236706.25,
     "median_volume": 10913350.0,
     "trading_day_ratio": 1.0,
-    "zero_return_ratio": 0.1708,
-    "recent_zero_return_ratio": 0.05,
-    "unique_price_ratio": 0.3708,
+    "zero_return_ratio": 0.175,
+    "recent_zero_return_ratio": 0.1,
+    "unique_price_ratio": 0.3667,
     "liquidity_state": "ACTIVE",
     "momentum_evidence": "GOOD"
   },
   "IKPM.JK": {
     "symbol": "IKPM.JK",
     "observations": 240,
-    "average_volume": 570192.92,
-    "median_volume": 132950.0,
+    "average_volume": 571550.0,
+    "median_volume": 133800.0,
     "trading_day_ratio": 1.0,
-    "zero_return_ratio": 0.1375,
-    "recent_zero_return_ratio": 0.15,
-    "unique_price_ratio": 0.3292,
+    "zero_return_ratio": 0.1333,
+    "recent_zero_return_ratio": 0.1,
+    "unique_price_ratio": 0.3333,
     "liquidity_state": "ACTIVE",
     "momentum_evidence": "GOOD"
   },
@@ -2150,14 +2150,14 @@
   "TRON.JK": {
     "symbol": "TRON.JK",
     "observations": 240,
-    "average_volume": 30082460.0,
+    "average_volume": 30092210.83,
     "median_volume": 12313100.0,
     "trading_day_ratio": 0.975,
-    "zero_return_ratio": 0.15,
-    "recent_zero_return_ratio": 0.3,
+    "zero_return_ratio": 0.1458,
+    "recent_zero_return_ratio": 0.25,
     "unique_price_ratio": 0.4375,
-    "liquidity_state": "CAUTION",
-    "momentum_evidence": "MODERATE"
+    "liquidity_state": "ACTIVE",
+    "momentum_evidence": "GOOD"
   },
   "AMIN.JK": {
     "symbol": "AMIN.JK",
@@ -2186,7 +2186,7 @@
   "DOSS.JK": {
     "symbol": "DOSS.JK",
     "observations": 240,
-    "average_volume": 4540149.17,
+    "average_volume": 4540710.42,
     "median_volume": 1252400.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.1417,
@@ -2198,7 +2198,7 @@
   "BAIK.JK": {
     "symbol": "BAIK.JK",
     "observations": 240,
-    "average_volume": 22021553.33,
+    "average_volume": 22023825.42,
     "median_volume": 9631100.0,
     "trading_day_ratio": 0.9333,
     "zero_return_ratio": 0.1167,
@@ -2210,7 +2210,7 @@
   "LAPD.JK": {
     "symbol": "LAPD.JK",
     "observations": 240,
-    "average_volume": 61372447.92,
+    "average_volume": 61374697.92,
     "median_volume": 28370650.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.1375,
@@ -2270,8 +2270,8 @@
   "PART.JK": {
     "symbol": "PART.JK",
     "observations": 240,
-    "average_volume": 31987456.25,
-    "median_volume": 14751750.0,
+    "average_volume": 32014780.42,
+    "median_volume": 15351850.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.1042,
     "recent_zero_return_ratio": 0.05,
@@ -2318,7 +2318,7 @@
   "YOII.JK": {
     "symbol": "YOII.JK",
     "observations": 240,
-    "average_volume": 17668244.17,
+    "average_volume": 17675382.5,
     "median_volume": 4782150.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.2792,
@@ -2390,7 +2390,7 @@
   "IOTF.JK": {
     "symbol": "IOTF.JK",
     "observations": 240,
-    "average_volume": 27500165.0,
+    "average_volume": 27504290.42,
     "median_volume": 11404100.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.275,
@@ -2402,7 +2402,7 @@
   "MPXL.JK": {
     "symbol": "MPXL.JK",
     "observations": 240,
-    "average_volume": 10397294.58,
+    "average_volume": 10398307.92,
     "median_volume": 2042150.0,
     "trading_day_ratio": 0.9958,
     "zero_return_ratio": 0.1,
@@ -2414,12 +2414,12 @@
   "PJHB.JK": {
     "symbol": "PJHB.JK",
     "observations": 240,
-    "average_volume": 15290813.75,
+    "average_volume": 15293515.42,
     "median_volume": 2852050.0,
     "trading_day_ratio": 1.0,
-    "zero_return_ratio": 0.1208,
-    "recent_zero_return_ratio": 0.15,
-    "unique_price_ratio": 0.5333,
+    "zero_return_ratio": 0.125,
+    "recent_zero_return_ratio": 0.2,
+    "unique_price_ratio": 0.5292,
     "liquidity_state": "ACTIVE",
     "momentum_evidence": "GOOD"
   },
@@ -2462,7 +2462,7 @@
   "PTPS.JK": {
     "symbol": "PTPS.JK",
     "observations": 240,
-    "average_volume": 4814710.42,
+    "average_volume": 4815379.17,
     "median_volume": 2651700.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.175,
@@ -2474,7 +2474,7 @@
   "PRDL.JK": {
     "symbol": "PRDL.JK",
     "observations": 110,
-    "average_volume": 52996770.0,
+    "average_volume": 53016843.64,
     "median_volume": 9936850.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.0818,
@@ -2582,12 +2582,12 @@
   "VAST.JK": {
     "symbol": "VAST.JK",
     "observations": 240,
-    "average_volume": 4837212.5,
+    "average_volume": 4837344.58,
     "median_volume": 1941700.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.1792,
     "recent_zero_return_ratio": 0.2,
-    "unique_price_ratio": 0.2875,
+    "unique_price_ratio": 0.2917,
     "liquidity_state": "CAUTION",
     "momentum_evidence": "MODERATE"
   },
@@ -2618,7 +2618,7 @@
   "TOSK.JK": {
     "symbol": "TOSK.JK",
     "observations": 240,
-    "average_volume": 51989028.33,
+    "average_volume": 51995297.5,
     "median_volume": 18223400.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.2875,
@@ -2642,8 +2642,8 @@
   "ASPR.JK": {
     "symbol": "ASPR.JK",
     "observations": 240,
-    "average_volume": 86300750.42,
-    "median_volume": 23651550.0,
+    "average_volume": 86343337.5,
+    "median_volume": 23994600.0,
     "trading_day_ratio": 0.9667,
     "zero_return_ratio": 0.1,
     "recent_zero_return_ratio": 0.0,
@@ -2690,12 +2690,12 @@
   "DEWI.JK": {
     "symbol": "DEWI.JK",
     "observations": 240,
-    "average_volume": 53014013.33,
+    "average_volume": 53047457.08,
     "median_volume": 44969450.0,
     "trading_day_ratio": 1.0,
-    "zero_return_ratio": 0.1292,
-    "recent_zero_return_ratio": 0.0,
-    "unique_price_ratio": 0.3583,
+    "zero_return_ratio": 0.1333,
+    "recent_zero_return_ratio": 0.05,
+    "unique_price_ratio": 0.3542,
     "liquidity_state": "ACTIVE",
     "momentum_evidence": "GOOD"
   },
@@ -2762,7 +2762,7 @@
   "JATI.JK": {
     "symbol": "JATI.JK",
     "observations": 240,
-    "average_volume": 18661215.42,
+    "average_volume": 18689417.92,
     "median_volume": 11887750.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.2167,
@@ -2774,11 +2774,11 @@
   "TYRE.JK": {
     "symbol": "TYRE.JK",
     "observations": 240,
-    "average_volume": 1224902.5,
+    "average_volume": 1226072.5,
     "median_volume": 348050.0,
     "trading_day_ratio": 1.0,
-    "zero_return_ratio": 0.3042,
-    "recent_zero_return_ratio": 0.35,
+    "zero_return_ratio": 0.3083,
+    "recent_zero_return_ratio": 0.4,
     "unique_price_ratio": 0.1792,
     "liquidity_state": "LOW_ACTIVITY",
     "momentum_evidence": "LIMITED"
@@ -2822,11 +2822,11 @@
   "CRSN.JK": {
     "symbol": "CRSN.JK",
     "observations": 240,
-    "average_volume": 5179657.5,
+    "average_volume": 5180072.08,
     "median_volume": 694900.0,
     "trading_day_ratio": 1.0,
-    "zero_return_ratio": 0.1667,
-    "recent_zero_return_ratio": 0.3,
+    "zero_return_ratio": 0.1625,
+    "recent_zero_return_ratio": 0.25,
     "unique_price_ratio": 0.25,
     "liquidity_state": "CAUTION",
     "momentum_evidence": "MODERATE"
@@ -2954,14 +2954,14 @@
   "HBAT.JK": {
     "symbol": "HBAT.JK",
     "observations": 240,
-    "average_volume": 2459732.92,
+    "average_volume": 2461678.75,
     "median_volume": 1416450.0,
     "trading_day_ratio": 1.0,
-    "zero_return_ratio": 0.1125,
-    "recent_zero_return_ratio": 0.25,
+    "zero_return_ratio": 0.1167,
+    "recent_zero_return_ratio": 0.3,
     "unique_price_ratio": 0.4583,
-    "liquidity_state": "ACTIVE",
-    "momentum_evidence": "GOOD"
+    "liquidity_state": "CAUTION",
+    "momentum_evidence": "MODERATE"
   },
   "DYAN.JK": {
     "symbol": "DYAN.JK",
@@ -2990,11 +2990,11 @@
   "CRAB.JK": {
     "symbol": "CRAB.JK",
     "observations": 240,
-    "average_volume": 1351385.83,
+    "average_volume": 1351397.92,
     "median_volume": 517900.0,
     "trading_day_ratio": 0.8167,
-    "zero_return_ratio": 0.3542,
-    "recent_zero_return_ratio": 0.3,
+    "zero_return_ratio": 0.3583,
+    "recent_zero_return_ratio": 0.35,
     "unique_price_ratio": 0.1792,
     "liquidity_state": "LOW_ACTIVITY",
     "momentum_evidence": "LIMITED"
@@ -3002,7 +3002,7 @@
   "HALO.JK": {
     "symbol": "HALO.JK",
     "observations": 240,
-    "average_volume": 25032524.17,
+    "average_volume": 25034755.42,
     "median_volume": 6096050.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.2458,
@@ -3014,7 +3014,7 @@
   "MUTU.JK": {
     "symbol": "MUTU.JK",
     "observations": 240,
-    "average_volume": 19997247.08,
+    "average_volume": 20010173.33,
     "median_volume": 6413900.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.1917,
@@ -3026,7 +3026,7 @@
   "TGUK.JK": {
     "symbol": "TGUK.JK",
     "observations": 240,
-    "average_volume": 8676416.25,
+    "average_volume": 8694590.0,
     "median_volume": 0.0,
     "trading_day_ratio": 0.375,
     "zero_return_ratio": 0.6583,
@@ -3134,7 +3134,7 @@
   "HYGN.JK": {
     "symbol": "HYGN.JK",
     "observations": 240,
-    "average_volume": 2296772.92,
+    "average_volume": 2297833.33,
     "median_volume": 1014800.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.1708,
@@ -3146,7 +3146,7 @@
   "KDTN.JK": {
     "symbol": "KDTN.JK",
     "observations": 240,
-    "average_volume": 7549171.25,
+    "average_volume": 7559757.92,
     "median_volume": 3141000.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.0667,
@@ -3266,8 +3266,8 @@
   "MAXI.JK": {
     "symbol": "MAXI.JK",
     "observations": 240,
-    "average_volume": 41201213.33,
-    "median_volume": 2722500.0,
+    "average_volume": 41212197.5,
+    "median_volume": 2863100.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.6958,
     "recent_zero_return_ratio": 0.5,
@@ -3302,7 +3302,7 @@
   "ZATA.JK": {
     "symbol": "ZATA.JK",
     "observations": 240,
-    "average_volume": 261112878.37,
+    "average_volume": 261143692.53,
     "median_volume": 65046100.0,
     "trading_day_ratio": 0.8958,
     "zero_return_ratio": 0.2417,
@@ -3314,7 +3314,7 @@
   "GTRA.JK": {
     "symbol": "GTRA.JK",
     "observations": 240,
-    "average_volume": 1771511.67,
+    "average_volume": 1771684.17,
     "median_volume": 683550.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.1167,
@@ -3338,7 +3338,7 @@
   "BOAT.JK": {
     "symbol": "BOAT.JK",
     "observations": 240,
-    "average_volume": 12050537.08,
+    "average_volume": 12050804.17,
     "median_volume": 3216400.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.15,
@@ -3374,12 +3374,12 @@
   "KOKA.JK": {
     "symbol": "KOKA.JK",
     "observations": 240,
-    "average_volume": 26315731.25,
+    "average_volume": 26318835.42,
     "median_volume": 9017000.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.0833,
     "recent_zero_return_ratio": 0.1,
-    "unique_price_ratio": 0.4917,
+    "unique_price_ratio": 0.4875,
     "liquidity_state": "ACTIVE",
     "momentum_evidence": "GOOD"
   },
@@ -3398,7 +3398,7 @@
   "KOCI.JK": {
     "symbol": "KOCI.JK",
     "observations": 240,
-    "average_volume": 39017520.42,
+    "average_volume": 39019873.33,
     "median_volume": 14188300.0,
     "trading_day_ratio": 0.9667,
     "zero_return_ratio": 0.1667,
@@ -3518,11 +3518,11 @@
   "SMLE.JK": {
     "symbol": "SMLE.JK",
     "observations": 240,
-    "average_volume": 14530060.0,
+    "average_volume": 14536505.0,
     "median_volume": 6715100.0,
     "trading_day_ratio": 0.9708,
-    "zero_return_ratio": 0.1333,
-    "recent_zero_return_ratio": 0.15,
+    "zero_return_ratio": 0.1292,
+    "recent_zero_return_ratio": 0.1,
     "unique_price_ratio": 0.4958,
     "liquidity_state": "ACTIVE",
     "momentum_evidence": "GOOD"
@@ -3602,7 +3602,7 @@
   "CHEK.JK": {
     "symbol": "CHEK.JK",
     "observations": 240,
-    "average_volume": 3240187.08,
+    "average_volume": 3240852.08,
     "median_volume": 909200.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.175,
@@ -3614,8 +3614,8 @@
   "PEVE.JK": {
     "symbol": "PEVE.JK",
     "observations": 240,
-    "average_volume": 715910.83,
-    "median_volume": 326050.0,
+    "average_volume": 718105.83,
+    "median_volume": 340800.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.1667,
     "recent_zero_return_ratio": 0.05,
@@ -3626,7 +3626,7 @@
   "AWAN.JK": {
     "symbol": "AWAN.JK",
     "observations": 240,
-    "average_volume": 2570710.0,
+    "average_volume": 2570799.17,
     "median_volume": 616600.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.1458,
@@ -3638,7 +3638,7 @@
   "GUNA.JK": {
     "symbol": "GUNA.JK",
     "observations": 240,
-    "average_volume": 992361.25,
+    "average_volume": 992480.0,
     "median_volume": 244250.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.3,
@@ -3686,7 +3686,7 @@
   "ELIT.JK": {
     "symbol": "ELIT.JK",
     "observations": 240,
-    "average_volume": 20172775.83,
+    "average_volume": 20175000.0,
     "median_volume": 7425300.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.1083,
@@ -3698,14 +3698,14 @@
   "BABY.JK": {
     "symbol": "BABY.JK",
     "observations": 240,
-    "average_volume": 6896711.25,
+    "average_volume": 6899455.42,
     "median_volume": 1963800.0,
     "trading_day_ratio": 1.0,
-    "zero_return_ratio": 0.0958,
-    "recent_zero_return_ratio": 0.3,
+    "zero_return_ratio": 0.0917,
+    "recent_zero_return_ratio": 0.25,
     "unique_price_ratio": 0.4583,
-    "liquidity_state": "CAUTION",
-    "momentum_evidence": "MODERATE"
+    "liquidity_state": "ACTIVE",
+    "momentum_evidence": "GOOD"
   },
   "PANR.JK": {
     "symbol": "PANR.JK",
@@ -3734,7 +3734,7 @@
   "PADA.JK": {
     "symbol": "PADA.JK",
     "observations": 240,
-    "average_volume": 56108691.67,
+    "average_volume": 56120116.25,
     "median_volume": 26804850.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.075,
@@ -3866,12 +3866,12 @@
   "PMUI.JK": {
     "symbol": "PMUI.JK",
     "observations": 240,
-    "average_volume": 8390038.75,
+    "average_volume": 8392747.5,
     "median_volume": 2482050.0,
     "trading_day_ratio": 1.0,
-    "zero_return_ratio": 0.25,
-    "recent_zero_return_ratio": 0.55,
-    "unique_price_ratio": 0.2833,
+    "zero_return_ratio": 0.2458,
+    "recent_zero_return_ratio": 0.5,
+    "unique_price_ratio": 0.2875,
     "liquidity_state": "LOW_ACTIVITY",
     "momentum_evidence": "LIMITED"
   },
@@ -3950,12 +3950,12 @@
   "EMMI.JK": {
     "symbol": "EMMI.JK",
     "observations": 111,
-    "average_volume": 20162162.16,
+    "average_volume": 20167891.89,
     "median_volume": 2942600.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.0991,
     "recent_zero_return_ratio": 0.15,
-    "unique_price_ratio": 0.4685,
+    "unique_price_ratio": 0.4595,
     "liquidity_state": "ACTIVE",
     "momentum_evidence": "GOOD"
   },
@@ -3998,12 +3998,12 @@
   "AXIO.JK": {
     "symbol": "AXIO.JK",
     "observations": 240,
-    "average_volume": 1524223.33,
+    "average_volume": 1525166.67,
     "median_volume": 748150.0,
     "trading_day_ratio": 1.0,
-    "zero_return_ratio": 0.2167,
-    "recent_zero_return_ratio": 0.1,
-    "unique_price_ratio": 0.2125,
+    "zero_return_ratio": 0.2125,
+    "recent_zero_return_ratio": 0.05,
+    "unique_price_ratio": 0.2167,
     "liquidity_state": "CAUTION",
     "momentum_evidence": "MODERATE"
   },
@@ -4046,7 +4046,7 @@
   "SWID.JK": {
     "symbol": "SWID.JK",
     "observations": 240,
-    "average_volume": 14454837.08,
+    "average_volume": 14455387.92,
     "median_volume": 2983350.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.15,
@@ -4070,7 +4070,7 @@
   "LABS.JK": {
     "symbol": "LABS.JK",
     "observations": 240,
-    "average_volume": 3633710.0,
+    "average_volume": 3635017.92,
     "median_volume": 911200.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.1583,
@@ -4081,13 +4081,13 @@
   },
   "CBPE.JK": {
     "symbol": "CBPE.JK",
-    "observations": 239,
-    "average_volume": 434359.0,
-    "median_volume": 142100.0,
+    "observations": 240,
+    "average_volume": 432550.42,
+    "median_volume": 142000.0,
     "trading_day_ratio": 1.0,
-    "zero_return_ratio": 0.1297,
+    "zero_return_ratio": 0.1292,
     "recent_zero_return_ratio": 0.1,
-    "unique_price_ratio": 0.3347,
+    "unique_price_ratio": 0.3333,
     "liquidity_state": "ACTIVE",
     "momentum_evidence": "GOOD"
   },
@@ -4141,7 +4141,7 @@
   },
   "PTMR.JK": {
     "symbol": "PTMR.JK",
-    "observations": 239,
+    "observations": 240,
     "average_volume": 0.0,
     "median_volume": 0.0,
     "trading_day_ratio": 0.0,
@@ -4250,7 +4250,7 @@
   "SMGA.JK": {
     "symbol": "SMGA.JK",
     "observations": 240,
-    "average_volume": 23790869.17,
+    "average_volume": 23797347.08,
     "median_volume": 9607050.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.1708,
@@ -4298,7 +4298,7 @@
   "LIVE.JK": {
     "symbol": "LIVE.JK",
     "observations": 240,
-    "average_volume": 4723207.08,
+    "average_volume": 4726901.25,
     "median_volume": 1527400.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.0958,
@@ -4358,11 +4358,11 @@
   "LFLO.JK": {
     "symbol": "LFLO.JK",
     "observations": 240,
-    "average_volume": 61654.58,
+    "average_volume": 61656.67,
     "median_volume": 15300.0,
     "trading_day_ratio": 0.9917,
-    "zero_return_ratio": 0.125,
-    "recent_zero_return_ratio": 0.15,
+    "zero_return_ratio": 0.1208,
+    "recent_zero_return_ratio": 0.1,
     "unique_price_ratio": 0.2458,
     "liquidity_state": "CAUTION",
     "momentum_evidence": "MODERATE"
@@ -4466,12 +4466,12 @@
   "AREA.JK": {
     "symbol": "AREA.JK",
     "observations": 240,
-    "average_volume": 2038383.33,
+    "average_volume": 2039137.92,
     "median_volume": 958150.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.1042,
     "recent_zero_return_ratio": 0.0,
-    "unique_price_ratio": 0.4667,
+    "unique_price_ratio": 0.4708,
     "liquidity_state": "ACTIVE",
     "momentum_evidence": "GOOD"
   },
@@ -4598,7 +4598,7 @@
   "GULA.JK": {
     "symbol": "GULA.JK",
     "observations": 240,
-    "average_volume": 23273416.67,
+    "average_volume": 23276827.08,
     "median_volume": 18282550.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.0833,
@@ -4622,7 +4622,7 @@
   "KSIX.JK": {
     "symbol": "KSIX.JK",
     "observations": 240,
-    "average_volume": 525020.83,
+    "average_volume": 525418.75,
     "median_volume": 144000.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.1417,
@@ -4634,7 +4634,7 @@
   "HGII.JK": {
     "symbol": "HGII.JK",
     "observations": 240,
-    "average_volume": 3350117.92,
+    "average_volume": 3350467.92,
     "median_volume": 1102900.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.2458,
@@ -5018,7 +5018,7 @@
   "KING.JK": {
     "symbol": "KING.JK",
     "observations": 240,
-    "average_volume": 2117307.92,
+    "average_volume": 2117955.0,
     "median_volume": 941800.0,
     "trading_day_ratio": 0.9292,
     "zero_return_ratio": 0.2083,
@@ -5066,12 +5066,12 @@
   "VERN.JK": {
     "symbol": "VERN.JK",
     "observations": 240,
-    "average_volume": 7670454.58,
+    "average_volume": 7692618.75,
     "median_volume": 5910500.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.1375,
     "recent_zero_return_ratio": 0.15,
-    "unique_price_ratio": 0.3958,
+    "unique_price_ratio": 0.4,
     "liquidity_state": "ACTIVE",
     "momentum_evidence": "GOOD"
   },
@@ -5210,12 +5210,12 @@
   "RSCH.JK": {
     "symbol": "RSCH.JK",
     "observations": 240,
-    "average_volume": 17440493.75,
+    "average_volume": 17442179.17,
     "median_volume": 18422900.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.0958,
     "recent_zero_return_ratio": 0.2,
-    "unique_price_ratio": 0.475,
+    "unique_price_ratio": 0.4792,
     "liquidity_state": "ACTIVE",
     "momentum_evidence": "GOOD"
   },
@@ -5318,11 +5318,11 @@
   "PSAT.JK": {
     "symbol": "PSAT.JK",
     "observations": 240,
-    "average_volume": 1008006.67,
-    "median_volume": 231900.0,
+    "average_volume": 950411.67,
+    "median_volume": 182700.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.1917,
-    "recent_zero_return_ratio": 0.15,
+    "recent_zero_return_ratio": 0.2,
     "unique_price_ratio": 0.3708,
     "liquidity_state": "ACTIVE",
     "momentum_evidence": "GOOD"
@@ -7754,7 +7754,7 @@
   "CHEM.JK": {
     "symbol": "CHEM.JK",
     "observations": 240,
-    "average_volume": 41605288.75,
+    "average_volume": 41611867.08,
     "median_volume": 9000750.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.1875,
@@ -7837,13 +7837,13 @@
   },
   "COAL.JK": {
     "symbol": "COAL.JK",
-    "observations": 239,
-    "average_volume": 150735426.79,
-    "median_volume": 16718600.0,
-    "trading_day_ratio": 0.5774,
-    "zero_return_ratio": 0.5314,
+    "observations": 240,
+    "average_volume": 150107362.52,
+    "median_volume": 16695550.0,
+    "trading_day_ratio": 0.575,
+    "zero_return_ratio": 0.5333,
     "recent_zero_return_ratio": 1.0,
-    "unique_price_ratio": 0.251,
+    "unique_price_ratio": 0.25,
     "liquidity_state": "STALE",
     "momentum_evidence": "INSUFFICIENT"
   },
@@ -8942,12 +8942,12 @@
   "KAQI.JK": {
     "symbol": "KAQI.JK",
     "observations": 240,
-    "average_volume": 108946525.42,
+    "average_volume": 108950477.08,
     "median_volume": 33855000.0,
     "trading_day_ratio": 1.0,
-    "zero_return_ratio": 0.1417,
-    "recent_zero_return_ratio": 0.35,
-    "unique_price_ratio": 0.275,
+    "zero_return_ratio": 0.1375,
+    "recent_zero_return_ratio": 0.3,
+    "unique_price_ratio": 0.2792,
     "liquidity_state": "CAUTION",
     "momentum_evidence": "MODERATE"
   },
@@ -9026,7 +9026,7 @@
   "KLIN.JK": {
     "symbol": "KLIN.JK",
     "observations": 240,
-    "average_volume": 263402.5,
+    "average_volume": 263427.5,
     "median_volume": 103450.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.1083,
@@ -9074,7 +9074,7 @@
   "KRYA.JK": {
     "symbol": "KRYA.JK",
     "observations": 240,
-    "average_volume": 58350992.08,
+    "average_volume": 58359415.42,
     "median_volume": 21291600.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.1792,
@@ -9410,7 +9410,7 @@
   "MERI.JK": {
     "symbol": "MERI.JK",
     "observations": 240,
-    "average_volume": 10550242.92,
+    "average_volume": 10551523.33,
     "median_volume": 2081800.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.125,
@@ -9854,11 +9854,11 @@
   "OBAT.JK": {
     "symbol": "OBAT.JK",
     "observations": 240,
-    "average_volume": 815979.58,
+    "average_volume": 816025.0,
     "median_volume": 404450.0,
     "trading_day_ratio": 1.0,
-    "zero_return_ratio": 0.2083,
-    "recent_zero_return_ratio": 0.3,
+    "zero_return_ratio": 0.2125,
+    "recent_zero_return_ratio": 0.35,
     "unique_price_ratio": 0.2958,
     "liquidity_state": "CAUTION",
     "momentum_evidence": "MODERATE"
@@ -9866,7 +9866,7 @@
   "OBMD.JK": {
     "symbol": "OBMD.JK",
     "observations": 240,
-    "average_volume": 1798468.75,
+    "average_volume": 1798600.83,
     "median_volume": 915700.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.1542,
@@ -10309,13 +10309,13 @@
   },
   "RAFI.JK": {
     "symbol": "RAFI.JK",
-    "observations": 239,
-    "average_volume": 2480782.01,
+    "observations": 240,
+    "average_volume": 2470445.42,
     "median_volume": 0.0,
-    "trading_day_ratio": 0.1757,
-    "zero_return_ratio": 0.8536,
+    "trading_day_ratio": 0.175,
+    "zero_return_ratio": 0.8542,
     "recent_zero_return_ratio": 1.0,
-    "unique_price_ratio": 0.0753,
+    "unique_price_ratio": 0.075,
     "liquidity_state": "STALE",
     "momentum_evidence": "INSUFFICIENT"
   },
@@ -10370,8 +10370,8 @@
   "RGAS.JK": {
     "symbol": "RGAS.JK",
     "observations": 240,
-    "average_volume": 36548427.92,
-    "median_volume": 8469750.0,
+    "average_volume": 36559124.17,
+    "median_volume": 8480250.0,
     "trading_day_ratio": 0.9625,
     "zero_return_ratio": 0.2,
     "recent_zero_return_ratio": 0.1,
@@ -11078,7 +11078,7 @@
   "TOOL.JK": {
     "symbol": "TOOL.JK",
     "observations": 240,
-    "average_volume": 68403493.33,
+    "average_volume": 68416925.42,
     "median_volume": 18565600.0,
     "trading_day_ratio": 1.0,
     "zero_return_ratio": 0.2333,
