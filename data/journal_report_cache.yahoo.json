@@ -14590,7 +14590,7 @@
   },
   "BOSS.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:51:24.052640+00:00",
+    "fetched_at": "2026-12-16T05:08:32.288336+00:00",
     "api_status": "ok",
     "schema_version": 2,
     "report": {
@@ -14682,7 +14682,7 @@
       ],
       "ttm_financials": null,
       "financial_period_note": "FY records are completed annual statements; TTM is the latest four available quarters and is not a completed fiscal year.",
-      "retrieved_at": "2026-12-15T08:51:24.052588+00:00",
+      "retrieved_at": "2026-12-16T05:08:32.288275+00:00",
       "historical_eps": {
         "2021": {
           "eps": -118.0,
@@ -22873,7 +22873,7 @@
   },
   "DEAL.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:51:40.639186+00:00",
+    "fetched_at": "2026-12-16T05:08:49.276817+00:00",
     "api_status": "ok",
     "schema_version": 2,
     "report": {
@@ -22929,7 +22929,7 @@
       ],
       "ttm_financials": null,
       "financial_period_note": "FY records are completed annual statements; TTM is the latest four available quarters and is not a completed fiscal year.",
-      "retrieved_at": "2026-12-15T08:51:40.639123+00:00",
+      "retrieved_at": "2026-12-16T05:08:49.276759+00:00",
       "historical_eps": {
         "2021": {
           "eps": -2.492,
@@ -28599,7 +28599,7 @@
   },
   "ETWA.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:51:50.754644+00:00",
+    "fetched_at": "2026-12-16T05:09:00.588457+00:00",
     "api_status": "ok",
     "schema_version": 2,
     "report": {
@@ -28655,7 +28655,7 @@
       ],
       "ttm_financials": null,
       "financial_period_note": "FY records are completed annual statements; TTM is the latest four available quarters and is not a completed fiscal year.",
-      "retrieved_at": "2026-12-15T08:51:50.754576+00:00",
+      "retrieved_at": "2026-12-16T05:09:00.588394+00:00",
       "historical_eps": {
         "2021": {
           "eps": -97.43,
@@ -45132,7 +45132,7 @@
   },
   "LAPD.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:52:39.261795+00:00",
+    "fetched_at": "2026-12-16T05:09:52.724162+00:00",
     "api_status": "ok",
     "schema_version": 2,
     "report": {
@@ -45145,8 +45145,8 @@
       "sector": null,
       "industry": null,
       "sub_industry": null,
-      "market_cap": 138822254592,
-      "last_close_price": 35.0,
+      "market_cap": 134855901184,
+      "last_close_price": 34.0,
       "latest_close_date": null,
       "historical_financials": [
         {
@@ -45234,7 +45234,7 @@
         "eps": null
       },
       "financial_period_note": "FY records are completed annual statements; TTM is the latest four available quarters and is not a completed fiscal year.",
-      "retrieved_at": "2026-12-15T08:52:39.261717+00:00",
+      "retrieved_at": "2026-12-16T05:09:52.724098+00:00",
       "historical_eps": {},
       "company_growth_forecasts": [],
       "dividend": {
@@ -45255,7 +45255,7 @@
       },
       "valuation": {
         "pe_ttm": null,
-        "pb_mrq": -3.900591,
+        "pb_mrq": -3.7891455,
         "forward_pe": null,
         "intrinsic_value": null
       },
@@ -85204,7 +85204,7 @@
   },
   "ACRO.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:51:05.613094+00:00",
+    "fetched_at": "2026-12-16T05:11:41.232116+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -85922,7 +85922,7 @@
   },
   "AEGS.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:51:06.750376+00:00",
+    "fetched_at": "2026-12-16T05:11:42.561660+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -87561,7 +87561,7 @@
   },
   "AMMS.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:51:07.855788+00:00",
+    "fetched_at": "2026-12-16T05:11:43.820807+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -88116,14 +88116,14 @@
   },
   "AREA.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:51:09.011152+00:00",
+    "fetched_at": "2026-12-16T05:11:45.025081+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "ARII.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-11-06T08:47:54.774049+00:00",
+    "fetched_at": "2026-12-16T05:11:46.383955+00:00",
     "api_status": "ok",
     "schema_version": 2,
     "report": {
@@ -88138,18 +88138,18 @@
       "sector": "Energy",
       "industry": "Thermal Coal",
       "sub_industry": null,
-      "market_cap": 1792500039680,
-      "last_close_price": 478.0,
+      "market_cap": 2118750044160,
+      "last_close_price": 565.0,
       "latest_close_date": null,
       "historical_financials": [
         {
           "year": 2022,
           "period_type": "FY",
           "period_end": "2022-12-31",
-          "revenue": 245981000.0,
+          "revenue": null,
           "earnings": 22333000.0,
           "ebit": 39493000.0,
-          "ebitda": 41563000.0,
+          "ebitda": 43359000.0,
           "gross_profit": 56466000.0,
           "total_assets": 448725000.0,
           "total_equity": 67038000.0,
@@ -88164,10 +88164,10 @@
           "year": 2023,
           "period_type": "FY",
           "period_end": "2023-12-31",
-          "revenue": 280609000.0,
+          "revenue": null,
           "earnings": -954000.0,
           "ebit": 7531000.0,
-          "ebitda": 9913000.0,
+          "ebitda": 10264000.0,
           "gross_profit": 25950000.0,
           "total_assets": 527750000.0,
           "total_equity": 66168000.0,
@@ -88182,10 +88182,10 @@
           "year": 2024,
           "period_type": "FY",
           "period_end": "2024-12-31",
-          "revenue": 315151000.0,
+          "revenue": null,
           "earnings": 1324000.0,
           "ebit": 5414000.0,
-          "ebitda": 8542000.0,
+          "ebitda": 8498000.0,
           "gross_profit": 16567000.0,
           "total_assets": 622726000.0,
           "total_equity": 67371000.0,
@@ -88200,10 +88200,10 @@
           "year": 2025,
           "period_type": "FY",
           "period_end": "2025-12-31",
-          "revenue": 363677000.0,
+          "revenue": null,
           "earnings": 1292000.0,
           "ebit": 11848000.0,
-          "ebitda": 14765000.0,
+          "ebitda": 16671000.0,
           "gross_profit": 26311000.0,
           "total_assets": 574611000.0,
           "total_equity": 73532000.0,
@@ -88217,23 +88217,23 @@
       ],
       "ttm_financials": {
         "period_type": "TTM",
-        "period_end": "2026-06-30",
+        "period_end": "2026-09-30",
         "quarters_used": 4,
-        "revenue": 437280000.0,
-        "earnings": 4394000.0,
-        "ebit": 28672000.0,
-        "ebitda": 30754000.0,
-        "gross_profit": 61152000.0,
-        "eps": 21.51
+        "revenue": null,
+        "earnings": 17241000.0,
+        "ebit": 48360000.0,
+        "ebitda": 51655000.0,
+        "gross_profit": 62641000.0,
+        "eps": 86.45
       },
       "financial_period_note": "FY records are completed annual statements; TTM is the latest four available quarters and is not a completed fiscal year.",
-      "retrieved_at": "2026-11-06T08:47:54.772039+00:00",
+      "retrieved_at": "2026-12-16T05:11:46.383866+00:00",
       "historical_eps": {
         "2026": {
-          "eps": 21.51,
+          "eps": 86.45,
           "source": "Yahoo trailing EPS",
           "period_type": "TTM",
-          "as_of": "2026-11-06"
+          "as_of": "2026-12-16"
         }
       },
       "company_growth_forecasts": [],
@@ -88248,8 +88248,8 @@
         "historical_dividends": {}
       },
       "valuation": {
-        "pe_ttm": 22.222221,
-        "pb_mrq": 19916.666,
+        "pe_ttm": 6.53557,
+        "pb_mrq": 23541.666,
         "forward_pe": null,
         "intrinsic_value": null
       },
@@ -88262,7 +88262,7 @@
   },
   "ARMY.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:51:10.377489+00:00",
+    "fetched_at": "2026-12-16T05:08:16.864474+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -89613,7 +89613,7 @@
   },
   "ASPR.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:51:11.582161+00:00",
+    "fetched_at": "2026-12-16T05:08:18.343181+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -90029,14 +90029,14 @@
   },
   "AWAN.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:51:12.807334+00:00",
+    "fetched_at": "2026-12-16T05:08:19.656330+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "AXIO.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:51:14.099016+00:00",
+    "fetched_at": "2026-12-16T05:08:21.264213+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -90253,7 +90253,7 @@
   },
   "BABY.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:51:15.319216+00:00",
+    "fetched_at": "2026-12-16T05:08:22.488155+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -90421,7 +90421,7 @@
   },
   "BAIK.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:51:16.463550+00:00",
+    "fetched_at": "2026-12-16T05:08:23.742224+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -90589,14 +90589,14 @@
   },
   "BATR.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:51:17.706122+00:00",
+    "fetched_at": "2026-12-16T05:08:25.125306+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "BAUT.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:51:18.942233+00:00",
+    "fetched_at": "2026-12-16T05:08:26.450351+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -92625,7 +92625,7 @@
   },
   "BEER.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:51:20.224772+00:00",
+    "fetched_at": "2026-12-16T05:08:27.954917+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -95027,7 +95027,7 @@
   },
   "BMBL.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:51:21.517063+00:00",
+    "fetched_at": "2026-12-16T05:08:29.485178+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -95730,7 +95730,7 @@
   },
   "BOAT.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:51:22.653549+00:00",
+    "fetched_at": "2026-12-16T05:08:30.831059+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -96831,7 +96831,7 @@
   },
   "BRRC.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:51:25.283602+00:00",
+    "fetched_at": "2026-12-16T05:08:33.530431+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -97408,7 +97408,7 @@
   },
   "BTEL.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:51:26.734070+00:00",
+    "fetched_at": "2026-12-16T05:08:35.130396+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -98764,14 +98764,14 @@
   },
   "CBMF.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:51:28.479402+00:00",
+    "fetched_at": "2026-12-16T05:08:36.616805+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "CBPE.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:51:29.720240+00:00",
+    "fetched_at": "2026-12-16T05:08:37.801302+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -99299,14 +99299,14 @@
   },
   "CHEK.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:51:30.877728+00:00",
+    "fetched_at": "2026-12-16T05:08:39.128057+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "CHEM.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:51:32.218582+00:00",
+    "fetched_at": "2026-12-16T05:08:40.604299+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -100339,35 +100339,35 @@
   },
   "COAL.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:51:33.544289+00:00",
+    "fetched_at": "2026-12-16T05:08:41.822069+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "COWL.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:51:35.269173+00:00",
+    "fetched_at": "2026-12-16T05:08:43.572846+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "CPRI.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:51:36.861838+00:00",
+    "fetched_at": "2026-12-16T05:08:45.150758+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "CRAB.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:51:38.222357+00:00",
+    "fetched_at": "2026-12-16T05:08:46.485056+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "CRSN.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:51:39.499932+00:00",
+    "fetched_at": "2026-12-16T05:08:48.021647+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -101152,7 +101152,7 @@
   },
   "DEWI.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:51:41.840804+00:00",
+    "fetched_at": "2026-12-16T05:08:50.635076+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -101356,7 +101356,7 @@
   },
   "DKHH.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:51:43.045663+00:00",
+    "fetched_at": "2026-12-16T05:08:52.093401+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -102344,14 +102344,14 @@
   },
   "DOSS.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:51:44.277718+00:00",
+    "fetched_at": "2026-12-16T05:08:53.239311+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "DUCK.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:51:45.813637+00:00",
+    "fetched_at": "2026-12-16T05:08:54.928145+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -102696,7 +102696,7 @@
   },
   "ELIT.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:51:46.961535+00:00",
+    "fetched_at": "2026-12-16T05:08:56.191759+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -102870,14 +102870,14 @@
   },
   "EMMI.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:51:48.221710+00:00",
+    "fetched_at": "2026-12-16T05:08:57.587598+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "ENVY.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:51:49.614573+00:00",
+    "fetched_at": "2026-12-16T05:08:59.279086+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -103789,14 +103789,14 @@
   },
   "FWCT.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:51:52.014801+00:00",
+    "fetched_at": "2026-12-16T05:09:01.967268+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "GAMA.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:51:53.474266+00:00",
+    "fetched_at": "2026-12-16T05:09:03.521322+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -104442,7 +104442,7 @@
   },
   "GOLL.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:51:55.087073+00:00",
+    "fetched_at": "2026-12-16T05:09:05.124733+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -105215,35 +105215,35 @@
   },
   "GRPH.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:51:56.140218+00:00",
+    "fetched_at": "2026-12-16T05:09:06.295315+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "GRPM.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:51:57.381636+00:00",
+    "fetched_at": "2026-12-16T05:09:07.634429+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "GTRA.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:51:58.459670+00:00",
+    "fetched_at": "2026-12-16T05:09:08.935570+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "GULA.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:51:59.570188+00:00",
+    "fetched_at": "2026-12-16T05:09:10.199719+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "GUNA.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:52:00.644225+00:00",
+    "fetched_at": "2026-12-16T05:09:11.410962+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -105593,14 +105593,14 @@
   },
   "HAJJ.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:52:01.843961+00:00",
+    "fetched_at": "2026-12-16T05:09:12.704620+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "HALO.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:52:03.040104+00:00",
+    "fetched_at": "2026-12-16T05:09:13.941854+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -105784,7 +105784,7 @@
   },
   "HBAT.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:52:04.072610+00:00",
+    "fetched_at": "2026-12-16T05:09:15.337055+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -106051,7 +106051,7 @@
   },
   "HGII.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:52:05.183630+00:00",
+    "fetched_at": "2026-12-16T05:09:16.651219+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -106230,7 +106230,7 @@
   },
   "HKMU.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:52:06.768620+00:00",
+    "fetched_at": "2026-12-16T05:09:18.428152+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -106524,14 +106524,14 @@
   },
   "HOME.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:52:08.410382+00:00",
+    "fetched_at": "2026-12-16T05:09:20.052616+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "HOTL.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:52:09.817241+00:00",
+    "fetched_at": "2026-12-16T05:09:21.640983+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -106745,7 +106745,7 @@
   },
   "HYGN.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:52:10.955982+00:00",
+    "fetched_at": "2026-12-16T05:09:22.880851+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -107047,7 +107047,7 @@
   },
   "IIKP.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:52:12.617958+00:00",
+    "fetched_at": "2026-12-16T05:09:24.604170+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -107460,7 +107460,7 @@
   },
   "IKPM.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:52:13.858598+00:00",
+    "fetched_at": "2026-12-16T05:09:25.795677+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -109122,7 +109122,7 @@
   },
   "IOTF.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:52:15.034259+00:00",
+    "fetched_at": "2026-12-16T05:09:27.126355+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -109488,14 +109488,14 @@
   },
   "ISAP.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:52:16.269609+00:00",
+    "fetched_at": "2026-12-16T05:09:28.432455+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "ISEA.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:52:17.490873+00:00",
+    "fetched_at": "2026-12-16T05:09:29.623772+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -109881,7 +109881,7 @@
   },
   "JATI.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:52:18.629990+00:00",
+    "fetched_at": "2026-12-16T05:09:30.787140+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -110670,7 +110670,7 @@
   },
   "JSKY.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:52:20.060885+00:00",
+    "fetched_at": "2026-12-16T05:09:32.481766+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -111176,7 +111176,7 @@
   },
   "KAQI.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:52:21.262861+00:00",
+    "fetched_at": "2026-12-16T05:09:33.697392+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -111322,7 +111322,7 @@
   },
   "KAYU.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:52:22.489824+00:00",
+    "fetched_at": "2026-12-16T05:09:34.875471+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -111546,14 +111546,14 @@
   },
   "KBRI.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:52:24.089850+00:00",
+    "fetched_at": "2026-12-16T05:09:36.645824+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "KDTN.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:52:25.483017+00:00",
+    "fetched_at": "2026-12-16T05:09:38.162501+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -111918,7 +111918,7 @@
   },
   "KING.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:52:26.737332+00:00",
+    "fetched_at": "2026-12-16T05:09:39.452185+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -112137,7 +112137,7 @@
   },
   "KKES.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:52:28.126833+00:00",
+    "fetched_at": "2026-12-16T05:09:40.725466+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -112359,21 +112359,21 @@
   },
   "KLAS.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:52:29.444096+00:00",
+    "fetched_at": "2026-12-16T05:09:41.930905+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "KLIN.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:52:30.633451+00:00",
+    "fetched_at": "2026-12-16T05:09:43.125765+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "KOCI.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:52:31.930961+00:00",
+    "fetched_at": "2026-12-16T05:09:44.513040+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -112547,7 +112547,7 @@
   },
   "KOKA.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:52:33.022725+00:00",
+    "fetched_at": "2026-12-16T05:09:45.788910+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -112976,28 +112976,28 @@
   },
   "KRYA.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:52:34.077270+00:00",
+    "fetched_at": "2026-12-16T05:09:47.144997+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "KSIX.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:52:35.482947+00:00",
+    "fetched_at": "2026-12-16T05:09:48.365181+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "LABS.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:52:36.625786+00:00",
+    "fetched_at": "2026-12-16T05:09:49.741787+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "LAJU.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:52:37.938564+00:00",
+    "fetched_at": "2026-12-16T05:09:51.085323+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -113165,14 +113165,14 @@
   },
   "LCGP.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:52:40.905969+00:00",
+    "fetched_at": "2026-12-16T05:09:54.454839+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "LFLO.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:52:42.005574+00:00",
+    "fetched_at": "2026-12-16T05:09:56.031892+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -113376,28 +113376,28 @@
   },
   "LIVE.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:52:43.372055+00:00",
+    "fetched_at": "2026-12-16T05:09:57.262366+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "LMAS.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:52:45.028347+00:00",
+    "fetched_at": "2026-12-16T05:09:58.905819+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "LMAX.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:52:46.140370+00:00",
+    "fetched_at": "2026-12-16T05:10:00.208582+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "LOPI.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:52:47.392929+00:00",
+    "fetched_at": "2026-12-16T05:10:01.402202+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -114096,21 +114096,21 @@
   },
   "MABA.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:52:48.965606+00:00",
+    "fetched_at": "2026-12-16T05:10:02.923319+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "MAGP.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:52:50.634981+00:00",
+    "fetched_at": "2026-12-16T05:10:04.460240+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "MANG.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:52:51.922993+00:00",
+    "fetched_at": "2026-12-16T05:10:05.928106+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -114627,7 +114627,7 @@
   },
   "MAXI.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:52:53.239956+00:00",
+    "fetched_at": "2026-12-16T05:10:07.352140+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -116234,7 +116234,7 @@
   },
   "MEDS.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:52:54.411816+00:00",
+    "fetched_at": "2026-12-16T05:10:08.902346+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -116449,21 +116449,21 @@
   },
   "MEJA.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:52:55.610414+00:00",
+    "fetched_at": "2026-12-16T05:10:10.237335+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "MENN.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:52:56.995888+00:00",
+    "fetched_at": "2026-12-16T05:10:11.472563+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "MERI.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:52:58.203163+00:00",
+    "fetched_at": "2026-12-16T05:10:12.713784+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -116752,7 +116752,7 @@
   },
   "META.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:52:59.663018+00:00",
+    "fetched_at": "2026-12-16T05:10:14.673007+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -118949,7 +118949,7 @@
   },
   "MPIX.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:53:00.741451+00:00",
+    "fetched_at": "2026-12-16T05:10:16.075965+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -119354,14 +119354,14 @@
   },
   "MPXL.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:53:02.131615+00:00",
+    "fetched_at": "2026-12-16T05:10:17.543350+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "MSIE.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:53:03.242707+00:00",
+    "fetched_at": "2026-12-16T05:10:18.768078+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -120290,14 +120290,14 @@
   },
   "MTRA.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:53:04.961394+00:00",
+    "fetched_at": "2026-12-16T05:10:20.460549+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "MUTU.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:53:06.083213+00:00",
+    "fetched_at": "2026-12-16T05:10:21.776615+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -121121,7 +121121,7 @@
   },
   "NAYZ.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:53:07.547691+00:00",
+    "fetched_at": "2026-12-16T05:10:23.108444+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -121447,7 +121447,7 @@
   },
   "NINE.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:53:08.639996+00:00",
+    "fetched_at": "2026-12-16T05:10:24.298414+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -122211,35 +122211,35 @@
   },
   "NUSA.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:53:10.218859+00:00",
+    "fetched_at": "2026-12-16T05:10:25.997159+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "OBAT.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:53:11.311830+00:00",
+    "fetched_at": "2026-12-16T05:10:27.266414+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "OBMD.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:53:12.443781+00:00",
+    "fetched_at": "2026-12-16T05:10:28.552270+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "OCAP.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:53:13.857691+00:00",
+    "fetched_at": "2026-12-16T05:10:30.089195+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "OILS.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:53:15.027308+00:00",
+    "fetched_at": "2026-12-16T05:10:31.472276+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -122397,14 +122397,14 @@
   },
   "PADA.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:53:16.258153+00:00",
+    "fetched_at": "2026-12-16T05:10:32.646622+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "PART.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:53:17.421596+00:00",
+    "fetched_at": "2026-12-16T05:10:33.840902+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -122985,21 +122985,21 @@
   },
   "PEVE.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:53:18.579010+00:00",
+    "fetched_at": "2026-12-16T05:10:35.067671+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "PJHB.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:53:19.865532+00:00",
+    "fetched_at": "2026-12-16T05:10:36.379018+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "PLAS.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:53:21.440437+00:00",
+    "fetched_at": "2026-12-16T05:10:38.048553+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -123445,7 +123445,7 @@
   },
   "PMUI.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:53:22.480414+00:00",
+    "fetched_at": "2026-12-16T05:10:39.273634+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -123816,28 +123816,28 @@
   },
   "POOL.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:53:23.960723+00:00",
+    "fetched_at": "2026-12-16T05:10:40.922285+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "POSA.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:53:25.337010+00:00",
+    "fetched_at": "2026-12-16T05:10:42.654407+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "PPRI.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:53:26.628277+00:00",
+    "fetched_at": "2026-12-16T05:10:44.102215+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "PRDL.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:53:27.827391+00:00",
+    "fetched_at": "2026-12-16T05:10:45.283964+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -124196,14 +124196,14 @@
   },
   "PTMR.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:53:28.884819+00:00",
+    "fetched_at": "2026-12-16T05:10:46.547284+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "PTPS.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:53:29.961588+00:00",
+    "fetched_at": "2026-12-16T05:10:47.874392+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -124605,7 +124605,7 @@
   },
   "PURE.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:53:31.585119+00:00",
+    "fetched_at": "2026-12-16T05:10:49.579945+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -124817,7 +124817,7 @@
   },
   "RAFI.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:53:32.657740+00:00",
+    "fetched_at": "2026-12-16T05:10:50.767677+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -125451,7 +125451,7 @@
   },
   "RCCC.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:53:34.075758+00:00",
+    "fetched_at": "2026-12-16T05:10:52.156768+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -125708,14 +125708,14 @@
   },
   "RELF.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:53:35.247004+00:00",
+    "fetched_at": "2026-12-16T05:10:53.371518+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "RGAS.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:53:36.384600+00:00",
+    "fetched_at": "2026-12-16T05:10:54.706917+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -125929,7 +125929,7 @@
   },
   "RIMO.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:53:37.957099+00:00",
+    "fetched_at": "2026-12-16T05:10:56.394655+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -126500,7 +126500,7 @@
   },
   "RSCH.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:53:39.154490+00:00",
+    "fetched_at": "2026-12-16T05:10:57.770540+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -127412,7 +127412,7 @@
   },
   "SCPI.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:53:40.597145+00:00",
+    "fetched_at": "2026-12-16T05:10:59.326673+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -128220,7 +128220,7 @@
   },
   "SIMA.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:53:42.284088+00:00",
+    "fetched_at": "2026-12-16T05:11:00.776991+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -128674,7 +128674,7 @@
   },
   "SKYB.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:53:43.747985+00:00",
+    "fetched_at": "2026-12-16T05:11:02.319809+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -129354,7 +129354,7 @@
   },
   "SMGA.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:53:45.092749+00:00",
+    "fetched_at": "2026-12-16T05:11:03.534323+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -129628,7 +129628,7 @@
   },
   "SMLE.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:53:46.261169+00:00",
+    "fetched_at": "2026-12-16T05:11:04.899484+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -129907,14 +129907,14 @@
   },
   "SMRU.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:53:47.977562+00:00",
+    "fetched_at": "2026-12-16T05:11:06.580480+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "SOLA.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:53:49.282559+00:00",
+    "fetched_at": "2026-12-16T05:11:07.990260+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -130118,14 +130118,14 @@
   },
   "SOUL.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:53:50.670311+00:00",
+    "fetched_at": "2026-12-16T05:11:09.242074+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "SPRE.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:53:51.738125+00:00",
+    "fetched_at": "2026-12-16T05:11:10.507139+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -130339,7 +130339,7 @@
   },
   "SRIL.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:53:53.167841+00:00",
+    "fetched_at": "2026-12-16T05:11:12.219653+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -131159,35 +131159,35 @@
   },
   "SUGI.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:53:54.793939+00:00",
+    "fetched_at": "2026-12-16T05:11:13.976086+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "SWID.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:53:55.950736+00:00",
+    "fetched_at": "2026-12-16T05:11:15.342979+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "TDPM.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:53:57.466479+00:00",
+    "fetched_at": "2026-12-16T05:11:17.114246+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "TECH.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:53:58.878728+00:00",
+    "fetched_at": "2026-12-16T05:11:18.944443+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "TGUK.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:50:45.655246+00:00",
+    "fetched_at": "2026-12-16T05:11:20.373818+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -131416,14 +131416,14 @@
   },
   "TOOL.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:50:47.072028+00:00",
+    "fetched_at": "2026-12-16T05:11:21.662441+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "TOSK.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:50:48.277035+00:00",
+    "fetched_at": "2026-12-16T05:11:23.098573+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -132144,28 +132144,28 @@
   },
   "TRAM.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:50:49.940001+00:00",
+    "fetched_at": "2026-12-16T05:11:24.679123+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "TRIL.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:50:51.450041+00:00",
+    "fetched_at": "2026-12-16T05:11:26.471433+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "TRIO.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:50:52.923736+00:00",
+    "fetched_at": "2026-12-16T05:11:28.038120+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "TRON.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:50:53.989564+00:00",
+    "fetched_at": "2026-12-16T05:11:29.298746+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -132926,7 +132926,7 @@
   },
   "TYRE.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:50:55.436563+00:00",
+    "fetched_at": "2026-12-16T05:11:30.475793+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -133582,7 +133582,7 @@
   },
   "UNIT.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:50:57.124183+00:00",
+    "fetched_at": "2026-12-16T05:11:32.251475+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -134315,14 +134315,14 @@
   },
   "VAST.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:50:58.351165+00:00",
+    "fetched_at": "2026-12-16T05:11:33.469635+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "VERN.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:50:59.700095+00:00",
+    "fetched_at": "2026-12-16T05:11:34.768643+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -135107,7 +135107,7 @@
   },
   "WIDI.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:51:00.729401+00:00",
+    "fetched_at": "2026-12-16T05:11:36.007508+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -135645,14 +135645,14 @@
   },
   "WSKT.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:51:02.285320+00:00",
+    "fetched_at": "2026-12-16T05:11:37.549033+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
   },
   "YOII.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:51:03.331348+00:00",
+    "fetched_at": "2026-12-16T05:11:38.723069+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
@@ -135831,7 +135831,7 @@
   },
   "ZATA.JK": {
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-15T08:51:04.427948+00:00",
+    "fetched_at": "2026-12-16T05:11:39.879743+00:00",
     "api_status": "unavailable",
     "schema_version": 2,
     "error": "Yahoo returned no statement, TTM or EPS evidence"
