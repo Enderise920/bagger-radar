@@ -185,7 +185,7 @@
     "volatility_60d": 0.05717920086400582,
     "max_drawdown_60d": -0.4242424242424242,
     "zero_return_ratio_20d": 0.3,
-    "unique_price_ratio_20d": 0.65,
+    "unique_price_ratio_20d": 0.6,
     "max_daily_gain_20d": 0.10000000000000009,
     "max_daily_loss_20d": -0.07692307692307687
   },
@@ -691,13 +691,13 @@
   },
   "OLIV.JK": {
     "symbol": "OLIV.JK",
-    "volatility_20d": 0.04935358481790019,
-    "volatility_60d": 0.047993468048955164,
-    "max_drawdown_60d": -0.4057971014492754,
+    "volatility_20d": 0.03653919781114913,
+    "volatility_60d": 0.03909227054378627,
+    "max_drawdown_60d": -0.196078431372549,
     "zero_return_ratio_20d": 0.2,
-    "unique_price_ratio_20d": 0.45,
-    "max_daily_gain_20d": 0.09756097560975618,
-    "max_daily_loss_20d": -0.09999999999999998
+    "unique_price_ratio_20d": 0.35,
+    "max_daily_gain_20d": 0.08163265306122458,
+    "max_daily_loss_20d": -0.07547169811320753
   },
   "KIOS.JK": {
     "symbol": "KIOS.JK",
