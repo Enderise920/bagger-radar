@@ -1,107 +1,59 @@
 {
-  "generated_at": "2026-12-23T18:05:41.821014+00:00",
+  "generated_at": "2026-12-24T17:57:32.786632+00:00",
   "source": "Yahoo Finance via yfinance",
   "universe_size": 962,
-  "batch_start": 952,
+  "batch_start": 140,
   "symbols_requested": 150,
-  "next_offset": 140,
+  "next_offset": 290,
   "published": true,
   "reports_requested": true,
-  "fundamentals_cached": 921,
+  "fundamentals_cached": 922,
   "profiles_cached": 922,
   "daily_symbols_cached": 922,
   "reports_cached": 962,
   "coverage": {
     "market_cap": {
       "available": 921,
-      "total": 921
+      "total": 922
     },
     "roe_ttm": {
-      "available": 867,
-      "total": 921
+      "available": 868,
+      "total": 922
     },
     "roa_ttm": {
-      "available": 901,
-      "total": 921
+      "available": 902,
+      "total": 922
     },
     "pe_ttm": {
       "available": 581,
-      "total": 921
+      "total": 922
     },
     "pb_mrq": {
       "available": 920,
-      "total": 921
+      "total": 922
     },
     "forward_pe": {
       "available": 180,
-      "total": 921
+      "total": 922
     },
     "yield_ttm": {
-      "available": 880,
-      "total": 921
+      "available": 881,
+      "total": 922
     },
     "dividend_ttm": {
       "available": 401,
-      "total": 921
+      "total": 922
     },
     "yoy_quarter_revenue_growth": {
-      "available": 895,
-      "total": 921
+      "available": 896,
+      "total": 922
     },
     "yoy_quarter_earnings_growth": {
       "available": 549,
-      "total": 921
+      "total": 922
     }
   },
   "failures": {
-    "YOII.JK": {
-      "report": "Yahoo returned no statement, TTM or EPS evidence"
-    },
-    "ZATA.JK": {
-      "report": "Yahoo returned no statement, TTM or EPS evidence"
-    },
-    "ACRO.JK": {
-      "report": "Yahoo returned no statement, TTM or EPS evidence"
-    },
-    "AEGS.JK": {
-      "report": "Yahoo returned no statement, TTM or EPS evidence"
-    },
-    "AMMS.JK": {
-      "report": "Yahoo returned no statement, TTM or EPS evidence"
-    },
-    "AREA.JK": {
-      "report": "Yahoo returned no statement, TTM or EPS evidence"
-    },
-    "ARMY.JK": {
-      "fundamentals": "Yahoo returned no usable fundamental fields",
-      "profile": "Yahoo returned no company identity",
-      "daily": "Yahoo returned no price history",
-      "report": "Yahoo returned no statement, TTM or EPS evidence"
-    },
-    "ASPR.JK": {
-      "report": "Yahoo returned no statement, TTM or EPS evidence"
-    },
-    "AWAN.JK": {
-      "report": "Yahoo returned no statement, TTM or EPS evidence"
-    },
-    "AXIO.JK": {
-      "report": "Yahoo returned no statement, TTM or EPS evidence"
-    },
-    "BABY.JK": {
-      "report": "Yahoo returned no statement, TTM or EPS evidence"
-    },
-    "BAIK.JK": {
-      "report": "Yahoo returned no statement, TTM or EPS evidence"
-    },
-    "BATR.JK": {
-      "report": "Yahoo returned no statement, TTM or EPS evidence"
-    },
-    "BAUT.JK": {
-      "report": "Yahoo returned no statement, TTM or EPS evidence"
-    },
-    "BEER.JK": {
-      "report": "Yahoo returned no statement, TTM or EPS evidence"
-    },
     "BMBL.JK": {
       "report": "Yahoo returned no statement, TTM or EPS evidence"
     },
@@ -616,7 +568,54 @@
       "report": "Yahoo returned no statement, TTM or EPS evidence"
     },
     "WSKT.JK": {
+      "report": "Yahoo returned no statement, TTM or EPS evidence"
+    },
+    "YOII.JK": {
+      "report": "Yahoo returned no statement, TTM or EPS evidence"
+    },
+    "ZATA.JK": {
+      "report": "Yahoo returned no statement, TTM or EPS evidence"
+    },
+    "ACRO.JK": {
+      "report": "Yahoo returned no statement, TTM or EPS evidence"
+    },
+    "AEGS.JK": {
+      "report": "Yahoo returned no statement, TTM or EPS evidence"
+    },
+    "AMMS.JK": {
+      "report": "Yahoo returned no statement, TTM or EPS evidence"
+    },
+    "AREA.JK": {
+      "report": "Yahoo returned no statement, TTM or EPS evidence"
+    },
+    "ARMY.JK": {
       "fundamentals": "Yahoo returned no usable fundamental fields",
+      "profile": "Yahoo returned no company identity",
+      "daily": "Yahoo returned no price history",
+      "report": "Yahoo returned no statement, TTM or EPS evidence"
+    },
+    "ASPR.JK": {
+      "report": "Yahoo returned no statement, TTM or EPS evidence"
+    },
+    "AWAN.JK": {
+      "report": "Yahoo returned no statement, TTM or EPS evidence"
+    },
+    "AXIO.JK": {
+      "report": "Yahoo returned no statement, TTM or EPS evidence"
+    },
+    "BABY.JK": {
+      "report": "Yahoo returned no statement, TTM or EPS evidence"
+    },
+    "BAIK.JK": {
+      "report": "Yahoo returned no statement, TTM or EPS evidence"
+    },
+    "BATR.JK": {
+      "report": "Yahoo returned no statement, TTM or EPS evidence"
+    },
+    "BAUT.JK": {
+      "report": "Yahoo returned no statement, TTM or EPS evidence"
+    },
+    "BEER.JK": {
       "report": "Yahoo returned no statement, TTM or EPS evidence"
     }
   }

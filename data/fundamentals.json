@@ -92,7 +92,7 @@
     "pe_ttm": null,
     "pb_mrq": 0.87742037,
     "forward_pe": null,
-    "yield_ttm": 0.0728,
+    "yield_ttm": 0.0711,
     "dividend_ttm": 3.13,
     "yoy_quarter_revenue_growth": 0.192,
     "yoy_quarter_earnings_growth": -0.39
@@ -988,7 +988,7 @@
     "pe_ttm": null,
     "pb_mrq": 3.7029672,
     "forward_pe": null,
-    "yield_ttm": 0.25,
+    "yield_ttm": 0.26,
     "dividend_ttm": 0.64,
     "yoy_quarter_revenue_growth": 0.461,
     "yoy_quarter_earnings_growth": 0.259
@@ -1128,7 +1128,7 @@
     "pe_ttm": null,
     "pb_mrq": 1.5818249,
     "forward_pe": null,
-    "yield_ttm": 0.0795,
+    "yield_ttm": 0.0805,
     "dividend_ttm": 12.0,
     "yoy_quarter_revenue_growth": 0.322,
     "yoy_quarter_earnings_growth": 1.084
@@ -1226,7 +1226,7 @@
     "pe_ttm": null,
     "pb_mrq": 1.4896177,
     "forward_pe": null,
-    "yield_ttm": 0.012199999999999999,
+    "yield_ttm": 0.0121,
     "dividend_ttm": 2.2,
     "yoy_quarter_revenue_growth": -0.08,
     "yoy_quarter_earnings_growth": 0.535
@@ -1962,14 +1962,14 @@
   {
     "symbol": "BLES.JK",
     "company_name": "PT Superior Prima Sukses Tbk",
-    "market_cap": 1742480474112,
+    "market_cap": 1706919591936,
     "roe_ttm": 0.25849,
     "roa_ttm": 0.12909001,
-    "pe_ttm": 5.4520164,
-    "pb_mrq": 1.2556376,
+    "pe_ttm": 5.3407507,
+    "pb_mrq": 1.2300123,
     "forward_pe": null,
-    "yield_ttm": 0.95,
-    "dividend_ttm": 1.89,
+    "yield_ttm": 0.062400000000000004,
+    "dividend_ttm": 11.99,
     "yoy_quarter_revenue_growth": 0.28,
     "yoy_quarter_earnings_growth": 2.381
   },
@@ -2850,7 +2850,7 @@
     "pe_ttm": null,
     "pb_mrq": 1.7995808,
     "forward_pe": null,
-    "yield_ttm": 0.25,
+    "yield_ttm": 0.2,
     "dividend_ttm": 1.0,
     "yoy_quarter_revenue_growth": 0.142,
     "yoy_quarter_earnings_growth": 0.259
@@ -2990,7 +2990,7 @@
     "pe_ttm": null,
     "pb_mrq": 0.6292135,
     "forward_pe": null,
-    "yield_ttm": 0.77,
+    "yield_ttm": 0.79,
     "dividend_ttm": 0.33,
     "yoy_quarter_revenue_growth": 0.089,
     "yoy_quarter_earnings_growth": 3.619
@@ -3284,7 +3284,7 @@
     "pe_ttm": null,
     "pb_mrq": 1.5506219,
     "forward_pe": null,
-    "yield_ttm": 0.0102,
+    "yield_ttm": 0.0103,
     "dividend_ttm": 2.0,
     "yoy_quarter_revenue_growth": 0.414,
     "yoy_quarter_earnings_growth": -0.543
@@ -3298,7 +3298,7 @@
     "pe_ttm": null,
     "pb_mrq": 1.1436183,
     "forward_pe": null,
-    "yield_ttm": 0.35,
+    "yield_ttm": 0.36,
     "dividend_ttm": 0.33,
     "yoy_quarter_revenue_growth": 0.023,
     "yoy_quarter_earnings_growth": null
@@ -3830,7 +3830,7 @@
     "pe_ttm": null,
     "pb_mrq": 0.9186013,
     "forward_pe": null,
-    "yield_ttm": 0.0252,
+    "yield_ttm": 0.0248,
     "dividend_ttm": 3.0,
     "yoy_quarter_revenue_growth": 0.018,
     "yoy_quarter_earnings_growth": -0.197
@@ -5258,7 +5258,7 @@
     "pe_ttm": null,
     "pb_mrq": 1.1141489,
     "forward_pe": null,
-    "yield_ttm": 0.32,
+    "yield_ttm": 0.33,
     "dividend_ttm": 0.43,
     "yoy_quarter_revenue_growth": 0.06,
     "yoy_quarter_earnings_growth": 0.142
@@ -6910,7 +6910,7 @@
     "pe_ttm": null,
     "pb_mrq": 2.0488575,
     "forward_pe": null,
-    "yield_ttm": 0.030299999999999997,
+    "yield_ttm": 0.0308,
     "dividend_ttm": 2.0,
     "yoy_quarter_revenue_growth": 0.532,
     "yoy_quarter_earnings_growth": 1.029
@@ -9066,7 +9066,7 @@
     "pe_ttm": null,
     "pb_mrq": 1.1798884,
     "forward_pe": null,
-    "yield_ttm": 0.032,
+    "yield_ttm": 0.0317,
     "dividend_ttm": 7.55,
     "yoy_quarter_revenue_growth": -0.05,
     "yoy_quarter_earnings_growth": -0.687
@@ -9078,7 +9078,7 @@
     "roe_ttm": 0.01541,
     "roa_ttm": -0.01212,
     "pe_ttm": null,
-    "pb_mrq": 0.70023215,
+    "pb_mrq": 0.70289373,
     "forward_pe": null,
     "yield_ttm": 0.0,
     "dividend_ttm": null,
@@ -9304,7 +9304,7 @@
     "pe_ttm": null,
     "pb_mrq": 1.0413811,
     "forward_pe": null,
-    "yield_ttm": 0.028300000000000002,
+    "yield_ttm": 0.0279,
     "dividend_ttm": 2.12,
     "yoy_quarter_revenue_growth": 0.198,
     "yoy_quarter_earnings_growth": -0.052
@@ -10158,7 +10158,7 @@
     "pe_ttm": null,
     "pb_mrq": 1.2786877,
     "forward_pe": null,
-    "yield_ttm": 0.0565,
+    "yield_ttm": 0.055999999999999994,
     "dividend_ttm": 6.5,
     "yoy_quarter_revenue_growth": 0.816,
     "yoy_quarter_earnings_growth": 0.166
@@ -10508,7 +10508,7 @@
     "pe_ttm": null,
     "pb_mrq": 0.86673,
     "forward_pe": null,
-    "yield_ttm": 0.0172,
+    "yield_ttm": 0.0175,
     "dividend_ttm": 1.1,
     "yoy_quarter_revenue_growth": 0.122,
     "yoy_quarter_earnings_growth": -0.852
@@ -11866,7 +11866,7 @@
     "pe_ttm": null,
     "pb_mrq": 1.392417,
     "forward_pe": null,
-    "yield_ttm": 0.0291,
+    "yield_ttm": 0.030299999999999997,
     "dividend_ttm": 2.24,
     "yoy_quarter_revenue_growth": 0.307,
     "yoy_quarter_earnings_growth": 0.585
@@ -12874,7 +12874,7 @@
     "pe_ttm": null,
     "pb_mrq": 0.66450703,
     "forward_pe": null,
-    "yield_ttm": 0.0421,
+    "yield_ttm": 0.0373,
     "dividend_ttm": 3.28,
     "yoy_quarter_revenue_growth": 0.119,
     "yoy_quarter_earnings_growth": 0.233
@@ -13302,16 +13302,16 @@
   {
     "symbol": "WSKT.JK",
     "company_name": "PT Waskita Karya (Persero) Tbk",
-    "market_cap": 5818975017232,
-    "roe_ttm": -2.38780097078866,
-    "roa_ttm": -0.054416588474207,
-    "pe_ttm": -1.57065615389306,
-    "pb_mrq": -1.96957426707224,
+    "market_cap": null,
+    "roe_ttm": -1.53571,
+    "roa_ttm": 0.00113,
+    "pe_ttm": null,
+    "pb_mrq": null,
     "forward_pe": null,
-    "yield_ttm": null,
+    "yield_ttm": 0.0,
     "dividend_ttm": null,
-    "yoy_quarter_revenue_growth": 0.613102543593906,
-    "yoy_quarter_earnings_growth": -0.385014059623663
+    "yoy_quarter_revenue_growth": 0.47,
+    "yoy_quarter_earnings_growth": null
   },
   {
     "symbol": "WTON.JK",
