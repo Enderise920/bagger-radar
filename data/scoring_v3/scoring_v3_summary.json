@@ -1,9 +1,9 @@
 {
   "companies": 962,
   "bagger_scored": 860,
-  "mean_bagger": 48.47324045716613,
-  "evidence_high": 242,
-  "evidence_medium": 189,
+  "mean_bagger": 48.474917878657685,
+  "evidence_high": 241,
+  "evidence_medium": 190,
   "evidence_low": 429,
   "evidence_insufficient": 102,
   "dividend_scored": 883

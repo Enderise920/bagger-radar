@@ -4048,7 +4048,7 @@
   {
     "symbol": "ELIT.JK",
     "company_name": "PT Data Sinergitama Jaya Tbk",
-    "market_cap": 341373321216,
+    "market_cap": 342051225600,
     "roe_ttm": 0.20121,
     "roa_ttm": 0.057930004,
     "pe_ttm": null,
@@ -4062,16 +4062,16 @@
   {
     "symbol": "ELPI.JK",
     "company_name": "PT Pelayaran Nasional Ekalya Purnamasari Tbk",
-    "market_cap": 3828816543744,
+    "market_cap": 3961299402752,
     "roe_ttm": 0.034849998,
-    "roa_ttm": 0.019,
-    "pe_ttm": 26.534655,
-    "pb_mrq": 1.1272693,
+    "roa_ttm": 0.019129999,
+    "pe_ttm": 32.55086,
+    "pb_mrq": 1.1665274,
     "forward_pe": null,
-    "yield_ttm": 0.0354,
+    "yield_ttm": 0.0342,
     "dividend_ttm": 14.21,
     "yoy_quarter_revenue_growth": 0.119,
-    "yoy_quarter_earnings_growth": -0.601
+    "yoy_quarter_earnings_growth": -0.602
   },
   {
     "symbol": "ELSA.JK",
@@ -5112,7 +5112,7 @@
   {
     "symbol": "HAJJ.JK",
     "company_name": "PT Arsy Buana Travelindo Tbk",
-    "market_cap": 259195404288,
+    "market_cap": 259192094720,
     "roe_ttm": -0.09559,
     "roa_ttm": -0.01316,
     "pe_ttm": null,
@@ -6148,7 +6148,7 @@
   {
     "symbol": "ISAP.JK",
     "company_name": "PT Isra Presisi Indonesia Tbk",
-    "market_cap": 68346540032,
+    "market_cap": 68346544128,
     "roe_ttm": 0.01879,
     "roa_ttm": 0.01492,
     "pe_ttm": null,
@@ -6736,7 +6736,7 @@
   {
     "symbol": "KING.JK",
     "company_name": "PT Hoffmen Cleanindo Tbk",
-    "market_cap": 390228541440,
+    "market_cap": 390427803648,
     "roe_ttm": 0.04935,
     "roa_ttm": 0.022449998,
     "pe_ttm": null,
@@ -7548,7 +7548,7 @@
   {
     "symbol": "MANG.JK",
     "company_name": "PT Manggung Polahraya Tbk",
-    "market_cap": 202068443136,
+    "market_cap": 202068459520,
     "roe_ttm": -0.08808,
     "roa_ttm": -0.038310003,
     "pe_ttm": null,
@@ -8409,7 +8409,7 @@
     "pb_mrq": 4.6395884,
     "forward_pe": null,
     "yield_ttm": 0.0,
-    "dividend_ttm": 1.0,
+    "dividend_ttm": null,
     "yoy_quarter_revenue_growth": -0.132,
     "yoy_quarter_earnings_growth": null
   },
@@ -12560,7 +12560,7 @@
   {
     "symbol": "TRON.JK",
     "company_name": "PT Teknologi Karya Digital Nusa Tbk",
-    "market_cap": 191836356608,
+    "market_cap": 191750012928,
     "roe_ttm": -0.025179999,
     "roa_ttm": 0.003,
     "pe_ttm": null,
@@ -12872,7 +12872,7 @@
     "roe_ttm": 0.04671,
     "roa_ttm": 0.032360002,
     "pe_ttm": null,
-    "pb_mrq": 0.66450703,
+    "pb_mrq": 0.6560163,
     "forward_pe": null,
     "yield_ttm": 0.0373,
     "dividend_ttm": 3.28,

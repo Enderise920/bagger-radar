@@ -8174,14 +8174,14 @@
   "ELPI.JK": {
     "symbol": "ELPI.JK",
     "observations": 240,
-    "average_volume": 2169011.21,
-    "median_volume": 1350899.0,
+    "average_volume": 2084143.3,
+    "median_volume": 1281000.0,
     "trading_day_ratio": 0.9792,
-    "zero_return_ratio": 0.1,
-    "recent_zero_return_ratio": 0.1,
-    "unique_price_ratio": 0.6208,
-    "liquidity_state": "ACTIVE",
-    "momentum_evidence": "GOOD"
+    "zero_return_ratio": 0.1375,
+    "recent_zero_return_ratio": 0.4,
+    "unique_price_ratio": 0.6375,
+    "liquidity_state": "CAUTION",
+    "momentum_evidence": "MODERATE"
   },
   "ELSA.JK": {
     "symbol": "ELSA.JK",

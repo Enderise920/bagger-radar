@@ -6811,13 +6811,13 @@
   },
   "ELPI.JK": {
     "symbol": "ELPI.JK",
-    "volatility_20d": 0.045773918849966976,
-    "volatility_60d": 0.041683730680859316,
-    "max_drawdown_60d": -0.4736842105263158,
-    "zero_return_ratio_20d": 0.1,
-    "unique_price_ratio_20d": 0.75,
-    "max_daily_gain_20d": 0.06435643564356441,
-    "max_daily_loss_20d": -0.14901960784313728
+    "volatility_20d": 0.01044363460172011,
+    "volatility_60d": 0.029509831153003457,
+    "max_drawdown_60d": -0.3162393162393162,
+    "zero_return_ratio_20d": 0.4,
+    "unique_price_ratio_20d": 0.45,
+    "max_daily_gain_20d": 0.034482758620689724,
+    "max_daily_loss_20d": -0.014084507042253502
   },
   "ELSA.JK": {
     "symbol": "ELSA.JK",
