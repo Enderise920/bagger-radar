@@ -149,10 +149,10 @@
     "return_60d": -0.30000000000000004,
     "price_vs_ma20": -0.2149532710280374,
     "price_vs_ma60": -0.18552036199095023,
-    "raw_momentum_score": 29.97,
+    "raw_momentum_score": 30.0,
     "momentum_evidence": "LIMITED",
     "evidence_adjustment": 0.75,
-    "momentum_score": 22.48,
+    "momentum_score": 22.5,
     "liquidity_state": "LOW_ACTIVITY"
   },
   "BIKA.JK": {
@@ -293,10 +293,10 @@
     "return_60d": -0.275,
     "price_vs_ma20": -0.011925042589437829,
     "price_vs_ma60": -0.16326039913440726,
-    "raw_momentum_score": 48.97,
+    "raw_momentum_score": 49.0,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 44.08,
+    "momentum_score": 44.1,
     "liquidity_state": "CAUTION"
   },
   "BIMA.JK": {
@@ -317,10 +317,10 @@
     "return_60d": 0.18604651162790709,
     "price_vs_ma20": -0.31726907630522094,
     "price_vs_ma60": -0.12396221013455488,
-    "raw_momentum_score": 38.82,
+    "raw_momentum_score": 38.84,
     "momentum_evidence": "LIMITED",
     "evidence_adjustment": 0.75,
-    "momentum_score": 29.11,
+    "momentum_score": 29.13,
     "liquidity_state": "LOW_ACTIVITY"
   },
   "TAYS.JK": {
@@ -413,10 +413,10 @@
     "return_60d": -0.33999999999999997,
     "price_vs_ma20": -0.15708812260536398,
     "price_vs_ma60": -0.2647604901596732,
-    "raw_momentum_score": 22.92,
+    "raw_momentum_score": 22.95,
     "momentum_evidence": "LIMITED",
     "evidence_adjustment": 0.75,
-    "momentum_score": 17.19,
+    "momentum_score": 17.21,
     "liquidity_state": "LOW_ACTIVITY"
   },
   "TELE.JK": {
@@ -437,10 +437,10 @@
     "return_60d": -0.2698412698412699,
     "price_vs_ma20": -0.2514239218877137,
     "price_vs_ma60": -0.29501915708812265,
-    "raw_momentum_score": 17.05,
+    "raw_momentum_score": 17.13,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 15.35,
+    "momentum_score": 15.42,
     "liquidity_state": "CAUTION"
   },
   "LMAX.JK": {
@@ -449,10 +449,10 @@
     "return_60d": -0.33333333333333337,
     "price_vs_ma20": -0.03520208604954367,
     "price_vs_ma60": -0.08472479901051322,
-    "raw_momentum_score": 60.16,
+    "raw_momentum_score": 60.18,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 60.16,
+    "momentum_score": 60.18,
     "liquidity_state": "ACTIVE"
   },
   "LOPI.JK": {
@@ -461,10 +461,10 @@
     "return_60d": -0.2786885245901639,
     "price_vs_ma20": 0.01969872537659323,
     "price_vs_ma60": -0.0225842280636801,
-    "raw_momentum_score": 73.74,
+    "raw_momentum_score": 73.76,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 73.74,
+    "momentum_score": 73.76,
     "liquidity_state": "ACTIVE"
   },
   "BOSS.JK": {
@@ -497,10 +497,10 @@
     "return_60d": -0.31775700934579443,
     "price_vs_ma20": -0.05440414507772029,
     "price_vs_ma60": -0.22381711855396058,
-    "raw_momentum_score": 36.76,
+    "raw_momentum_score": 36.79,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 36.76,
+    "momentum_score": 36.79,
     "liquidity_state": "ACTIVE"
   },
   "INCF.JK": {
@@ -545,10 +545,10 @@
     "return_60d": -0.3033707865168539,
     "price_vs_ma20": -0.08554572271386429,
     "price_vs_ma60": -0.22965417270656452,
-    "raw_momentum_score": 31.79,
+    "raw_momentum_score": 31.82,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 28.61,
+    "momentum_score": 28.63,
     "liquidity_state": "CAUTION"
   },
   "TNCA.JK": {
@@ -557,10 +557,10 @@
     "return_60d": -0.24096385542168675,
     "price_vs_ma20": -0.11640953716690039,
     "price_vs_ma60": -0.2246949030868629,
-    "raw_momentum_score": 29.53,
+    "raw_momentum_score": 29.55,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 29.53,
+    "momentum_score": 29.55,
     "liquidity_state": "ACTIVE"
   },
   "MENN.JK": {
@@ -581,10 +581,10 @@
     "return_60d": -0.4423076923076923,
     "price_vs_ma20": -0.14327917282127034,
     "price_vs_ma60": -0.32163742690058483,
-    "raw_momentum_score": 18.03,
+    "raw_momentum_score": 18.08,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 16.22,
+    "momentum_score": 16.27,
     "liquidity_state": "CAUTION"
   },
   "KOIN.JK": {
@@ -629,10 +629,10 @@
     "return_60d": -0.48344370860927155,
     "price_vs_ma20": -0.16083916083916083,
     "price_vs_ma60": -0.3335232127598975,
-    "raw_momentum_score": 17.66,
+    "raw_momentum_score": 17.71,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 17.66,
+    "momentum_score": 17.71,
     "liquidity_state": "ACTIVE"
   },
   "KJEN.JK": {
@@ -641,10 +641,10 @@
     "return_60d": -0.39751552795031053,
     "price_vs_ma20": -0.1554201131911188,
     "price_vs_ma60": -0.33011049723756913,
-    "raw_momentum_score": 15.89,
+    "raw_momentum_score": 15.95,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 15.89,
+    "momentum_score": 15.95,
     "liquidity_state": "ACTIVE"
   },
   "POLY.JK": {
@@ -689,10 +689,10 @@
     "return_60d": -0.29059829059829057,
     "price_vs_ma20": -0.06373378454596734,
     "price_vs_ma60": -0.21040114158871093,
-    "raw_momentum_score": 35.29,
+    "raw_momentum_score": 35.32,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 31.76,
+    "momentum_score": 31.78,
     "liquidity_state": "CAUTION"
   },
   "BCIP.JK": {
@@ -713,10 +713,10 @@
     "return_60d": -0.3653846153846154,
     "price_vs_ma20": -0.051724137931034364,
     "price_vs_ma60": -0.16243654822335019,
-    "raw_momentum_score": 48.68,
+    "raw_momentum_score": 48.71,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 48.68,
+    "momentum_score": 48.71,
     "liquidity_state": "ACTIVE"
   },
   "FLMC.JK": {
@@ -749,10 +749,10 @@
     "return_60d": -0.37142857142857144,
     "price_vs_ma20": -0.19561243144424134,
     "price_vs_ma60": -0.34032983508245873,
-    "raw_momentum_score": 13.95,
+    "raw_momentum_score": 14.0,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 12.55,
+    "momentum_score": 12.6,
     "liquidity_state": "CAUTION"
   },
   "JAST.JK": {
@@ -785,10 +785,10 @@
     "return_60d": -0.21052631578947367,
     "price_vs_ma20": -0.2193308550185874,
     "price_vs_ma60": -0.3350923482849604,
-    "raw_momentum_score": 18.37,
+    "raw_momentum_score": 18.39,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 18.37,
+    "momentum_score": 18.39,
     "liquidity_state": "ACTIVE"
   },
   "MIRA.JK": {
@@ -797,10 +797,10 @@
     "return_60d": -0.3571428571428571,
     "price_vs_ma20": -0.11980440097799505,
     "price_vs_ma60": -0.24475524475524468,
-    "raw_momentum_score": 23.53,
+    "raw_momentum_score": 23.55,
     "momentum_evidence": "LIMITED",
     "evidence_adjustment": 0.75,
-    "momentum_score": 17.64,
+    "momentum_score": 17.66,
     "liquidity_state": "LOW_ACTIVITY"
   },
   "IBFN.JK": {
@@ -821,10 +821,10 @@
     "return_60d": -0.2272727272727273,
     "price_vs_ma20": -0.06593406593406592,
     "price_vs_ma60": -0.10839160839160833,
-    "raw_momentum_score": 52.97,
+    "raw_momentum_score": 53.0,
     "momentum_evidence": "LIMITED",
     "evidence_adjustment": 0.75,
-    "momentum_score": 39.73,
+    "momentum_score": 39.75,
     "liquidity_state": "LOW_ACTIVITY"
   },
   "OLIV.JK": {
@@ -845,10 +845,10 @@
     "return_60d": -0.41052631578947374,
     "price_vs_ma20": -0.15726109857035364,
     "price_vs_ma60": -0.3358371219608618,
-    "raw_momentum_score": 14.79,
+    "raw_momentum_score": 14.84,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 14.79,
+    "momentum_score": 14.84,
     "liquidity_state": "ACTIVE"
   },
   "DPNS.JK": {
@@ -929,10 +929,10 @@
     "return_60d": -0.43200000000000005,
     "price_vs_ma20": -0.15020945541591857,
     "price_vs_ma60": -0.31872701103470336,
-    "raw_momentum_score": 18.13,
+    "raw_momentum_score": 18.18,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 18.13,
+    "momentum_score": 18.18,
     "liquidity_state": "ACTIVE"
   },
   "ZBRA.JK": {
@@ -965,10 +965,10 @@
     "return_60d": -0.2622950819672131,
     "price_vs_ma20": -0.038461538461538436,
     "price_vs_ma60": -0.14880201765447665,
-    "raw_momentum_score": 47.55,
+    "raw_momentum_score": 47.58,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 42.8,
+    "momentum_score": 42.82,
     "liquidity_state": "CAUTION"
   },
   "KUAS.JK": {
@@ -977,10 +977,10 @@
     "return_60d": -0.3977272727272727,
     "price_vs_ma20": -0.09324208725406335,
     "price_vs_ma60": -0.22834263528269838,
-    "raw_momentum_score": 35.11,
+    "raw_momentum_score": 35.13,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 31.59,
+    "momentum_score": 31.62,
     "liquidity_state": "CAUTION"
   },
   "PMMP.JK": {
@@ -1001,10 +1001,10 @@
     "return_60d": -0.5492957746478873,
     "price_vs_ma20": -0.1048951048951049,
     "price_vs_ma60": -0.3937480265235238,
-    "raw_momentum_score": 16.89,
+    "raw_momentum_score": 16.95,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 15.21,
+    "momentum_score": 15.25,
     "liquidity_state": "CAUTION"
   },
   "KKES.JK": {
@@ -1013,10 +1013,10 @@
     "return_60d": -0.32727272727272727,
     "price_vs_ma20": -0.17133258678611418,
     "price_vs_ma60": -0.32420091324200917,
-    "raw_momentum_score": 17.97,
+    "raw_momentum_score": 18.03,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 16.18,
+    "momentum_score": 16.22,
     "liquidity_state": "CAUTION"
   },
   "WINR.JK": {
@@ -1025,10 +1025,10 @@
     "return_60d": -0.37037037037037035,
     "price_vs_ma20": -0.15632754342431754,
     "price_vs_ma60": -0.27142857142857135,
-    "raw_momentum_score": 17.71,
+    "raw_momentum_score": 17.74,
     "momentum_evidence": "LIMITED",
     "evidence_adjustment": 0.75,
-    "momentum_score": 13.28,
+    "momentum_score": 13.3,
     "liquidity_state": "LOW_ACTIVITY"
   },
   "ASBI.JK": {
@@ -1061,10 +1061,10 @@
     "return_60d": -0.3173076923076923,
     "price_vs_ma20": -0.1404358353510895,
     "price_vs_ma60": -0.23090810615634583,
-    "raw_momentum_score": 27.82,
+    "raw_momentum_score": 27.84,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 25.03,
+    "momentum_score": 25.06,
     "liquidity_state": "CAUTION"
   },
   "GEMA.JK": {
@@ -1085,10 +1085,10 @@
     "return_60d": -0.3076923076923077,
     "price_vs_ma20": -0.10308315166614768,
     "price_vs_ma60": -0.2346532022322615,
-    "raw_momentum_score": 28.95,
+    "raw_momentum_score": 28.97,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 28.95,
+    "momentum_score": 28.97,
     "liquidity_state": "ACTIVE"
   },
   "OILS.JK": {
@@ -1097,10 +1097,10 @@
     "return_60d": -0.27586206896551724,
     "price_vs_ma20": -0.03581267217630857,
     "price_vs_ma60": -0.2013184584178499,
-    "raw_momentum_score": 45.13,
+    "raw_momentum_score": 45.16,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 45.13,
+    "momentum_score": 45.16,
     "liquidity_state": "ACTIVE"
   },
   "PTIS.JK": {
@@ -1109,10 +1109,10 @@
     "return_60d": -0.28195488721804507,
     "price_vs_ma20": 0.016227720138334734,
     "price_vs_ma60": -0.1600087957194165,
-    "raw_momentum_score": 57.47,
+    "raw_momentum_score": 57.5,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 57.47,
+    "momentum_score": 57.5,
     "liquidity_state": "ACTIVE"
   },
   "NANO.JK": {
@@ -1133,10 +1133,10 @@
     "return_60d": -0.33333333333333337,
     "price_vs_ma20": -0.1341991341991342,
     "price_vs_ma60": -0.26108374384236455,
-    "raw_momentum_score": 21.66,
+    "raw_momentum_score": 21.68,
     "momentum_evidence": "INSUFFICIENT",
     "evidence_adjustment": 0.5,
-    "momentum_score": 10.83,
+    "momentum_score": 10.84,
     "liquidity_state": "STALE"
   },
   "IDEA.JK": {
@@ -1157,10 +1157,10 @@
     "return_60d": -0.2909090909090909,
     "price_vs_ma20": -0.052247873633049835,
     "price_vs_ma60": -0.13429522752497225,
-    "raw_momentum_score": 48.21,
+    "raw_momentum_score": 48.24,
     "momentum_evidence": "LIMITED",
     "evidence_adjustment": 0.75,
-    "momentum_score": 36.16,
+    "momentum_score": 36.18,
     "liquidity_state": "LOW_ACTIVITY"
   },
   "MANG.JK": {
@@ -1181,10 +1181,10 @@
     "return_60d": -0.359375,
     "price_vs_ma20": -0.027283511269276306,
     "price_vs_ma60": -0.2173083041679924,
-    "raw_momentum_score": 40.21,
+    "raw_momentum_score": 40.24,
     "momentum_evidence": "LIMITED",
     "evidence_adjustment": 0.75,
-    "momentum_score": 30.16,
+    "momentum_score": 30.18,
     "liquidity_state": "LOW_ACTIVITY"
   },
   "ZYRX.JK": {
@@ -1205,10 +1205,10 @@
     "return_60d": -0.2564102564102564,
     "price_vs_ma20": -0.14074074074074072,
     "price_vs_ma60": -0.20311426608655825,
-    "raw_momentum_score": 32.29,
+    "raw_momentum_score": 32.32,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 29.06,
+    "momentum_score": 29.08,
     "liquidity_state": "CAUTION"
   },
   "PPRI.JK": {
@@ -1217,10 +1217,10 @@
     "return_60d": -0.5410958904109588,
     "price_vs_ma20": -0.04217298070050035,
     "price_vs_ma60": -0.30196214620593853,
-    "raw_momentum_score": 34.79,
+    "raw_momentum_score": 34.84,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 34.79,
+    "momentum_score": 34.84,
     "liquidity_state": "ACTIVE"
   },
   "GLOB.JK": {
@@ -1253,10 +1253,10 @@
     "return_60d": -0.30379746835443033,
     "price_vs_ma20": -0.06382978723404253,
     "price_vs_ma60": -0.16158536585365846,
-    "raw_momentum_score": 46.61,
+    "raw_momentum_score": 46.63,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 46.61,
+    "momentum_score": 46.63,
     "liquidity_state": "ACTIVE"
   },
   "FIRE.JK": {
@@ -1265,10 +1265,10 @@
     "return_60d": -0.2727272727272727,
     "price_vs_ma20": -0.08151549942594716,
     "price_vs_ma60": -0.24504561182761875,
-    "raw_momentum_score": 31.66,
+    "raw_momentum_score": 31.68,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 31.66,
+    "momentum_score": 31.68,
     "liquidity_state": "ACTIVE"
   },
   "HOTL.JK": {
@@ -1289,10 +1289,10 @@
     "return_60d": -0.40705128205128205,
     "price_vs_ma20": -0.13227016885553466,
     "price_vs_ma60": -0.2678100263852242,
-    "raw_momentum_score": 21.61,
+    "raw_momentum_score": 21.63,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 21.61,
+    "momentum_score": 21.63,
     "liquidity_state": "ACTIVE"
   },
   "NPGF.JK": {
@@ -1301,10 +1301,10 @@
     "return_60d": -0.27586206896551724,
     "price_vs_ma20": 0.0035842293906809264,
     "price_vs_ma60": -0.16027990669776737,
-    "raw_momentum_score": 57.66,
+    "raw_momentum_score": 57.68,
     "momentum_evidence": "LIMITED",
     "evidence_adjustment": 0.75,
-    "momentum_score": 43.24,
+    "momentum_score": 43.26,
     "liquidity_state": "LOW_ACTIVITY"
   },
   "IPAC.JK": {
@@ -1337,10 +1337,10 @@
     "return_60d": -0.5641025641025641,
     "price_vs_ma20": -0.20653442240373399,
     "price_vs_ma60": -0.4334906970286032,
-    "raw_momentum_score": 7.42,
+    "raw_momentum_score": 7.5,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 6.68,
+    "momentum_score": 6.75,
     "liquidity_state": "CAUTION"
   },
   "LPIN.JK": {
@@ -1409,10 +1409,10 @@
     "return_60d": -0.29166666666666663,
     "price_vs_ma20": -0.184652278177458,
     "price_vs_ma60": -0.298165137614679,
-    "raw_momentum_score": 17.21,
+    "raw_momentum_score": 17.26,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 15.49,
+    "momentum_score": 15.54,
     "liquidity_state": "CAUTION"
   },
   "CAKK.JK": {
@@ -1433,10 +1433,10 @@
     "return_60d": -0.3697183098591549,
     "price_vs_ma20": -0.14782194715543928,
     "price_vs_ma60": -0.2827088759767582,
-    "raw_momentum_score": 24.92,
+    "raw_momentum_score": 24.95,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 24.92,
+    "momentum_score": 24.95,
     "liquidity_state": "ACTIVE"
   },
   "CINT.JK": {
@@ -1457,10 +1457,10 @@
     "return_60d": -0.2831858407079646,
     "price_vs_ma20": -0.06385437734758748,
     "price_vs_ma60": -0.19382931077382426,
-    "raw_momentum_score": 37.42,
+    "raw_momentum_score": 37.45,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 37.42,
+    "momentum_score": 37.45,
     "liquidity_state": "ACTIVE"
   },
   "BAUT.JK": {
@@ -1469,10 +1469,10 @@
     "return_60d": -0.30000000000000004,
     "price_vs_ma20": -0.06666666666666665,
     "price_vs_ma60": -0.17268548916611948,
-    "raw_momentum_score": 42.16,
+    "raw_momentum_score": 42.18,
     "momentum_evidence": "LIMITED",
     "evidence_adjustment": 0.75,
-    "momentum_score": 31.62,
+    "momentum_score": 31.64,
     "liquidity_state": "LOW_ACTIVITY"
   },
   "LION.JK": {
@@ -1481,10 +1481,10 @@
     "return_60d": -0.3160919540229885,
     "price_vs_ma20": -0.06188411509657066,
     "price_vs_ma60": -0.24699430499894537,
-    "raw_momentum_score": 36.45,
+    "raw_momentum_score": 36.47,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 36.45,
+    "momentum_score": 36.47,
     "liquidity_state": "ACTIVE"
   },
   "KBLV.JK": {
@@ -1493,10 +1493,10 @@
     "return_60d": -0.5394736842105263,
     "price_vs_ma20": -0.17743830787309045,
     "price_vs_ma60": -0.37453462397617276,
-    "raw_momentum_score": 11.95,
+    "raw_momentum_score": 12.0,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 11.95,
+    "momentum_score": 12.0,
     "liquidity_state": "ACTIVE"
   },
   "DFAM.JK": {
@@ -1505,10 +1505,10 @@
     "return_60d": -0.26249999999999996,
     "price_vs_ma20": -0.04453441295546556,
     "price_vs_ma60": -0.21280853902601737,
-    "raw_momentum_score": 42.0,
+    "raw_momentum_score": 42.03,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 37.8,
+    "momentum_score": 37.82,
     "liquidity_state": "CAUTION"
   },
   "NTBK.JK": {
@@ -1517,10 +1517,10 @@
     "return_60d": -0.5529411764705883,
     "price_vs_ma20": -0.2592592592592592,
     "price_vs_ma60": -0.44700460829493094,
-    "raw_momentum_score": 6.03,
+    "raw_momentum_score": 6.11,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 6.03,
+    "momentum_score": 6.11,
     "liquidity_state": "ACTIVE"
   },
   "ACRO.JK": {
@@ -1589,10 +1589,10 @@
     "return_60d": -0.38095238095238093,
     "price_vs_ma20": -0.156148575549946,
     "price_vs_ma60": -0.2858596134282808,
-    "raw_momentum_score": 18.92,
+    "raw_momentum_score": 18.95,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 18.92,
+    "momentum_score": 18.95,
     "liquidity_state": "ACTIVE"
   },
   "TIRA.JK": {
@@ -1601,10 +1601,10 @@
     "return_60d": -0.36986301369863017,
     "price_vs_ma20": -0.0353023418385181,
     "price_vs_ma60": -0.21605756485514105,
-    "raw_momentum_score": 43.32,
+    "raw_momentum_score": 43.34,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 43.32,
+    "momentum_score": 43.34,
     "liquidity_state": "ACTIVE"
   },
   "BEBS.JK": {
@@ -1661,10 +1661,10 @@
     "return_60d": -0.26206896551724135,
     "price_vs_ma20": -0.10385259631490795,
     "price_vs_ma60": -0.207700851536468,
-    "raw_momentum_score": 33.0,
+    "raw_momentum_score": 33.03,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 33.0,
+    "momentum_score": 33.03,
     "liquidity_state": "ACTIVE"
   },
   "TAMA.JK": {
@@ -1673,10 +1673,10 @@
     "return_60d": -0.6468253968253967,
     "price_vs_ma20": -0.36722360469249915,
     "price_vs_ma60": -0.5235120906576247,
-    "raw_momentum_score": 1.92,
+    "raw_momentum_score": 1.97,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 1.92,
+    "momentum_score": 1.97,
     "liquidity_state": "ACTIVE"
   },
   "MCAS.JK": {
@@ -1685,10 +1685,10 @@
     "return_60d": -0.4096774193548387,
     "price_vs_ma20": -0.09473163492456105,
     "price_vs_ma60": -0.26045665791068895,
-    "raw_momentum_score": 23.32,
+    "raw_momentum_score": 23.34,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 23.32,
+    "momentum_score": 23.34,
     "liquidity_state": "ACTIVE"
   },
   "SAGE.JK": {
@@ -1745,10 +1745,10 @@
     "return_60d": -0.49193548387096775,
     "price_vs_ma20": -0.17539267015706816,
     "price_vs_ma60": -0.3559379792128131,
-    "raw_momentum_score": 13.61,
+    "raw_momentum_score": 13.66,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 13.61,
+    "momentum_score": 13.66,
     "liquidity_state": "ACTIVE"
   },
   "PEHA.JK": {
@@ -1781,10 +1781,10 @@
     "return_60d": -0.625668449197861,
     "price_vs_ma20": -0.13205207687538756,
     "price_vs_ma60": -0.4186046511627908,
-    "raw_momentum_score": 11.58,
+    "raw_momentum_score": 11.63,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 11.58,
+    "momentum_score": 11.63,
     "liquidity_state": "ACTIVE"
   },
   "INOV.JK": {
@@ -1829,10 +1829,10 @@
     "return_60d": -0.3717948717948718,
     "price_vs_ma20": -0.1327433628318584,
     "price_vs_ma60": -0.2825768667642752,
-    "raw_momentum_score": 21.87,
+    "raw_momentum_score": 21.89,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 19.68,
+    "momentum_score": 19.71,
     "liquidity_state": "CAUTION"
   },
   "ASHA.JK": {
@@ -1841,10 +1841,10 @@
     "return_60d": -0.43333333333333335,
     "price_vs_ma20": -0.11111111111111116,
     "price_vs_ma60": -0.2941176470588235,
-    "raw_momentum_score": 23.37,
+    "raw_momentum_score": 23.42,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 21.03,
+    "momentum_score": 21.08,
     "liquidity_state": "CAUTION"
   },
   "BINO.JK": {
@@ -1889,10 +1889,10 @@
     "return_60d": -0.384,
     "price_vs_ma20": -0.13725490196078427,
     "price_vs_ma60": -0.13918390162101735,
-    "raw_momentum_score": 46.24,
+    "raw_momentum_score": 46.26,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 46.24,
+    "momentum_score": 46.26,
     "liquidity_state": "ACTIVE"
   },
   "CGAS.JK": {
@@ -1901,10 +1901,10 @@
     "return_60d": -0.2516556291390728,
     "price_vs_ma20": -0.11442006269592475,
     "price_vs_ma60": -0.20581000351411505,
-    "raw_momentum_score": 31.97,
+    "raw_momentum_score": 32.0,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 31.97,
+    "momentum_score": 32.0,
     "liquidity_state": "ACTIVE"
   },
   "HRME.JK": {
@@ -1913,10 +1913,10 @@
     "return_60d": -0.2857142857142857,
     "price_vs_ma20": -0.11894273127753296,
     "price_vs_ma60": -0.23696481559983051,
-    "raw_momentum_score": 26.97,
+    "raw_momentum_score": 27.0,
     "momentum_evidence": "LIMITED",
     "evidence_adjustment": 0.75,
-    "momentum_score": 20.23,
+    "momentum_score": 20.25,
     "liquidity_state": "LOW_ACTIVITY"
   },
   "AKSI.JK": {
@@ -1973,10 +1973,10 @@
     "return_60d": -0.5904761904761905,
     "price_vs_ma20": -0.11658962506420123,
     "price_vs_ma60": -0.24506217995610835,
-    "raw_momentum_score": 33.79,
+    "raw_momentum_score": 33.82,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 33.79,
+    "momentum_score": 33.82,
     "liquidity_state": "ACTIVE"
   },
   "OKAS.JK": {
@@ -1985,10 +1985,10 @@
     "return_60d": -0.28688524590163933,
     "price_vs_ma20": -0.03171953255425708,
     "price_vs_ma60": -0.18156161806208837,
-    "raw_momentum_score": 44.92,
+    "raw_momentum_score": 44.95,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 44.92,
+    "momentum_score": 44.95,
     "liquidity_state": "ACTIVE"
   },
   "LPLI.JK": {
@@ -1997,10 +1997,10 @@
     "return_60d": -0.2581967213114754,
     "price_vs_ma20": -0.05161121299449822,
     "price_vs_ma60": -0.1683896163565357,
-    "raw_momentum_score": 45.79,
+    "raw_momentum_score": 45.82,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 45.79,
+    "momentum_score": 45.82,
     "liquidity_state": "ACTIVE"
   },
   "PDES.JK": {
@@ -2009,10 +2009,10 @@
     "return_60d": -0.2583732057416268,
     "price_vs_ma20": -0.10893935038804248,
     "price_vs_ma60": -0.16539531544467378,
-    "raw_momentum_score": 37.42,
+    "raw_momentum_score": 37.45,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 33.68,
+    "momentum_score": 33.7,
     "liquidity_state": "CAUTION"
   },
   "KREN.JK": {
@@ -2033,10 +2033,10 @@
     "return_60d": -0.23287671232876717,
     "price_vs_ma20": -0.12975912975912973,
     "price_vs_ma60": -0.15492957746478875,
-    "raw_momentum_score": 37.92,
+    "raw_momentum_score": 37.95,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 37.92,
+    "momentum_score": 37.95,
     "liquidity_state": "ACTIVE"
   },
   "BATR.JK": {
@@ -2069,10 +2069,10 @@
     "return_60d": -0.44680851063829785,
     "price_vs_ma20": -0.10189982728842828,
     "price_vs_ma60": -0.21830633038249536,
-    "raw_momentum_score": 33.0,
+    "raw_momentum_score": 33.03,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 33.0,
+    "momentum_score": 33.03,
     "liquidity_state": "ACTIVE"
   },
   "KLAS.JK": {
@@ -2081,10 +2081,10 @@
     "return_60d": -0.410958904109589,
     "price_vs_ma20": -0.2979591836734694,
     "price_vs_ma60": -0.38321778627779113,
-    "raw_momentum_score": 9.32,
+    "raw_momentum_score": 9.37,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 8.38,
+    "momentum_score": 8.43,
     "liquidity_state": "CAUTION"
   },
   "BEER.JK": {
@@ -2093,10 +2093,10 @@
     "return_60d": -0.38983050847457623,
     "price_vs_ma20": -0.1408114558472553,
     "price_vs_ma60": -0.2648059904697073,
-    "raw_momentum_score": 22.95,
+    "raw_momentum_score": 22.97,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 20.65,
+    "momentum_score": 20.68,
     "liquidity_state": "CAUTION"
   },
   "MPIX.JK": {
@@ -2105,10 +2105,10 @@
     "return_60d": -0.31188118811881194,
     "price_vs_ma20": -0.10697076774815295,
     "price_vs_ma60": -0.188715953307393,
-    "raw_momentum_score": 35.34,
+    "raw_momentum_score": 35.37,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 35.34,
+    "momentum_score": 35.37,
     "liquidity_state": "ACTIVE"
   },
   "IKPM.JK": {
@@ -2117,10 +2117,10 @@
     "return_60d": -0.3502824858757062,
     "price_vs_ma20": -0.021692896639727732,
     "price_vs_ma60": -0.162621359223301,
-    "raw_momentum_score": 49.11,
+    "raw_momentum_score": 49.13,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 49.11,
+    "momentum_score": 49.13,
     "liquidity_state": "ACTIVE"
   },
   "KBAG.JK": {
@@ -2129,10 +2129,10 @@
     "return_60d": -0.44897959183673475,
     "price_vs_ma20": -0.17808219178082196,
     "price_vs_ma60": -0.321608040201005,
-    "raw_momentum_score": 12.87,
+    "raw_momentum_score": 12.92,
     "momentum_evidence": "LIMITED",
     "evidence_adjustment": 0.75,
-    "momentum_score": 9.65,
+    "momentum_score": 9.69,
     "liquidity_state": "LOW_ACTIVITY"
   },
   "WICO.JK": {
@@ -2177,10 +2177,10 @@
     "return_60d": -0.3111111111111111,
     "price_vs_ma20": -0.09818181818181815,
     "price_vs_ma60": -0.25075528700906347,
-    "raw_momentum_score": 29.08,
+    "raw_momentum_score": 29.11,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 26.17,
+    "momentum_score": 26.19,
     "liquidity_state": "CAUTION"
   },
   "DOSS.JK": {
@@ -2189,10 +2189,10 @@
     "return_60d": -0.26249999999999996,
     "price_vs_ma20": -0.0770434102463824,
     "price_vs_ma60": -0.13658536585365844,
-    "raw_momentum_score": 43.92,
+    "raw_momentum_score": 43.95,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 43.92,
+    "momentum_score": 43.95,
     "liquidity_state": "ACTIVE"
   },
   "BAIK.JK": {
@@ -2201,10 +2201,10 @@
     "return_60d": -0.24122807017543857,
     "price_vs_ma20": -0.10824742268041232,
     "price_vs_ma60": -0.1272176910787859,
-    "raw_momentum_score": 47.32,
+    "raw_momentum_score": 47.34,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 47.32,
+    "momentum_score": 47.34,
     "liquidity_state": "ACTIVE"
   },
   "LAPD.JK": {
@@ -2213,10 +2213,10 @@
     "return_60d": -0.5774647887323944,
     "price_vs_ma20": -0.1724137931034483,
     "price_vs_ma60": -0.3690851735015772,
-    "raw_momentum_score": 15.76,
+    "raw_momentum_score": 15.82,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 15.76,
+    "momentum_score": 15.82,
     "liquidity_state": "ACTIVE"
   },
   "TARA.JK": {
@@ -2261,10 +2261,10 @@
     "return_60d": -0.6799999999999999,
     "price_vs_ma20": -0.2660550458715597,
     "price_vs_ma60": -0.5796847635726796,
-    "raw_momentum_score": 2.79,
+    "raw_momentum_score": 2.84,
     "momentum_evidence": "LIMITED",
     "evidence_adjustment": 0.75,
-    "momentum_score": 2.09,
+    "momentum_score": 2.13,
     "liquidity_state": "LOW_ACTIVITY"
   },
   "PART.JK": {
@@ -2273,10 +2273,10 @@
     "return_60d": -0.36752136752136755,
     "price_vs_ma20": -0.10303030303030303,
     "price_vs_ma60": -0.2173453199365415,
-    "raw_momentum_score": 43.68,
+    "raw_momentum_score": 43.71,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 39.32,
+    "momentum_score": 39.34,
     "liquidity_state": "CAUTION"
   },
   "SAPX.JK": {
@@ -2285,10 +2285,10 @@
     "return_60d": 0.07547169811320753,
     "price_vs_ma20": -0.24227318045862412,
     "price_vs_ma60": -0.28022729664316526,
-    "raw_momentum_score": 30.58,
+    "raw_momentum_score": 30.63,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 30.58,
+    "momentum_score": 30.63,
     "liquidity_state": "ACTIVE"
   },
   "KIAS.JK": {
@@ -2333,10 +2333,10 @@
     "return_60d": -0.38181818181818183,
     "price_vs_ma20": -0.1646191646191646,
     "price_vs_ma60": -0.30948888638158634,
-    "raw_momentum_score": 15.87,
+    "raw_momentum_score": 15.92,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 15.87,
+    "momentum_score": 15.92,
     "liquidity_state": "ACTIVE"
   },
   "WAPO.JK": {
@@ -2357,10 +2357,10 @@
     "return_60d": -0.3918918918918919,
     "price_vs_ma20": -0.21739130434782605,
     "price_vs_ma60": -0.29448654298406063,
-    "raw_momentum_score": 15.55,
+    "raw_momentum_score": 15.61,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 14.0,
+    "momentum_score": 14.04,
     "liquidity_state": "CAUTION"
   },
   "TFAS.JK": {
@@ -2369,10 +2369,10 @@
     "return_60d": -0.2974358974358975,
     "price_vs_ma20": 0.07073075420085972,
     "price_vs_ma60": -0.07181571815718157,
-    "raw_momentum_score": 67.37,
+    "raw_momentum_score": 67.39,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 60.63,
+    "momentum_score": 60.66,
     "liquidity_state": "CAUTION"
   },
   "ETWA.JK": {
@@ -2393,10 +2393,10 @@
     "return_60d": -0.24444444444444446,
     "price_vs_ma20": -0.09694555112881797,
     "price_vs_ma60": -0.14893617021276606,
-    "raw_momentum_score": 42.76,
+    "raw_momentum_score": 42.79,
     "momentum_evidence": "LIMITED",
     "evidence_adjustment": 0.75,
-    "momentum_score": 32.07,
+    "momentum_score": 32.09,
     "liquidity_state": "LOW_ACTIVITY"
   },
   "MPXL.JK": {
@@ -2417,10 +2417,10 @@
     "return_60d": -0.3464052287581699,
     "price_vs_ma20": -0.06367041198501866,
     "price_vs_ma60": -0.17571094930622333,
-    "raw_momentum_score": 42.26,
+    "raw_momentum_score": 42.29,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 38.04,
+    "momentum_score": 38.06,
     "liquidity_state": "CAUTION"
   },
   "CNKO.JK": {
@@ -2441,10 +2441,10 @@
     "return_60d": -0.4528301886792453,
     "price_vs_ma20": -0.1865357643758766,
     "price_vs_ma60": -0.3424036281179138,
-    "raw_momentum_score": 10.95,
+    "raw_momentum_score": 11.0,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 9.85,
+    "momentum_score": 9.9,
     "liquidity_state": "CAUTION"
   },
   "SATU.JK": {
@@ -2477,10 +2477,10 @@
     "return_60d": -0.41279069767441856,
     "price_vs_ma20": -0.10301953818827703,
     "price_vs_ma60": -0.17797069994574055,
-    "raw_momentum_score": 41.05,
+    "raw_momentum_score": 41.08,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 41.05,
+    "momentum_score": 41.08,
     "liquidity_state": "ACTIVE"
   },
   "GTBO.JK": {
@@ -2513,10 +2513,10 @@
     "return_60d": -0.2279411764705882,
     "price_vs_ma20": -0.1246352646936224,
     "price_vs_ma60": -0.17235943247503938,
-    "raw_momentum_score": 37.05,
+    "raw_momentum_score": 37.08,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 37.05,
+    "momentum_score": 37.08,
     "liquidity_state": "ACTIVE"
   },
   "BPTR.JK": {
@@ -2573,10 +2573,10 @@
     "return_60d": -0.4244604316546763,
     "price_vs_ma20": -0.2558139534883721,
     "price_vs_ma60": -0.4446372787226658,
-    "raw_momentum_score": 6.92,
+    "raw_momentum_score": 6.97,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 6.92,
+    "momentum_score": 6.97,
     "liquidity_state": "ACTIVE"
   },
   "VAST.JK": {
@@ -2597,10 +2597,10 @@
     "return_60d": 0.3631067368590717,
     "price_vs_ma20": -0.2682927042621509,
     "price_vs_ma60": -0.2858354239700147,
-    "raw_momentum_score": 32.55,
+    "raw_momentum_score": 32.58,
     "momentum_evidence": "INSUFFICIENT",
     "evidence_adjustment": 0.5,
-    "momentum_score": 16.28,
+    "momentum_score": 16.29,
     "liquidity_state": "STALE"
   },
   "CSIS.JK": {
@@ -2609,10 +2609,10 @@
     "return_60d": -0.32499999999999996,
     "price_vs_ma20": -0.09608302644794109,
     "price_vs_ma60": -0.2785892411827574,
-    "raw_momentum_score": 27.45,
+    "raw_momentum_score": 27.47,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 27.45,
+    "momentum_score": 27.47,
     "liquidity_state": "ACTIVE"
   },
   "TOSK.JK": {
@@ -2705,10 +2705,10 @@
     "return_60d": -0.6799999999999999,
     "price_vs_ma20": -0.19191919191919193,
     "price_vs_ma60": -0.5600366636113657,
-    "raw_momentum_score": 7.63,
+    "raw_momentum_score": 7.68,
     "momentum_evidence": "INSUFFICIENT",
     "evidence_adjustment": 0.5,
-    "momentum_score": 3.82,
+    "momentum_score": 3.84,
     "liquidity_state": "STALE"
   },
   "ASRM.JK": {
@@ -2717,10 +2717,10 @@
     "return_60d": -0.28358208955223885,
     "price_vs_ma20": -0.14151576123407117,
     "price_vs_ma60": -0.2613964223889209,
-    "raw_momentum_score": 23.89,
+    "raw_momentum_score": 23.92,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 21.51,
+    "momentum_score": 21.53,
     "liquidity_state": "CAUTION"
   },
   "BMSR.JK": {
@@ -2765,10 +2765,10 @@
     "return_60d": -0.41509433962264153,
     "price_vs_ma20": -0.08689248895434465,
     "price_vs_ma60": -0.207667731629393,
-    "raw_momentum_score": 34.82,
+    "raw_momentum_score": 34.84,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 31.33,
+    "momentum_score": 31.36,
     "liquidity_state": "CAUTION"
   },
   "TYRE.JK": {
@@ -2777,10 +2777,10 @@
     "return_60d": -0.2962962962962963,
     "price_vs_ma20": -0.1208791208791209,
     "price_vs_ma60": -0.17211328976034856,
-    "raw_momentum_score": 36.42,
+    "raw_momentum_score": 36.45,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 32.78,
+    "momentum_score": 32.8,
     "liquidity_state": "CAUTION"
   },
   "PNSE.JK": {
@@ -2825,10 +2825,10 @@
     "return_60d": -0.32592592592592595,
     "price_vs_ma20": -0.07473309608540923,
     "price_vs_ma60": -0.1760977818017203,
-    "raw_momentum_score": 41.16,
+    "raw_momentum_score": 41.18,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 37.04,
+    "momentum_score": 37.07,
     "liquidity_state": "CAUTION"
   },
   "INAF.JK": {
@@ -2933,10 +2933,10 @@
     "return_60d": -0.6037735849056604,
     "price_vs_ma20": -0.27835051546391754,
     "price_vs_ma60": -0.4944834503510531,
-    "raw_momentum_score": 3.61,
+    "raw_momentum_score": 3.66,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 3.61,
+    "momentum_score": 3.66,
     "liquidity_state": "ACTIVE"
   },
   "POSA.JK": {
@@ -2957,10 +2957,10 @@
     "return_60d": -0.47058823529411764,
     "price_vs_ma20": -0.18858001502629596,
     "price_vs_ma60": -0.3272425249169435,
-    "raw_momentum_score": 12.66,
+    "raw_momentum_score": 12.71,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 12.66,
+    "momentum_score": 12.71,
     "liquidity_state": "ACTIVE"
   },
   "DYAN.JK": {
@@ -2969,10 +2969,10 @@
     "return_60d": -0.22619047619047616,
     "price_vs_ma20": -0.09847434119278775,
     "price_vs_ma60": -0.203919167176975,
-    "raw_momentum_score": 36.13,
+    "raw_momentum_score": 36.16,
     "momentum_evidence": "LIMITED",
     "evidence_adjustment": 0.75,
-    "momentum_score": 27.1,
+    "momentum_score": 27.12,
     "liquidity_state": "LOW_ACTIVITY"
   },
   "KMDS.JK": {
@@ -3005,10 +3005,10 @@
     "return_60d": -0.31666666666666665,
     "price_vs_ma20": -0.0998902305159165,
     "price_vs_ma60": -0.2173083041679924,
-    "raw_momentum_score": 34.08,
+    "raw_momentum_score": 34.11,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 30.67,
+    "momentum_score": 30.69,
     "liquidity_state": "CAUTION"
   },
   "MUTU.JK": {
@@ -3029,10 +3029,10 @@
     "return_60d": -0.2547169811320755,
     "price_vs_ma20": -0.09038572251007482,
     "price_vs_ma60": -0.11616632481819889,
-    "raw_momentum_score": 45.24,
+    "raw_momentum_score": 45.26,
     "momentum_evidence": "LIMITED",
     "evidence_adjustment": 0.75,
-    "momentum_score": 33.93,
+    "momentum_score": 33.95,
     "liquidity_state": "LOW_ACTIVITY"
   },
   "IGAR.JK": {
@@ -3161,10 +3161,10 @@
     "return_60d": -0.4931506849315068,
     "price_vs_ma20": -0.13752913752913754,
     "price_vs_ma60": -0.4084732214228617,
-    "raw_momentum_score": 14.0,
+    "raw_momentum_score": 14.05,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 12.6,
+    "momentum_score": 12.65,
     "liquidity_state": "CAUTION"
   },
   "ASPI.JK": {
@@ -3233,10 +3233,10 @@
     "return_60d": -0.32592592592592595,
     "price_vs_ma20": -0.12457912457912457,
     "price_vs_ma60": -0.25905821685439,
-    "raw_momentum_score": 25.87,
+    "raw_momentum_score": 25.89,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 25.87,
+    "momentum_score": 25.89,
     "liquidity_state": "ACTIVE"
   },
   "MREI.JK": {
@@ -3257,10 +3257,10 @@
     "return_60d": -0.4423076923076923,
     "price_vs_ma20": -0.09657320872274144,
     "price_vs_ma60": -0.33865450399087804,
-    "raw_momentum_score": 21.16,
+    "raw_momentum_score": 21.21,
     "momentum_evidence": "LIMITED",
     "evidence_adjustment": 0.75,
-    "momentum_score": 15.87,
+    "momentum_score": 15.91,
     "liquidity_state": "LOW_ACTIVITY"
   },
   "MAXI.JK": {
@@ -3269,10 +3269,10 @@
     "return_60d": -0.4285714285714286,
     "price_vs_ma20": -0.0883190883190883,
     "price_vs_ma60": -0.19732441471571904,
-    "raw_momentum_score": 39.0,
+    "raw_momentum_score": 39.03,
     "momentum_evidence": "LIMITED",
     "evidence_adjustment": 0.75,
-    "momentum_score": 29.25,
+    "momentum_score": 29.27,
     "liquidity_state": "LOW_ACTIVITY"
   },
   "RMKO.JK": {
@@ -3281,10 +3281,10 @@
     "return_60d": -0.465034965034965,
     "price_vs_ma20": -0.20270974465867642,
     "price_vs_ma60": -0.4219871552701171,
-    "raw_momentum_score": 8.5,
+    "raw_momentum_score": 8.58,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 8.5,
+    "momentum_score": 8.58,
     "liquidity_state": "ACTIVE"
   },
   "HOKI.JK": {
@@ -3293,10 +3293,10 @@
     "return_60d": -0.32727272727272727,
     "price_vs_ma20": -0.009370816599732268,
     "price_vs_ma60": -0.20657612580414586,
-    "raw_momentum_score": 42.89,
+    "raw_momentum_score": 42.92,
     "momentum_evidence": "LIMITED",
     "evidence_adjustment": 0.75,
-    "momentum_score": 32.17,
+    "momentum_score": 32.19,
     "liquidity_state": "LOW_ACTIVITY"
   },
   "ZATA.JK": {
@@ -3305,10 +3305,10 @@
     "return_60d": -0.33333333333333337,
     "price_vs_ma20": -0.10052910052910047,
     "price_vs_ma60": -0.16152897657213316,
-    "raw_momentum_score": 38.71,
+    "raw_momentum_score": 38.74,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 34.84,
+    "momentum_score": 34.86,
     "liquidity_state": "CAUTION"
   },
   "GTRA.JK": {
@@ -3341,10 +3341,10 @@
     "return_60d": -0.3416666666666667,
     "price_vs_ma20": -0.14036996735582163,
     "price_vs_ma60": -0.23064437591300113,
-    "raw_momentum_score": 26.5,
+    "raw_momentum_score": 26.53,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 26.5,
+    "momentum_score": 26.53,
     "liquidity_state": "ACTIVE"
   },
   "CLPI.JK": {
@@ -3365,10 +3365,10 @@
     "return_60d": -0.5483870967741935,
     "price_vs_ma20": -0.1876208897485494,
     "price_vs_ma60": -0.46875837002480614,
-    "raw_momentum_score": 6.71,
+    "raw_momentum_score": 6.76,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 6.71,
+    "momentum_score": 6.76,
     "liquidity_state": "ACTIVE"
   },
   "KOKA.JK": {
@@ -3377,10 +3377,10 @@
     "return_60d": -0.31543624161073824,
     "price_vs_ma20": -0.0672153635116598,
     "price_vs_ma60": -0.13766380160631253,
-    "raw_momentum_score": 43.5,
+    "raw_momentum_score": 43.53,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 43.5,
+    "momentum_score": 43.53,
     "liquidity_state": "ACTIVE"
   },
   "LUCY.JK": {
@@ -3389,10 +3389,10 @@
     "return_60d": -0.7566666666666666,
     "price_vs_ma20": -0.3318077803203662,
     "price_vs_ma60": -0.7216750333608692,
-    "raw_momentum_score": 0.95,
+    "raw_momentum_score": 0.97,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 0.95,
+    "momentum_score": 0.97,
     "liquidity_state": "ACTIVE"
   },
   "KOCI.JK": {
@@ -3401,10 +3401,10 @@
     "return_60d": -0.35416666666666663,
     "price_vs_ma20": -0.12367491166077738,
     "price_vs_ma60": -0.18670747704416268,
-    "raw_momentum_score": 31.61,
+    "raw_momentum_score": 31.63,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 31.61,
+    "momentum_score": 31.63,
     "liquidity_state": "ACTIVE"
   },
   "PEGE.JK": {
@@ -3461,10 +3461,10 @@
     "return_60d": -0.44859813084112155,
     "price_vs_ma20": -0.06940063091482651,
     "price_vs_ma60": -0.21193232413178975,
-    "raw_momentum_score": 29.42,
+    "raw_momentum_score": 29.45,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 29.42,
+    "momentum_score": 29.45,
     "liquidity_state": "ACTIVE"
   },
   "NIKL.JK": {
@@ -3473,10 +3473,10 @@
     "return_60d": -0.2731958762886598,
     "price_vs_ma20": -0.08143322475570036,
     "price_vs_ma60": -0.24920127795527158,
-    "raw_momentum_score": 31.68,
+    "raw_momentum_score": 31.71,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 31.68,
+    "momentum_score": 31.71,
     "liquidity_state": "ACTIVE"
   },
   "UNTD.JK": {
@@ -3485,10 +3485,10 @@
     "return_60d": -0.30000000000000004,
     "price_vs_ma20": -0.096045197740113,
     "price_vs_ma60": -0.24119241192411922,
-    "raw_momentum_score": 30.68,
+    "raw_momentum_score": 30.71,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 27.62,
+    "momentum_score": 27.64,
     "liquidity_state": "CAUTION"
   },
   "IDPR.JK": {
@@ -3497,10 +3497,10 @@
     "return_60d": -0.24060150375939848,
     "price_vs_ma20": -0.09335727109515268,
     "price_vs_ma60": -0.18810289389067525,
-    "raw_momentum_score": 39.5,
+    "raw_momentum_score": 39.53,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 35.55,
+    "momentum_score": 35.57,
     "liquidity_state": "CAUTION"
   },
   "SSTM.JK": {
@@ -3521,10 +3521,10 @@
     "return_60d": -0.6443661971830985,
     "price_vs_ma20": -0.15018931426167437,
     "price_vs_ma60": -0.47933671277601164,
-    "raw_momentum_score": 21.05,
+    "raw_momentum_score": 21.11,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 21.05,
+    "momentum_score": 21.11,
     "liquidity_state": "ACTIVE"
   },
   "SULI.JK": {
@@ -3533,10 +3533,10 @@
     "return_60d": -0.35416666666666663,
     "price_vs_ma20": -0.04980842911877392,
     "price_vs_ma60": -0.21402915698288616,
-    "raw_momentum_score": 36.42,
+    "raw_momentum_score": 36.45,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 36.42,
+    "momentum_score": 36.45,
     "liquidity_state": "ACTIVE"
   },
   "SURI.JK": {
@@ -3557,10 +3557,10 @@
     "return_60d": -0.5481481481481482,
     "price_vs_ma20": -0.24504950495049505,
     "price_vs_ma60": -0.5376452753916119,
-    "raw_momentum_score": 5.55,
+    "raw_momentum_score": 5.66,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 5.55,
+    "momentum_score": 5.66,
     "liquidity_state": "ACTIVE"
   },
   "SMKL.JK": {
@@ -3593,10 +3593,10 @@
     "return_60d": -0.22137404580152675,
     "price_vs_ma20": -0.23394667668043567,
     "price_vs_ma60": -0.34886690073412063,
-    "raw_momentum_score": 15.21,
+    "raw_momentum_score": 15.26,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 15.21,
+    "momentum_score": 15.26,
     "liquidity_state": "ACTIVE"
   },
   "CHEK.JK": {
@@ -3653,10 +3653,10 @@
     "return_60d": -0.4065040650406504,
     "price_vs_ma20": -0.2667001506780512,
     "price_vs_ma60": -0.503288727602631,
-    "raw_momentum_score": 6.58,
+    "raw_momentum_score": 6.63,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 6.58,
+    "momentum_score": 6.63,
     "liquidity_state": "ACTIVE"
   },
   "PZZA.JK": {
@@ -3677,10 +3677,10 @@
     "return_60d": -0.3836206896551724,
     "price_vs_ma20": -0.29137760158572845,
     "price_vs_ma60": -0.39355385920271424,
-    "raw_momentum_score": 8.21,
+    "raw_momentum_score": 8.26,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 8.21,
+    "momentum_score": 8.26,
     "liquidity_state": "ACTIVE"
   },
   "ELIT.JK": {
@@ -3689,10 +3689,10 @@
     "return_60d": -0.31557377049180324,
     "price_vs_ma20": -0.09680908599242832,
     "price_vs_ma60": -0.17862119845889002,
-    "raw_momentum_score": 37.74,
+    "raw_momentum_score": 37.76,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 37.74,
+    "momentum_score": 37.76,
     "liquidity_state": "ACTIVE"
   },
   "BABY.JK": {
@@ -3701,10 +3701,10 @@
     "return_60d": -0.22513089005235598,
     "price_vs_ma20": -0.05340582027502394,
     "price_vs_ma60": -0.09939148073022319,
-    "raw_momentum_score": 51.45,
+    "raw_momentum_score": 51.47,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 51.45,
+    "momentum_score": 51.47,
     "liquidity_state": "ACTIVE"
   },
   "PANR.JK": {
@@ -3713,10 +3713,10 @@
     "return_60d": -0.3302325581395349,
     "price_vs_ma20": -0.16883116883116878,
     "price_vs_ma60": -0.2664912131759911,
-    "raw_momentum_score": 21.32,
+    "raw_momentum_score": 21.34,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 21.32,
+    "momentum_score": 21.34,
     "liquidity_state": "ACTIVE"
   },
   "SOTS.JK": {
@@ -3737,10 +3737,10 @@
     "return_60d": -0.5886075949367089,
     "price_vs_ma20": -0.16183107672469377,
     "price_vs_ma60": -0.3403247631935047,
-    "raw_momentum_score": 16.13,
+    "raw_momentum_score": 16.18,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 16.13,
+    "momentum_score": 16.18,
     "liquidity_state": "ACTIVE"
   },
   "IRRA.JK": {
@@ -3761,10 +3761,10 @@
     "return_60d": -0.2523809523809524,
     "price_vs_ma20": -0.22679143068209806,
     "price_vs_ma60": -0.31004174906613935,
-    "raw_momentum_score": 15.84,
+    "raw_momentum_score": 15.89,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 15.84,
+    "momentum_score": 15.89,
     "liquidity_state": "ACTIVE"
   },
   "CHIP.JK": {
@@ -3773,10 +3773,10 @@
     "return_60d": -0.5355555555555556,
     "price_vs_ma20": -0.12323020450970112,
     "price_vs_ma60": -0.37820751208627745,
-    "raw_momentum_score": 15.45,
+    "raw_momentum_score": 15.5,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 15.45,
+    "momentum_score": 15.5,
     "liquidity_state": "ACTIVE"
   },
   "FITT.JK": {
@@ -3785,10 +3785,10 @@
     "return_60d": -0.26519337016574585,
     "price_vs_ma20": -0.11978821972203835,
     "price_vs_ma60": -0.29802955665024633,
-    "raw_momentum_score": 23.11,
+    "raw_momentum_score": 23.16,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 23.11,
+    "momentum_score": 23.16,
     "liquidity_state": "ACTIVE"
   },
   "JECC.JK": {
@@ -3809,10 +3809,10 @@
     "return_60d": -0.4247787610619469,
     "price_vs_ma20": -0.1672005124919923,
     "price_vs_ma60": -0.32055749128919864,
-    "raw_momentum_score": 15.11,
+    "raw_momentum_score": 15.16,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 15.11,
+    "momentum_score": 15.16,
     "liquidity_state": "ACTIVE"
   },
   "ZONE.JK": {
@@ -3845,10 +3845,10 @@
     "return_60d": -0.7014925373134329,
     "price_vs_ma20": -0.2803166606693055,
     "price_vs_ma60": -0.5452133707269007,
-    "raw_momentum_score": 2.71,
+    "raw_momentum_score": 2.76,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 2.71,
+    "momentum_score": 2.76,
     "liquidity_state": "ACTIVE"
   },
   "TRUE.JK": {
@@ -3857,10 +3857,10 @@
     "return_60d": -0.6,
     "price_vs_ma20": -0.41944847605224966,
     "price_vs_ma60": -0.578207381370826,
-    "raw_momentum_score": 1.61,
+    "raw_momentum_score": 1.66,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 1.61,
+    "momentum_score": 1.66,
     "liquidity_state": "ACTIVE"
   },
   "PMUI.JK": {
@@ -3869,10 +3869,10 @@
     "return_60d": -0.31000000000000005,
     "price_vs_ma20": -0.09210526315789469,
     "price_vs_ma60": -0.1498973305954826,
-    "raw_momentum_score": 40.61,
+    "raw_momentum_score": 40.63,
     "momentum_evidence": "LIMITED",
     "evidence_adjustment": 0.75,
-    "momentum_score": 30.45,
+    "momentum_score": 30.47,
     "liquidity_state": "LOW_ACTIVITY"
   },
   "DPUM.JK": {
@@ -3905,10 +3905,10 @@
     "return_60d": -0.5094339622641509,
     "price_vs_ma20": -0.188767550702028,
     "price_vs_ma60": -0.3737454837414693,
-    "raw_momentum_score": 10.89,
+    "raw_momentum_score": 10.95,
     "momentum_evidence": "LIMITED",
     "evidence_adjustment": 0.75,
-    "momentum_score": 8.17,
+    "momentum_score": 8.21,
     "liquidity_state": "LOW_ACTIVITY"
   },
   "MDLN.JK": {
@@ -3917,10 +3917,10 @@
     "return_60d": -0.38,
     "price_vs_ma20": -0.12798874824191275,
     "price_vs_ma60": -0.28926251432938477,
-    "raw_momentum_score": 21.32,
+    "raw_momentum_score": 21.37,
     "momentum_evidence": "LIMITED",
     "evidence_adjustment": 0.75,
-    "momentum_score": 15.99,
+    "momentum_score": 16.03,
     "liquidity_state": "LOW_ACTIVITY"
   },
   "BRNA.JK": {
@@ -3941,10 +3941,10 @@
     "return_60d": -0.2727272727272727,
     "price_vs_ma20": 0.0245464247598719,
     "price_vs_ma60": -0.14004180352343976,
-    "raw_momentum_score": 58.34,
+    "raw_momentum_score": 58.37,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 58.34,
+    "momentum_score": 58.37,
     "liquidity_state": "ACTIVE"
   },
   "EMMI.JK": {
@@ -3989,10 +3989,10 @@
     "return_60d": -0.509090909090909,
     "price_vs_ma20": -0.04593639575971731,
     "price_vs_ma60": -0.32835820895522394,
-    "raw_momentum_score": 34.34,
+    "raw_momentum_score": 34.39,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 30.91,
+    "momentum_score": 30.96,
     "liquidity_state": "CAUTION"
   },
   "AXIO.JK": {
@@ -4013,10 +4013,10 @@
     "return_60d": -0.25142857142857145,
     "price_vs_ma20": -0.11186440677966103,
     "price_vs_ma60": -0.24712643678160917,
-    "raw_momentum_score": 29.37,
+    "raw_momentum_score": 29.39,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 29.37,
+    "momentum_score": 29.39,
     "liquidity_state": "ACTIVE"
   },
   "WTON.JK": {
@@ -4025,10 +4025,10 @@
     "return_60d": -0.28395061728395066,
     "price_vs_ma20": -0.0958690568978956,
     "price_vs_ma60": -0.20165175498967658,
-    "raw_momentum_score": 34.32,
+    "raw_momentum_score": 34.34,
     "momentum_evidence": "LIMITED",
     "evidence_adjustment": 0.75,
-    "momentum_score": 25.74,
+    "momentum_score": 25.76,
     "liquidity_state": "LOW_ACTIVITY"
   },
   "BPFI.JK": {
@@ -4049,10 +4049,10 @@
     "return_60d": -0.23404255319148937,
     "price_vs_ma20": -0.1408114558472553,
     "price_vs_ma60": -0.19523099850968706,
-    "raw_momentum_score": 33.68,
+    "raw_momentum_score": 33.71,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 30.32,
+    "momentum_score": 30.34,
     "liquidity_state": "CAUTION"
   },
   "HDFA.JK": {
@@ -4133,10 +4133,10 @@
     "return_60d": -0.40800000000000003,
     "price_vs_ma20": -0.19381196208737328,
     "price_vs_ma60": -0.305577277988051,
-    "raw_momentum_score": 12.84,
+    "raw_momentum_score": 12.89,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 12.84,
+    "momentum_score": 12.89,
     "liquidity_state": "ACTIVE"
   },
   "PTMR.JK": {
@@ -4205,10 +4205,10 @@
     "return_60d": -0.4051724137931034,
     "price_vs_ma20": -0.08244680851063835,
     "price_vs_ma60": -0.28224687933425807,
-    "raw_momentum_score": 25.66,
+    "raw_momentum_score": 25.68,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 25.66,
+    "momentum_score": 25.68,
     "liquidity_state": "ACTIVE"
   },
   "IPOL.JK": {
@@ -4229,10 +4229,10 @@
     "return_60d": -0.32515337423312884,
     "price_vs_ma20": -0.32515337423312884,
     "price_vs_ma60": -0.3328616193267967,
-    "raw_momentum_score": 10.97,
+    "raw_momentum_score": 11.03,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 9.88,
+    "momentum_score": 9.92,
     "liquidity_state": "CAUTION"
   },
   "KDSI.JK": {
@@ -4253,10 +4253,10 @@
     "return_60d": -0.388235294117647,
     "price_vs_ma20": -0.0755555555555556,
     "price_vs_ma60": -0.2139077853363568,
-    "raw_momentum_score": 36.63,
+    "raw_momentum_score": 36.66,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 32.97,
+    "momentum_score": 32.99,
     "liquidity_state": "CAUTION"
   },
   "DGIK.JK": {
@@ -4289,10 +4289,10 @@
     "return_60d": -0.43243243243243246,
     "price_vs_ma20": -0.0561797752808989,
     "price_vs_ma60": -0.22888616891064872,
-    "raw_momentum_score": 32.84,
+    "raw_momentum_score": 32.87,
     "momentum_evidence": "LIMITED",
     "evidence_adjustment": 0.75,
-    "momentum_score": 24.63,
+    "momentum_score": 24.65,
     "liquidity_state": "LOW_ACTIVITY"
   },
   "LIVE.JK": {
@@ -4301,10 +4301,10 @@
     "return_60d": -0.5,
     "price_vs_ma20": -0.17304747320061253,
     "price_vs_ma60": -0.2926793770921263,
-    "raw_momentum_score": 19.82,
+    "raw_momentum_score": 19.87,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 19.82,
+    "momentum_score": 19.87,
     "liquidity_state": "ACTIVE"
   },
   "MABA.JK": {
@@ -4325,10 +4325,10 @@
     "return_60d": -0.3188405797101449,
     "price_vs_ma20": -0.31034482758620696,
     "price_vs_ma60": -0.4224861765308212,
-    "raw_momentum_score": 9.74,
+    "raw_momentum_score": 9.79,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 9.74,
+    "momentum_score": 9.79,
     "liquidity_state": "ACTIVE"
   },
   "SAFE.JK": {
@@ -4385,10 +4385,10 @@
     "return_60d": -0.6,
     "price_vs_ma20": -0.1358024691358024,
     "price_vs_ma60": -0.46325878594249204,
-    "raw_momentum_score": 12.47,
+    "raw_momentum_score": 12.53,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 12.47,
+    "momentum_score": 12.53,
     "liquidity_state": "ACTIVE"
   },
   "RODA.JK": {
@@ -4397,10 +4397,10 @@
     "return_60d": -0.5970149253731343,
     "price_vs_ma20": -0.17177914110429449,
     "price_vs_ma60": -0.45527908540685946,
-    "raw_momentum_score": 9.08,
+    "raw_momentum_score": 9.13,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 8.17,
+    "momentum_score": 8.22,
     "liquidity_state": "CAUTION"
   },
   "WSBP.JK": {
@@ -4421,10 +4421,10 @@
     "return_60d": -0.26136363636363635,
     "price_vs_ma20": -0.08256880733944949,
     "price_vs_ma60": -0.21992199219921993,
-    "raw_momentum_score": 32.89,
+    "raw_momentum_score": 32.92,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 32.89,
+    "momentum_score": 32.92,
     "liquidity_state": "ACTIVE"
   },
   "URBN.JK": {
@@ -4457,10 +4457,10 @@
     "return_60d": -0.4242424242424242,
     "price_vs_ma20": -0.14414414414414412,
     "price_vs_ma60": -0.37653814602132896,
-    "raw_momentum_score": 14.13,
+    "raw_momentum_score": 14.18,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 12.72,
+    "momentum_score": 12.77,
     "liquidity_state": "CAUTION"
   },
   "AREA.JK": {
@@ -4469,10 +4469,10 @@
     "return_60d": -0.5,
     "price_vs_ma20": -0.21231090245174744,
     "price_vs_ma60": -0.3354360742316438,
-    "raw_momentum_score": 11.95,
+    "raw_momentum_score": 12.0,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 11.95,
+    "momentum_score": 12.0,
     "liquidity_state": "ACTIVE"
   },
   "MTWI.JK": {
@@ -4529,10 +4529,10 @@
     "return_60d": -0.8114754098360656,
     "price_vs_ma20": -0.341728677733257,
     "price_vs_ma60": -0.6514183232716159,
-    "raw_momentum_score": 0.95,
+    "raw_momentum_score": 1.0,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 0.95,
+    "momentum_score": 1.0,
     "liquidity_state": "ACTIVE"
   },
   "BLTA.JK": {
@@ -4553,10 +4553,10 @@
     "return_60d": -0.23966942148760328,
     "price_vs_ma20": -0.008353543519267093,
     "price_vs_ma60": -0.12380952380952381,
-    "raw_momentum_score": 52.76,
+    "raw_momentum_score": 52.79,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 52.76,
+    "momentum_score": 52.79,
     "liquidity_state": "ACTIVE"
   },
   "YPAS.JK": {
@@ -4565,10 +4565,10 @@
     "return_60d": 0.025974025974025983,
     "price_vs_ma20": -0.18049792531120334,
     "price_vs_ma60": -0.3413922467694873,
-    "raw_momentum_score": 31.89,
+    "raw_momentum_score": 31.92,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 31.89,
+    "momentum_score": 31.92,
     "liquidity_state": "ACTIVE"
   },
   "RANC.JK": {
@@ -4589,10 +4589,10 @@
     "return_60d": -0.2857142857142857,
     "price_vs_ma20": -0.027027027027026973,
     "price_vs_ma60": -0.2261392949269131,
-    "raw_momentum_score": 39.71,
+    "raw_momentum_score": 39.74,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 35.74,
+    "momentum_score": 35.76,
     "liquidity_state": "CAUTION"
   },
   "GULA.JK": {
@@ -4625,10 +4625,10 @@
     "return_60d": -0.3444976076555024,
     "price_vs_ma20": -0.11612903225806448,
     "price_vs_ma60": -0.22003985197836606,
-    "raw_momentum_score": 26.95,
+    "raw_momentum_score": 26.97,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 26.95,
+    "momentum_score": 26.97,
     "liquidity_state": "ACTIVE"
   },
   "HGII.JK": {
@@ -4673,10 +4673,10 @@
     "return_60d": -0.2586206896551724,
     "price_vs_ma20": -0.16450777202072542,
     "price_vs_ma60": -0.2750093668040464,
-    "raw_momentum_score": 18.89,
+    "raw_momentum_score": 18.92,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 18.89,
+    "momentum_score": 18.92,
     "liquidity_state": "ACTIVE"
   },
   "SKBM.JK": {
@@ -4697,10 +4697,10 @@
     "return_60d": -0.36571428571428577,
     "price_vs_ma20": -0.1682278006744098,
     "price_vs_ma60": -0.3109869646182495,
-    "raw_momentum_score": 16.74,
+    "raw_momentum_score": 16.79,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 16.74,
+    "momentum_score": 16.79,
     "liquidity_state": "ACTIVE"
   },
   "PPRO.JK": {
@@ -4709,10 +4709,10 @@
     "return_60d": -0.23529411764705888,
     "price_vs_ma20": -0.10652920962199319,
     "price_vs_ma60": -0.19338159255429166,
-    "raw_momentum_score": 32.29,
+    "raw_momentum_score": 32.32,
     "momentum_evidence": "LIMITED",
     "evidence_adjustment": 0.75,
-    "momentum_score": 24.22,
+    "momentum_score": 24.24,
     "liquidity_state": "LOW_ACTIVITY"
   },
   "POLL.JK": {
@@ -4733,10 +4733,10 @@
     "return_60d": -0.34523809523809523,
     "price_vs_ma20": -0.06382978723404253,
     "price_vs_ma60": -0.1670873296314993,
-    "raw_momentum_score": 40.89,
+    "raw_momentum_score": 40.92,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 40.89,
+    "momentum_score": 40.92,
     "liquidity_state": "ACTIVE"
   },
   "TAMU.JK": {
@@ -4745,10 +4745,10 @@
     "return_60d": -0.27586206896551724,
     "price_vs_ma20": -0.07894736842105265,
     "price_vs_ma60": -0.17159763313609477,
-    "raw_momentum_score": 35.37,
+    "raw_momentum_score": 35.39,
     "momentum_evidence": "LIMITED",
     "evidence_adjustment": 0.75,
-    "momentum_score": 26.53,
+    "momentum_score": 26.55,
     "liquidity_state": "LOW_ACTIVITY"
   },
   "ARTA.JK": {
@@ -4769,10 +4769,10 @@
     "return_60d": -0.71,
     "price_vs_ma20": -0.26721415034744167,
     "price_vs_ma60": -0.6385166718603926,
-    "raw_momentum_score": 1.76,
+    "raw_momentum_score": 1.82,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 1.76,
+    "momentum_score": 1.82,
     "liquidity_state": "ACTIVE"
   },
   "ADMG.JK": {
@@ -4781,10 +4781,10 @@
     "return_60d": -0.2674418604651163,
     "price_vs_ma20": -0.07804878048780484,
     "price_vs_ma60": -0.1967700807479813,
-    "raw_momentum_score": 38.32,
+    "raw_momentum_score": 38.34,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 34.48,
+    "momentum_score": 34.51,
     "liquidity_state": "CAUTION"
   },
   "BBRM.JK": {
@@ -4793,10 +4793,10 @@
     "return_60d": -0.2222222222222222,
     "price_vs_ma20": -0.03856312731114642,
     "price_vs_ma60": -0.1603875134553283,
-    "raw_momentum_score": 47.34,
+    "raw_momentum_score": 47.37,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 42.61,
+    "momentum_score": 42.63,
     "liquidity_state": "CAUTION"
   },
   "RSGK.JK": {
@@ -4817,10 +4817,10 @@
     "return_60d": -0.3004484304932735,
     "price_vs_ma20": -0.06362545018007204,
     "price_vs_ma60": -0.2142377434519812,
-    "raw_momentum_score": 36.05,
+    "raw_momentum_score": 36.08,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 36.05,
+    "momentum_score": 36.08,
     "liquidity_state": "ACTIVE"
   },
   "WOMF.JK": {
@@ -4877,10 +4877,10 @@
     "return_60d": 0.015544041450777257,
     "price_vs_ma20": -0.25133689839572193,
     "price_vs_ma60": -0.24702266615443724,
-    "raw_momentum_score": 30.55,
+    "raw_momentum_score": 30.58,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 30.55,
+    "momentum_score": 30.58,
     "liquidity_state": "ACTIVE"
   },
   "BSML.JK": {
@@ -4889,10 +4889,10 @@
     "return_60d": -0.39428571428571424,
     "price_vs_ma20": -0.34079601990049746,
     "price_vs_ma60": -0.38507154827897383,
-    "raw_momentum_score": 7.97,
+    "raw_momentum_score": 8.03,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 7.97,
+    "momentum_score": 8.03,
     "liquidity_state": "ACTIVE"
   },
   "MOLI.JK": {
@@ -4973,10 +4973,10 @@
     "return_60d": -0.4077669902912622,
     "price_vs_ma20": -0.1706322229775662,
     "price_vs_ma60": -0.33611463812806097,
-    "raw_momentum_score": 15.18,
+    "raw_momentum_score": 15.24,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 15.18,
+    "momentum_score": 15.24,
     "liquidity_state": "ACTIVE"
   },
   "GZCO.JK": {
@@ -4985,10 +4985,10 @@
     "return_60d": -0.35838150289017345,
     "price_vs_ma20": -0.11904761904761907,
     "price_vs_ma60": -0.31720319868771785,
-    "raw_momentum_score": 20.42,
+    "raw_momentum_score": 20.47,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 20.42,
+    "momentum_score": 20.47,
     "liquidity_state": "ACTIVE"
   },
   "CAMP.JK": {
@@ -4997,10 +4997,10 @@
     "return_60d": -0.22543352601156075,
     "price_vs_ma20": -0.05865823674042847,
     "price_vs_ma60": -0.1651090342679128,
-    "raw_momentum_score": 43.71,
+    "raw_momentum_score": 43.74,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 39.34,
+    "momentum_score": 39.36,
     "liquidity_state": "CAUTION"
   },
   "TIFA.JK": {
@@ -5009,10 +5009,10 @@
     "return_60d": -0.2574850299401198,
     "price_vs_ma20": -0.16272788656313297,
     "price_vs_ma60": -0.20470336718332438,
-    "raw_momentum_score": 30.92,
+    "raw_momentum_score": 30.95,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 30.92,
+    "momentum_score": 30.95,
     "liquidity_state": "ACTIVE"
   },
   "KING.JK": {
@@ -5021,10 +5021,10 @@
     "return_60d": -0.5903954802259888,
     "price_vs_ma20": -0.16786226685796268,
     "price_vs_ma60": -0.4331878298260473,
-    "raw_momentum_score": 13.13,
+    "raw_momentum_score": 13.18,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 11.82,
+    "momentum_score": 11.87,
     "liquidity_state": "CAUTION"
   },
   "BBLD.JK": {
@@ -5069,10 +5069,10 @@
     "return_60d": -0.40217391304347827,
     "price_vs_ma20": -0.05090595340811044,
     "price_vs_ma60": -0.2789249426417568,
-    "raw_momentum_score": 37.24,
+    "raw_momentum_score": 37.26,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 37.24,
+    "momentum_score": 37.26,
     "liquidity_state": "ACTIVE"
   },
   "ADHI.JK": {
@@ -5093,10 +5093,10 @@
     "return_60d": -0.27118644067796616,
     "price_vs_ma20": -0.03910614525139666,
     "price_vs_ma60": -0.18276845106113404,
-    "raw_momentum_score": 40.5,
+    "raw_momentum_score": 40.53,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 36.45,
+    "momentum_score": 36.47,
     "liquidity_state": "CAUTION"
   },
   "BEKS.JK": {
@@ -5117,10 +5117,10 @@
     "return_60d": -0.3717277486910995,
     "price_vs_ma20": -0.0829193733282384,
     "price_vs_ma60": -0.25811437403400306,
-    "raw_momentum_score": 26.74,
+    "raw_momentum_score": 26.76,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 26.74,
+    "momentum_score": 26.76,
     "liquidity_state": "ACTIVE"
   },
   "BEST.JK": {
@@ -5189,10 +5189,10 @@
     "return_60d": -0.4666666666666667,
     "price_vs_ma20": -0.19191919191919193,
     "price_vs_ma60": -0.37621832358674456,
-    "raw_momentum_score": 10.82,
+    "raw_momentum_score": 10.87,
     "momentum_evidence": "LIMITED",
     "evidence_adjustment": 0.75,
-    "momentum_score": 8.11,
+    "momentum_score": 8.15,
     "liquidity_state": "LOW_ACTIVITY"
   },
   "DILD.JK": {
@@ -5213,10 +5213,10 @@
     "return_60d": -0.5851851851851853,
     "price_vs_ma20": -0.04436860068259385,
     "price_vs_ma60": -0.3849251750491969,
-    "raw_momentum_score": 41.24,
+    "raw_momentum_score": 41.29,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 37.11,
+    "momentum_score": 37.16,
     "liquidity_state": "CAUTION"
   },
   "ARII.JK": {
@@ -5237,10 +5237,10 @@
     "return_60d": -0.33472803347280333,
     "price_vs_ma20": -0.40191837502350947,
     "price_vs_ma60": -0.4469244593889501,
-    "raw_momentum_score": 7.21,
+    "raw_momentum_score": 7.26,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 7.21,
+    "momentum_score": 7.26,
     "liquidity_state": "ACTIVE"
   },
   "MINE.JK": {
@@ -5273,10 +5273,10 @@
     "return_60d": -0.3571428571428571,
     "price_vs_ma20": -0.07744874715261962,
     "price_vs_ma60": -0.274085138162808,
-    "raw_momentum_score": 31.68,
+    "raw_momentum_score": 31.71,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 31.68,
+    "momentum_score": 31.71,
     "liquidity_state": "ACTIVE"
   },
   "BLOG.JK": {
@@ -5309,10 +5309,10 @@
     "return_60d": -0.3564814814814815,
     "price_vs_ma20": -0.12192040429564122,
     "price_vs_ma60": -0.2545584554880229,
-    "raw_momentum_score": 25.45,
+    "raw_momentum_score": 25.47,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 25.45,
+    "momentum_score": 25.47,
     "liquidity_state": "ACTIVE"
   },
   "PSAT.JK": {
@@ -5321,10 +5321,10 @@
     "return_60d": -0.32558139534883723,
     "price_vs_ma20": -0.146117040853883,
     "price_vs_ma60": -0.22752497225305224,
-    "raw_momentum_score": 28.74,
+    "raw_momentum_score": 28.76,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 28.74,
+    "momentum_score": 28.76,
     "liquidity_state": "ACTIVE"
   },
   "TDPM.JK": {
@@ -5345,10 +5345,10 @@
     "return_60d": -0.37037037037037035,
     "price_vs_ma20": -0.06849315068493156,
     "price_vs_ma60": -0.23452157598499057,
-    "raw_momentum_score": 31.29,
+    "raw_momentum_score": 31.32,
     "momentum_evidence": "LIMITED",
     "evidence_adjustment": 0.75,
-    "momentum_score": 23.47,
+    "momentum_score": 23.49,
     "liquidity_state": "LOW_ACTIVITY"
   },
   "BKDP.JK": {
@@ -5357,10 +5357,10 @@
     "return_60d": -0.2248520710059172,
     "price_vs_ma20": -0.13673805601317957,
     "price_vs_ma60": -0.21580365160131698,
-    "raw_momentum_score": 28.66,
+    "raw_momentum_score": 28.68,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 28.66,
+    "momentum_score": 28.68,
     "liquidity_state": "ACTIVE"
   },
   "ATIC.JK": {
@@ -5405,10 +5405,10 @@
     "return_60d": -0.46464646464646464,
     "price_vs_ma20": -0.16535433070866146,
     "price_vs_ma60": -0.32868904369854346,
-    "raw_momentum_score": 15.18,
+    "raw_momentum_score": 15.24,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 15.18,
+    "momentum_score": 15.24,
     "liquidity_state": "ACTIVE"
   },
   "TRST.JK": {
@@ -5429,10 +5429,10 @@
     "return_60d": -0.48,
     "price_vs_ma20": -0.25072046109510093,
     "price_vs_ma60": -0.3417721518987342,
-    "raw_momentum_score": 10.5,
+    "raw_momentum_score": 10.58,
     "momentum_evidence": "LIMITED",
     "evidence_adjustment": 0.75,
-    "momentum_score": 7.88,
+    "momentum_score": 7.93,
     "liquidity_state": "LOW_ACTIVITY"
   },
   "GRIA.JK": {
@@ -5441,10 +5441,10 @@
     "return_60d": -0.32417582417582413,
     "price_vs_ma20": -0.004854368932038833,
     "price_vs_ma60": -0.09912109375,
-    "raw_momentum_score": 62.29,
+    "raw_momentum_score": 62.32,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 56.06,
+    "momentum_score": 56.08,
     "liquidity_state": "CAUTION"
   },
   "JKON.JK": {
@@ -5477,10 +5477,10 @@
     "return_60d": -0.2603773584905661,
     "price_vs_ma20": -0.12323864907179605,
     "price_vs_ma60": -0.2474081658773839,
-    "raw_momentum_score": 28.05,
+    "raw_momentum_score": 28.08,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 28.05,
+    "momentum_score": 28.08,
     "liquidity_state": "ACTIVE"
   },
   "HERO.JK": {
@@ -5513,10 +5513,10 @@
     "return_60d": -0.575,
     "price_vs_ma20": -0.2255125284738041,
     "price_vs_ma60": -0.44625407166123776,
-    "raw_momentum_score": 7.0,
+    "raw_momentum_score": 7.05,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 6.3,
+    "momentum_score": 6.35,
     "liquidity_state": "CAUTION"
   },
   "ITMA.JK": {
@@ -5525,10 +5525,10 @@
     "return_60d": -0.23420074349442377,
     "price_vs_ma20": -0.05569562227824887,
     "price_vs_ma60": -0.21318989114520337,
-    "raw_momentum_score": 39.74,
+    "raw_momentum_score": 39.76,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 39.74,
+    "momentum_score": 39.76,
     "liquidity_state": "ACTIVE"
   },
   "MLIA.JK": {
@@ -5597,10 +5597,10 @@
     "return_60d": -0.36979166666666663,
     "price_vs_ma20": -0.13416815742397137,
     "price_vs_ma60": -0.2832461249876592,
-    "raw_momentum_score": 22.05,
+    "raw_momentum_score": 22.08,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 22.05,
+    "momentum_score": 22.08,
     "liquidity_state": "ACTIVE"
   },
   "CFIN.JK": {
@@ -5657,10 +5657,10 @@
     "return_60d": -0.6881720430107527,
     "price_vs_ma20": -0.16786226685796268,
     "price_vs_ma60": -0.5139664804469273,
-    "raw_momentum_score": 8.21,
+    "raw_momentum_score": 8.26,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 7.39,
+    "momentum_score": 7.44,
     "liquidity_state": "CAUTION"
   },
   "CSRA.JK": {
@@ -5705,10 +5705,10 @@
     "return_60d": -0.6188679245283019,
     "price_vs_ma20": -0.20126532226176352,
     "price_vs_ma60": -0.44378155117026163,
-    "raw_momentum_score": 6.66,
+    "raw_momentum_score": 6.74,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 6.66,
+    "momentum_score": 6.74,
     "liquidity_state": "ACTIVE"
   },
   "FMII.JK": {
@@ -5753,10 +5753,10 @@
     "return_60d": -0.7418300653594772,
     "price_vs_ma20": -0.3408427200667501,
     "price_vs_ma60": -0.6947646339107476,
-    "raw_momentum_score": 0.76,
+    "raw_momentum_score": 0.79,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 0.76,
+    "momentum_score": 0.79,
     "liquidity_state": "ACTIVE"
   },
   "ERAL.JK": {
@@ -5777,10 +5777,10 @@
     "return_60d": -0.4285714285714286,
     "price_vs_ma20": -0.2920353982300885,
     "price_vs_ma60": -0.3924516722921142,
-    "raw_momentum_score": 8.32,
+    "raw_momentum_score": 8.39,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 8.32,
+    "momentum_score": 8.39,
     "liquidity_state": "ACTIVE"
   },
   "INDS.JK": {
@@ -5825,10 +5825,10 @@
     "return_60d": -0.302547770700637,
     "price_vs_ma20": -0.15753029428736298,
     "price_vs_ma60": -0.18115535614133482,
-    "raw_momentum_score": 26.39,
+    "raw_momentum_score": 26.42,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 26.39,
+    "momentum_score": 26.42,
     "liquidity_state": "ACTIVE"
   },
   "DEPO.JK": {
@@ -5837,10 +5837,10 @@
     "return_60d": -0.22540983606557374,
     "price_vs_ma20": -0.11371629542790151,
     "price_vs_ma60": -0.18785361312038962,
-    "raw_momentum_score": 36.47,
+    "raw_momentum_score": 36.5,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 32.83,
+    "momentum_score": 32.85,
     "liquidity_state": "CAUTION"
   },
   "ACST.JK": {
@@ -5873,10 +5873,10 @@
     "return_60d": -0.34523809523809523,
     "price_vs_ma20": -0.13657770800627944,
     "price_vs_ma60": -0.2803402028132156,
-    "raw_momentum_score": 22.42,
+    "raw_momentum_score": 22.45,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 22.42,
+    "momentum_score": 22.45,
     "liquidity_state": "ACTIVE"
   },
   "BVIC.JK": {
@@ -5885,10 +5885,10 @@
     "return_60d": -0.23913043478260865,
     "price_vs_ma20": -0.06166219839142084,
     "price_vs_ma60": -0.1876208897485494,
-    "raw_momentum_score": 39.47,
+    "raw_momentum_score": 39.5,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 35.53,
+    "momentum_score": 35.55,
     "liquidity_state": "CAUTION"
   },
   "SQMI.JK": {
@@ -5921,10 +5921,10 @@
     "return_60d": -0.3431372549019608,
     "price_vs_ma20": -0.27879440258342303,
     "price_vs_ma60": -0.3896143334345582,
-    "raw_momentum_score": 9.76,
+    "raw_momentum_score": 9.82,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 9.76,
+    "momentum_score": 9.82,
     "liquidity_state": "ACTIVE"
   },
   "SUNI.JK": {
@@ -5945,10 +5945,10 @@
     "return_60d": -0.7076023391812866,
     "price_vs_ma20": -0.35379644588045234,
     "price_vs_ma60": -0.5991716213507916,
-    "raw_momentum_score": 1.05,
+    "raw_momentum_score": 1.11,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 1.05,
+    "momentum_score": 1.11,
     "liquidity_state": "ACTIVE"
   },
   "BLES.JK": {
@@ -5981,10 +5981,10 @@
     "return_60d": -0.3820754716981132,
     "price_vs_ma20": -0.2058199454380114,
     "price_vs_ma60": -0.36872540358204164,
-    "raw_momentum_score": 11.45,
+    "raw_momentum_score": 11.53,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 11.45,
+    "momentum_score": 11.53,
     "liquidity_state": "ACTIVE"
   },
   "BMHS.JK": {
@@ -6029,10 +6029,10 @@
     "return_60d": -0.5216049382716049,
     "price_vs_ma20": -0.15254237288135597,
     "price_vs_ma60": -0.39183886999738426,
-    "raw_momentum_score": 12.13,
+    "raw_momentum_score": 12.18,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 12.13,
+    "momentum_score": 12.18,
     "liquidity_state": "ACTIVE"
   },
   "DVLA.JK": {
@@ -6053,10 +6053,10 @@
     "return_60d": -0.5130434782608695,
     "price_vs_ma20": -0.08720456397718013,
     "price_vs_ma60": -0.37673900946021144,
-    "raw_momentum_score": 20.76,
+    "raw_momentum_score": 20.82,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 20.76,
+    "momentum_score": 20.82,
     "liquidity_state": "ACTIVE"
   },
   "RONY.JK": {
@@ -6125,10 +6125,10 @@
     "return_60d": -0.22891566265060237,
     "price_vs_ma20": -0.07380607814761209,
     "price_vs_ma60": -0.18297872340425525,
-    "raw_momentum_score": 38.92,
+    "raw_momentum_score": 38.95,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 38.92,
+    "momentum_score": 38.95,
     "liquidity_state": "ACTIVE"
   },
   "KOTA.JK": {
@@ -6137,10 +6137,10 @@
     "return_60d": -0.6888888888888889,
     "price_vs_ma20": -0.36687394007914076,
     "price_vs_ma60": -0.6246229471567423,
-    "raw_momentum_score": 1.18,
+    "raw_momentum_score": 1.24,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 1.18,
+    "momentum_score": 1.24,
     "liquidity_state": "ACTIVE"
   },
   "PSSI.JK": {
@@ -6161,10 +6161,10 @@
     "return_60d": -0.28365384615384615,
     "price_vs_ma20": -0.11283119976183387,
     "price_vs_ma60": -0.2677532967483004,
-    "raw_momentum_score": 27.29,
+    "raw_momentum_score": 27.32,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 27.29,
+    "momentum_score": 27.32,
     "liquidity_state": "ACTIVE"
   },
   "PNBS.JK": {
@@ -6173,10 +6173,10 @@
     "return_60d": -0.33333333333333337,
     "price_vs_ma20": -0.10643889618922464,
     "price_vs_ma60": -0.23937360178970923,
-    "raw_momentum_score": 29.74,
+    "raw_momentum_score": 29.76,
     "momentum_evidence": "INSUFFICIENT",
     "evidence_adjustment": 0.5,
-    "momentum_score": 14.87,
+    "momentum_score": 14.88,
     "liquidity_state": "STALE"
   },
   "AMAG.JK": {
@@ -6269,10 +6269,10 @@
     "return_60d": -0.5055118110236221,
     "price_vs_ma20": -0.25086484552069666,
     "price_vs_ma60": -0.46663646915607393,
-    "raw_momentum_score": 5.66,
+    "raw_momentum_score": 5.74,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 5.66,
+    "momentum_score": 5.74,
     "liquidity_state": "ACTIVE"
   },
   "BFIN.JK": {
@@ -6281,10 +6281,10 @@
     "return_60d": -0.22404371584699456,
     "price_vs_ma20": -0.09783989834815754,
     "price_vs_ma60": -0.20336605890603088,
-    "raw_momentum_score": 34.92,
+    "raw_momentum_score": 34.95,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 31.43,
+    "momentum_score": 31.45,
     "liquidity_state": "CAUTION"
   },
   "ENZO.JK": {
@@ -6293,10 +6293,10 @@
     "return_60d": -0.45333333333333337,
     "price_vs_ma20": -0.1816367265469062,
     "price_vs_ma60": -0.36070686070686075,
-    "raw_momentum_score": 11.79,
+    "raw_momentum_score": 11.84,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 10.61,
+    "momentum_score": 10.66,
     "liquidity_state": "CAUTION"
   },
   "ANTM.JK": {
@@ -6377,10 +6377,10 @@
     "return_60d": -0.598,
     "price_vs_ma20": -0.2153801112520738,
     "price_vs_ma60": -0.4595684613833434,
-    "raw_momentum_score": 5.08,
+    "raw_momentum_score": 5.13,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 5.08,
+    "momentum_score": 5.13,
     "liquidity_state": "ACTIVE"
   },
   "BMRI.JK": {
@@ -6413,10 +6413,10 @@
     "return_60d": -0.6030219780219781,
     "price_vs_ma20": -0.12503784438389343,
     "price_vs_ma60": -0.23416659305715037,
-    "raw_momentum_score": 28.95,
+    "raw_momentum_score": 28.97,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 28.95,
+    "momentum_score": 28.97,
     "liquidity_state": "ACTIVE"
   },
   "NOBU.JK": {
@@ -6425,10 +6425,10 @@
     "return_60d": -0.2514851485148515,
     "price_vs_ma20": -0.08274690609075475,
     "price_vs_ma60": -0.2154420921544209,
-    "raw_momentum_score": 34.47,
+    "raw_momentum_score": 34.5,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 31.03,
+    "momentum_score": 31.05,
     "liquidity_state": "CAUTION"
   },
   "PWON.JK": {
@@ -6449,10 +6449,10 @@
     "return_60d": -0.5441988950276243,
     "price_vs_ma20": -0.2836987193401346,
     "price_vs_ma60": -0.5001767052052305,
-    "raw_momentum_score": 4.82,
+    "raw_momentum_score": 4.87,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 4.82,
+    "momentum_score": 4.87,
     "liquidity_state": "ACTIVE"
   },
   "ADRO.JK": {
@@ -6497,10 +6497,10 @@
     "return_60d": -0.48,
     "price_vs_ma20": 0.03585657370517925,
     "price_vs_ma60": -0.3281653746770027,
-    "raw_momentum_score": 42.53,
+    "raw_momentum_score": 42.58,
     "momentum_evidence": "LIMITED",
     "evidence_adjustment": 0.75,
-    "momentum_score": 31.89,
+    "momentum_score": 31.93,
     "liquidity_state": "LOW_ACTIVITY"
   },
   "ABMM.JK": {
@@ -6521,10 +6521,10 @@
     "return_60d": -0.31333333333333335,
     "price_vs_ma20": -0.0964912280701754,
     "price_vs_ma60": -0.23533778767631763,
-    "raw_momentum_score": 30.47,
+    "raw_momentum_score": 30.5,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 30.47,
+    "momentum_score": 30.5,
     "liquidity_state": "ACTIVE"
   },
   "JARR.JK": {
@@ -6581,10 +6581,10 @@
     "return_60d": -0.38009478672985786,
     "price_vs_ma20": -0.09493495709936339,
     "price_vs_ma60": -0.25552098353191166,
-    "raw_momentum_score": 27.5,
+    "raw_momentum_score": 27.53,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 27.5,
+    "momentum_score": 27.53,
     "liquidity_state": "ACTIVE"
   },
   "SMDR.JK": {
@@ -6797,10 +6797,10 @@
     "return_60d": -0.3057553956834532,
     "price_vs_ma20": -0.0703275529865125,
     "price_vs_ma60": -0.2116549799169446,
-    "raw_momentum_score": 34.39,
+    "raw_momentum_score": 34.42,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 34.39,
+    "momentum_score": 34.42,
     "liquidity_state": "ACTIVE"
   },
   "ANJT.JK": {
@@ -6821,10 +6821,10 @@
     "return_60d": -0.3214285714285714,
     "price_vs_ma20": -0.03234020881079702,
     "price_vs_ma60": -0.13423201063223855,
-    "raw_momentum_score": 51.16,
+    "raw_momentum_score": 51.18,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 51.16,
+    "momentum_score": 51.18,
     "liquidity_state": "ACTIVE"
   },
   "APLN.JK": {
@@ -6833,10 +6833,10 @@
     "return_60d": -0.3650793650793651,
     "price_vs_ma20": -0.08987485779294657,
     "price_vs_ma60": -0.2906753361903355,
-    "raw_momentum_score": 26.16,
+    "raw_momentum_score": 26.21,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 23.54,
+    "momentum_score": 23.59,
     "liquidity_state": "CAUTION"
   },
   "ARCI.JK": {
@@ -6845,10 +6845,10 @@
     "return_60d": -0.23694779116465858,
     "price_vs_ma20": -0.06242289661978784,
     "price_vs_ma60": -0.21654869081162798,
-    "raw_momentum_score": 35.0,
+    "raw_momentum_score": 35.03,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 35.0,
+    "momentum_score": 35.03,
     "liquidity_state": "ACTIVE"
   },
   "ARGO.JK": {
@@ -6869,10 +6869,10 @@
     "return_60d": -0.7823529411764706,
     "price_vs_ma20": -0.32889963724304716,
     "price_vs_ma60": -0.6760385251483607,
-    "raw_momentum_score": 1.03,
+    "raw_momentum_score": 1.08,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 1.03,
+    "momentum_score": 1.08,
     "liquidity_state": "ACTIVE"
   },
   "ARNA.JK": {
@@ -6893,10 +6893,10 @@
     "return_60d": -0.593625498007968,
     "price_vs_ma20": -0.14672912832524687,
     "price_vs_ma60": -0.3852211998232009,
-    "raw_momentum_score": 12.0,
+    "raw_momentum_score": 12.05,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 12.0,
+    "momentum_score": 12.05,
     "liquidity_state": "ACTIVE"
   },
   "ASDM.JK": {
@@ -6941,10 +6941,10 @@
     "return_60d": -0.02564102564102566,
     "price_vs_ma20": -0.37210839391936557,
     "price_vs_ma60": -0.45753033547466093,
-    "raw_momentum_score": 19.11,
+    "raw_momentum_score": 19.13,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 19.11,
+    "momentum_score": 19.13,
     "liquidity_state": "ACTIVE"
   },
   "ASMI.JK": {
@@ -6965,10 +6965,10 @@
     "return_60d": -0.23770491803278693,
     "price_vs_ma20": -0.06720160481444337,
     "price_vs_ma60": -0.19492136776799884,
-    "raw_momentum_score": 39.16,
+    "raw_momentum_score": 39.18,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 35.24,
+    "momentum_score": 35.27,
     "liquidity_state": "CAUTION"
   },
   "ASSA.JK": {
@@ -7037,10 +7037,10 @@
     "return_60d": -0.6,
     "price_vs_ma20": -0.17695473251028804,
     "price_vs_ma60": -0.47916666666666663,
-    "raw_momentum_score": 8.76,
+    "raw_momentum_score": 8.82,
     "momentum_evidence": "LIMITED",
     "evidence_adjustment": 0.75,
-    "momentum_score": 6.57,
+    "momentum_score": 6.61,
     "liquidity_state": "LOW_ACTIVITY"
   },
   "BACA.JK": {
@@ -7049,10 +7049,10 @@
     "return_60d": -0.24786324786324787,
     "price_vs_ma20": -0.05427189682966149,
     "price_vs_ma60": -0.18631530282015718,
-    "raw_momentum_score": 40.92,
+    "raw_momentum_score": 40.95,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 40.92,
+    "momentum_score": 40.95,
     "liquidity_state": "ACTIVE"
   },
   "BALI.JK": {
@@ -7073,10 +7073,10 @@
     "return_60d": -0.3786764705882353,
     "price_vs_ma20": -0.1322207958921694,
     "price_vs_ma60": -0.28676936062460434,
-    "raw_momentum_score": 20.39,
+    "raw_momentum_score": 20.42,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 20.39,
+    "momentum_score": 20.42,
     "liquidity_state": "ACTIVE"
   },
   "BAPI.JK": {
@@ -7085,10 +7085,10 @@
     "return_60d": -0.26315789473684215,
     "price_vs_ma20": -0.16666666666666674,
     "price_vs_ma60": -0.2727272727272727,
-    "raw_momentum_score": 21.55,
+    "raw_momentum_score": 21.58,
     "momentum_evidence": "LIMITED",
     "evidence_adjustment": 0.75,
-    "momentum_score": 16.16,
+    "momentum_score": 16.18,
     "liquidity_state": "LOW_ACTIVITY"
   },
   "BBHI.JK": {
@@ -7097,10 +7097,10 @@
     "return_60d": -0.33333333333333337,
     "price_vs_ma20": -0.044966175885395976,
     "price_vs_ma60": -0.2396240363290738,
-    "raw_momentum_score": 33.95,
+    "raw_momentum_score": 33.97,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 30.55,
+    "momentum_score": 30.58,
     "liquidity_state": "CAUTION"
   },
   "BBKP.JK": {
@@ -7109,10 +7109,10 @@
     "return_60d": -0.4107142857142857,
     "price_vs_ma20": -0.07821229050279321,
     "price_vs_ma60": -0.27312775330396477,
-    "raw_momentum_score": 26.45,
+    "raw_momentum_score": 26.47,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 23.8,
+    "momentum_score": 23.83,
     "liquidity_state": "CAUTION"
   },
   "BBMD.JK": {
@@ -7145,10 +7145,10 @@
     "return_60d": -0.39148936170212767,
     "price_vs_ma20": -0.15783274440518258,
     "price_vs_ma60": -0.31150698122291764,
-    "raw_momentum_score": 17.5,
+    "raw_momentum_score": 17.55,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 17.5,
+    "momentum_score": 17.55,
     "liquidity_state": "ACTIVE"
   },
   "BBTN.JK": {
@@ -7157,10 +7157,10 @@
     "return_60d": -0.2520661157024794,
     "price_vs_ma20": -0.030530262453133394,
     "price_vs_ma60": -0.1691530869864586,
-    "raw_momentum_score": 47.0,
+    "raw_momentum_score": 47.03,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 47.0,
+    "momentum_score": 47.03,
     "liquidity_state": "ACTIVE"
   },
   "BBYB.JK": {
@@ -7169,10 +7169,10 @@
     "return_60d": -0.41015625,
     "price_vs_ma20": -0.07447134538768008,
     "price_vs_ma60": -0.28633320204805046,
-    "raw_momentum_score": 26.58,
+    "raw_momentum_score": 26.61,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 26.58,
+    "momentum_score": 26.61,
     "liquidity_state": "ACTIVE"
   },
   "BCAP.JK": {
@@ -7181,10 +7181,10 @@
     "return_60d": -0.64,
     "price_vs_ma20": -0.17995444191343957,
     "price_vs_ma60": -0.5231788079470199,
-    "raw_momentum_score": 6.58,
+    "raw_momentum_score": 6.66,
     "momentum_evidence": "LIMITED",
     "evidence_adjustment": 0.75,
-    "momentum_score": 4.93,
+    "momentum_score": 4.99,
     "liquidity_state": "LOW_ACTIVITY"
   },
   "BCIC.JK": {
@@ -7193,10 +7193,10 @@
     "return_60d": -0.2615384615384615,
     "price_vs_ma20": -0.09433962264150941,
     "price_vs_ma60": -0.22371967654986524,
-    "raw_momentum_score": 31.84,
+    "raw_momentum_score": 31.87,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 31.84,
+    "momentum_score": 31.87,
     "liquidity_state": "ACTIVE"
   },
   "BDMN.JK": {
@@ -7241,10 +7241,10 @@
     "return_60d": -0.3296089385474861,
     "price_vs_ma20": -0.16579770594369136,
     "price_vs_ma60": -0.2733878292461399,
-    "raw_momentum_score": 20.26,
+    "raw_momentum_score": 20.29,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 20.26,
+    "momentum_score": 20.29,
     "liquidity_state": "ACTIVE"
   },
   "BGTG.JK": {
@@ -7253,10 +7253,10 @@
     "return_60d": -0.23636363636363633,
     "price_vs_ma20": -0.06925207756232687,
     "price_vs_ma60": -0.2081696779261586,
-    "raw_momentum_score": 37.55,
+    "raw_momentum_score": 37.58,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 33.8,
+    "momentum_score": 33.82,
     "liquidity_state": "CAUTION"
   },
   "BHAT.JK": {
@@ -7277,10 +7277,10 @@
     "return_60d": -0.3846153846153846,
     "price_vs_ma20": -0.09348441926345596,
     "price_vs_ma60": -0.2743764172335601,
-    "raw_momentum_score": 23.71,
+    "raw_momentum_score": 23.74,
     "momentum_evidence": "LIMITED",
     "evidence_adjustment": 0.75,
-    "momentum_score": 17.78,
+    "momentum_score": 17.8,
     "liquidity_state": "LOW_ACTIVITY"
   },
   "BINA.JK": {
@@ -7301,10 +7301,10 @@
     "return_60d": -0.5161290322580645,
     "price_vs_ma20": -0.16805324459234616,
     "price_vs_ma60": -0.399919989331911,
-    "raw_momentum_score": 10.03,
+    "raw_momentum_score": 10.11,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 10.03,
+    "momentum_score": 10.11,
     "liquidity_state": "ACTIVE"
   },
   "BIRD.JK": {
@@ -7325,10 +7325,10 @@
     "return_60d": -0.26618705035971224,
     "price_vs_ma20": -0.19779787652379077,
     "price_vs_ma60": -0.25474914758889433,
-    "raw_momentum_score": 22.55,
+    "raw_momentum_score": 22.58,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 20.3,
+    "momentum_score": 20.32,
     "liquidity_state": "CAUTION"
   },
   "BJBR.JK": {
@@ -7361,10 +7361,10 @@
     "return_60d": -0.4931506849315068,
     "price_vs_ma20": -0.1581342434584756,
     "price_vs_ma60": -0.3852118526723899,
-    "raw_momentum_score": 12.87,
+    "raw_momentum_score": 12.92,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 12.87,
+    "momentum_score": 12.92,
     "liquidity_state": "ACTIVE"
   },
   "BMAS.JK": {
@@ -7373,10 +7373,10 @@
     "return_60d": -0.244,
     "price_vs_ma20": -0.09612625538020081,
     "price_vs_ma60": -0.20300804722915278,
-    "raw_momentum_score": 35.58,
+    "raw_momentum_score": 35.61,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 32.02,
+    "momentum_score": 32.04,
     "liquidity_state": "CAUTION"
   },
   "BNBA.JK": {
@@ -7397,10 +7397,10 @@
     "return_60d": -0.6176470588235294,
     "price_vs_ma20": -0.22542204568023838,
     "price_vs_ma60": -0.49008498583569404,
-    "raw_momentum_score": 4.84,
+    "raw_momentum_score": 4.89,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 4.84,
+    "momentum_score": 4.89,
     "liquidity_state": "ACTIVE"
   },
   "BNII.JK": {
@@ -7421,10 +7421,10 @@
     "return_60d": -0.37037037037037035,
     "price_vs_ma20": -0.1595859725011587,
     "price_vs_ma60": -0.2935676564799585,
-    "raw_momentum_score": 18.82,
+    "raw_momentum_score": 18.87,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 18.82,
+    "momentum_score": 18.87,
     "liquidity_state": "ACTIVE"
   },
   "BOGA.JK": {
@@ -7469,10 +7469,10 @@
     "return_60d": -0.44266666666666665,
     "price_vs_ma20": -0.023934617629889132,
     "price_vs_ma60": -0.26371722983882806,
-    "raw_momentum_score": 33.26,
+    "raw_momentum_score": 33.29,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 33.26,
+    "momentum_score": 33.29,
     "liquidity_state": "ACTIVE"
   },
   "BRIS.JK": {
@@ -7481,10 +7481,10 @@
     "return_60d": -0.3593314763231198,
     "price_vs_ma20": 0.04261106074342691,
     "price_vs_ma60": -0.21630984155829414,
-    "raw_momentum_score": 48.37,
+    "raw_momentum_score": 48.39,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 48.37,
+    "momentum_score": 48.39,
     "liquidity_state": "ACTIVE"
   },
   "BRPT.JK": {
@@ -7493,10 +7493,10 @@
     "return_60d": -0.5641025641025641,
     "price_vs_ma20": -0.31479242241031846,
     "price_vs_ma60": -0.4414937304933473,
-    "raw_momentum_score": 5.82,
+    "raw_momentum_score": 5.87,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 5.82,
+    "momentum_score": 5.87,
     "liquidity_state": "ACTIVE"
   },
   "BSDE.JK": {
@@ -7505,10 +7505,10 @@
     "return_60d": -0.22352941176470587,
     "price_vs_ma20": -0.061833688699360345,
     "price_vs_ma60": -0.18778751208649547,
-    "raw_momentum_score": 43.68,
+    "raw_momentum_score": 43.71,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 43.68,
+    "momentum_score": 43.71,
     "liquidity_state": "ACTIVE"
   },
   "BSIM.JK": {
@@ -7589,10 +7589,10 @@
     "return_60d": -0.5068493150684932,
     "price_vs_ma20": -0.19672740795834875,
     "price_vs_ma60": -0.40121973757161344,
-    "raw_momentum_score": 9.5,
+    "raw_momentum_score": 9.55,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 9.5,
+    "momentum_score": 9.55,
     "liquidity_state": "ACTIVE"
   },
   "BUMI.JK": {
@@ -7601,10 +7601,10 @@
     "return_60d": -0.38378378378378375,
     "price_vs_ma20": -0.15241635687732347,
     "price_vs_ma60": -0.3421179186303741,
-    "raw_momentum_score": 15.16,
+    "raw_momentum_score": 15.21,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 15.16,
+    "momentum_score": 15.21,
     "liquidity_state": "ACTIVE"
   },
   "BUVA.JK": {
@@ -7613,10 +7613,10 @@
     "return_60d": -0.6635761589403973,
     "price_vs_ma20": -0.29821932472419554,
     "price_vs_ma60": -0.5632580305258988,
-    "raw_momentum_score": 2.05,
+    "raw_momentum_score": 2.11,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 2.05,
+    "momentum_score": 2.11,
     "liquidity_state": "ACTIVE"
   },
   "BWPT.JK": {
@@ -7637,10 +7637,10 @@
     "return_60d": -0.3014553014553014,
     "price_vs_ma20": -0.16020994751312168,
     "price_vs_ma60": -0.30819120826327173,
-    "raw_momentum_score": 20.84,
+    "raw_momentum_score": 20.89,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 20.84,
+    "momentum_score": 20.89,
     "liquidity_state": "ACTIVE"
   },
   "CANI.JK": {
@@ -7697,10 +7697,10 @@
     "return_60d": -0.2663043478260869,
     "price_vs_ma20": -0.14502849905003168,
     "price_vs_ma60": -0.23400633599697385,
-    "raw_momentum_score": 28.79,
+    "raw_momentum_score": 28.82,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 28.79,
+    "momentum_score": 28.82,
     "liquidity_state": "ACTIVE"
   },
   "CBRE.JK": {
@@ -7709,10 +7709,10 @@
     "return_60d": -0.6289473684210527,
     "price_vs_ma20": -0.17447306791569095,
     "price_vs_ma60": -0.4616950878086027,
-    "raw_momentum_score": 8.24,
+    "raw_momentum_score": 8.29,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 8.24,
+    "momentum_score": 8.29,
     "liquidity_state": "ACTIVE"
   },
   "CBUT.JK": {
@@ -7733,10 +7733,10 @@
     "return_60d": -0.5537414965986395,
     "price_vs_ma20": -0.18590220898485976,
     "price_vs_ma60": -0.42003359561488807,
-    "raw_momentum_score": 8.32,
+    "raw_momentum_score": 8.39,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 8.32,
+    "momentum_score": 8.39,
     "liquidity_state": "ACTIVE"
   },
   "CENT.JK": {
@@ -7745,10 +7745,10 @@
     "return_60d": -0.3132530120481928,
     "price_vs_ma20": -0.2255434782608695,
     "price_vs_ma60": -0.3710923133504965,
-    "raw_momentum_score": 13.42,
+    "raw_momentum_score": 13.47,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 13.42,
+    "momentum_score": 13.47,
     "liquidity_state": "ACTIVE"
   },
   "CHEM.JK": {
@@ -7757,10 +7757,10 @@
     "return_60d": -0.2407407407407407,
     "price_vs_ma20": -0.12299465240641716,
     "price_vs_ma60": -0.17972657552517513,
-    "raw_momentum_score": 37.87,
+    "raw_momentum_score": 37.89,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 34.08,
+    "momentum_score": 34.11,
     "liquidity_state": "CAUTION"
   },
   "CITA.JK": {
@@ -7829,10 +7829,10 @@
     "return_60d": -0.23958333333333337,
     "price_vs_ma20": -0.03502974223397226,
     "price_vs_ma60": -0.15329595979122368,
-    "raw_momentum_score": 46.11,
+    "raw_momentum_score": 46.13,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 41.49,
+    "momentum_score": 41.52,
     "liquidity_state": "CAUTION"
   },
   "COAL.JK": {
@@ -7853,10 +7853,10 @@
     "return_60d": -0.6222222222222222,
     "price_vs_ma20": -0.30815210479460764,
     "price_vs_ma60": -0.5798470766933552,
-    "raw_momentum_score": 1.95,
+    "raw_momentum_score": 2.0,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 1.95,
+    "momentum_score": 2.0,
     "liquidity_state": "ACTIVE"
   },
   "CPIN.JK": {
@@ -7865,10 +7865,10 @@
     "return_60d": -0.2698412698412699,
     "price_vs_ma20": -0.13207547169811318,
     "price_vs_ma60": -0.21318205142824553,
-    "raw_momentum_score": 30.39,
+    "raw_momentum_score": 30.42,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 30.39,
+    "momentum_score": 30.42,
     "liquidity_state": "ACTIVE"
   },
   "CPRO.JK": {
@@ -7877,10 +7877,10 @@
     "return_60d": -0.41509433962264153,
     "price_vs_ma20": -0.10533910533910529,
     "price_vs_ma60": -0.28489042675893894,
-    "raw_momentum_score": 23.82,
+    "raw_momentum_score": 23.84,
     "momentum_evidence": "LIMITED",
     "evidence_adjustment": 0.75,
-    "momentum_score": 17.86,
+    "momentum_score": 17.88,
     "liquidity_state": "LOW_ACTIVITY"
   },
   "CSMI.JK": {
@@ -7889,10 +7889,10 @@
     "return_60d": 0.7724550898203593,
     "price_vs_ma20": -0.3588910547974875,
     "price_vs_ma60": -0.15717539863325736,
-    "raw_momentum_score": 38.03,
+    "raw_momentum_score": 38.05,
     "momentum_evidence": "LIMITED",
     "evidence_adjustment": 0.75,
-    "momentum_score": 28.52,
+    "momentum_score": 28.54,
     "liquidity_state": "LOW_ACTIVITY"
   },
   "CTBN.JK": {
@@ -7901,10 +7901,10 @@
     "return_60d": -0.4837092731829574,
     "price_vs_ma20": -0.17862838915470491,
     "price_vs_ma60": -0.29752770673486784,
-    "raw_momentum_score": 15.87,
+    "raw_momentum_score": 15.92,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 15.87,
+    "momentum_score": 15.92,
     "liquidity_state": "ACTIVE"
   },
   "CTRA.JK": {
@@ -7925,10 +7925,10 @@
     "return_60d": -0.5190839694656488,
     "price_vs_ma20": -0.20604914933837426,
     "price_vs_ma60": -0.406872744390397,
-    "raw_momentum_score": 10.16,
+    "raw_momentum_score": 10.21,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 10.16,
+    "momentum_score": 10.21,
     "liquidity_state": "ACTIVE"
   },
   "CUAN.JK": {
@@ -7937,10 +7937,10 @@
     "return_60d": -0.6137931034482759,
     "price_vs_ma20": -0.30578512396694213,
     "price_vs_ma60": -0.5506519558676028,
-    "raw_momentum_score": 2.47,
+    "raw_momentum_score": 2.53,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 2.47,
+    "momentum_score": 2.53,
     "liquidity_state": "ACTIVE"
   },
   "CYBR.JK": {
@@ -7949,10 +7949,10 @@
     "return_60d": -0.40689655172413797,
     "price_vs_ma20": -0.14235851408626288,
     "price_vs_ma60": -0.2871943638624119,
-    "raw_momentum_score": 18.74,
+    "raw_momentum_score": 18.76,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 18.74,
+    "momentum_score": 18.76,
     "liquidity_state": "ACTIVE"
   },
   "DAAZ.JK": {
@@ -7961,10 +7961,10 @@
     "return_60d": -0.18130311614730876,
     "price_vs_ma20": -0.17722419928825628,
     "price_vs_ma60": -0.18211405122399882,
-    "raw_momentum_score": 26.79,
+    "raw_momentum_score": 26.82,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 26.79,
+    "momentum_score": 26.82,
     "liquidity_state": "ACTIVE"
   },
   "DATA.JK": {
@@ -7973,10 +7973,10 @@
     "return_60d": -0.578125,
     "price_vs_ma20": -0.23530800094406423,
     "price_vs_ma60": -0.46274596506743315,
-    "raw_momentum_score": 5.24,
+    "raw_momentum_score": 5.32,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 5.24,
+    "momentum_score": 5.32,
     "liquidity_state": "ACTIVE"
   },
   "DAYA.JK": {
@@ -8009,10 +8009,10 @@
     "return_60d": -0.5364806866952789,
     "price_vs_ma20": -0.1618160651920838,
     "price_vs_ma60": -0.39074840165475744,
-    "raw_momentum_score": 10.45,
+    "raw_momentum_score": 10.53,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 10.45,
+    "momentum_score": 10.53,
     "liquidity_state": "ACTIVE"
   },
   "DIVA.JK": {
@@ -8021,10 +8021,10 @@
     "return_60d": -0.35036496350364965,
     "price_vs_ma20": -0.11793855302279488,
     "price_vs_ma60": -0.286096256684492,
-    "raw_momentum_score": 21.63,
+    "raw_momentum_score": 21.66,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 21.63,
+    "momentum_score": 21.66,
     "liquidity_state": "ACTIVE"
   },
   "DKFT.JK": {
@@ -8081,10 +8081,10 @@
     "return_60d": -0.3556338028169014,
     "price_vs_ma20": -0.2260520194544301,
     "price_vs_ma60": -0.41386857417391765,
-    "raw_momentum_score": 13.0,
+    "raw_momentum_score": 13.05,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 13.0,
+    "momentum_score": 13.05,
     "liquidity_state": "ACTIVE"
   },
   "DRMA.JK": {
@@ -8129,10 +8129,10 @@
     "return_60d": -0.39,
     "price_vs_ma20": -0.172039362063115,
     "price_vs_ma60": -0.37425200889040866,
-    "raw_momentum_score": 11.45,
+    "raw_momentum_score": 11.5,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 11.45,
+    "momentum_score": 11.5,
     "liquidity_state": "ACTIVE"
   },
   "DUTI.JK": {
@@ -8153,10 +8153,10 @@
     "return_60d": -0.6210526315789473,
     "price_vs_ma20": -0.1270081842982721,
     "price_vs_ma60": -0.3467906554774325,
-    "raw_momentum_score": 15.11,
+    "raw_momentum_score": 15.16,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 15.11,
+    "momentum_score": 15.16,
     "liquidity_state": "ACTIVE"
   },
   "EDGE.JK": {
@@ -8177,10 +8177,10 @@
     "return_60d": -0.27652173913043476,
     "price_vs_ma20": -0.0002403268445085871,
     "price_vs_ma60": -0.05640405262362014,
-    "raw_momentum_score": 66.87,
+    "raw_momentum_score": 66.89,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 60.18,
+    "momentum_score": 60.21,
     "liquidity_state": "CAUTION"
   },
   "ELSA.JK": {
@@ -8189,10 +8189,10 @@
     "return_60d": -0.22695035460992907,
     "price_vs_ma20": -0.1237942122186495,
     "price_vs_ma60": -0.18545273383983063,
-    "raw_momentum_score": 38.58,
+    "raw_momentum_score": 38.61,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 34.72,
+    "momentum_score": 34.74,
     "liquidity_state": "CAUTION"
   },
   "EMAS.JK": {
@@ -8201,10 +8201,10 @@
     "return_60d": -0.30944625407166126,
     "price_vs_ma20": -0.17621915679036337,
     "price_vs_ma60": -0.29587600332133956,
-    "raw_momentum_score": 18.08,
+    "raw_momentum_score": 18.13,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 18.08,
+    "momentum_score": 18.13,
     "liquidity_state": "ACTIVE"
   },
   "EMTK.JK": {
@@ -8213,10 +8213,10 @@
     "return_60d": -0.4156862745098039,
     "price_vs_ma20": -0.10159782936388295,
     "price_vs_ma60": -0.3006062976725993,
-    "raw_momentum_score": 24.13,
+    "raw_momentum_score": 24.18,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 24.13,
+    "momentum_score": 24.18,
     "liquidity_state": "ACTIVE"
   },
   "ENRG.JK": {
@@ -8225,10 +8225,10 @@
     "return_60d": -0.45840653591718217,
     "price_vs_ma20": -0.29950900163666117,
     "price_vs_ma60": -0.5067384506676141,
-    "raw_momentum_score": 5.24,
+    "raw_momentum_score": 5.29,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 5.24,
+    "momentum_score": 5.29,
     "liquidity_state": "ACTIVE"
   },
   "EPAC.JK": {
@@ -8237,10 +8237,10 @@
     "return_60d": -0.2666666666666667,
     "price_vs_ma20": -0.040348964013086186,
     "price_vs_ma60": -0.12669533575917957,
-    "raw_momentum_score": 46.34,
+    "raw_momentum_score": 46.37,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 41.71,
+    "momentum_score": 41.73,
     "liquidity_state": "CAUTION"
   },
   "EPMT.JK": {
@@ -8273,10 +8273,10 @@
     "return_60d": -0.3154929577464789,
     "price_vs_ma20": -0.06430496726992685,
     "price_vs_ma60": -0.17738659444820581,
-    "raw_momentum_score": 39.16,
+    "raw_momentum_score": 39.18,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 35.24,
+    "momentum_score": 35.27,
     "liquidity_state": "CAUTION"
   },
   "EURO.JK": {
@@ -8285,10 +8285,10 @@
     "return_60d": -0.5514285714285714,
     "price_vs_ma20": -0.2784926470588235,
     "price_vs_ma60": -0.41264496820052377,
-    "raw_momentum_score": 6.18,
+    "raw_momentum_score": 6.26,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 6.18,
+    "momentum_score": 6.26,
     "liquidity_state": "ACTIVE"
   },
   "EXCL.JK": {
@@ -8297,10 +8297,10 @@
     "return_60d": -0.435546875,
     "price_vs_ma20": -0.18808821463688719,
     "price_vs_ma60": -0.37619167536065035,
-    "raw_momentum_score": 10.89,
+    "raw_momentum_score": 10.95,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 10.89,
+    "momentum_score": 10.95,
     "liquidity_state": "ACTIVE"
   },
   "FAPA.JK": {
@@ -8333,10 +8333,10 @@
     "return_60d": -0.7215686274509804,
     "price_vs_ma20": -0.2782719186785261,
     "price_vs_ma60": -0.5508105970739423,
-    "raw_momentum_score": 2.5,
+    "raw_momentum_score": 2.55,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 2.5,
+    "momentum_score": 2.55,
     "liquidity_state": "ACTIVE"
   },
   "FISH.JK": {
@@ -8345,10 +8345,10 @@
     "return_60d": -0.2633333333333333,
     "price_vs_ma20": -0.12231930103256561,
     "price_vs_ma60": -0.2402669951585642,
-    "raw_momentum_score": 28.26,
+    "raw_momentum_score": 28.29,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 28.26,
+    "momentum_score": 28.29,
     "liquidity_state": "ACTIVE"
   },
   "FOOD.JK": {
@@ -8369,10 +8369,10 @@
     "return_60d": -0.3411764705882353,
     "price_vs_ma20": -0.07894736842105265,
     "price_vs_ma60": -0.2405063291139241,
-    "raw_momentum_score": 29.29,
+    "raw_momentum_score": 29.32,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 29.29,
+    "momentum_score": 29.32,
     "liquidity_state": "ACTIVE"
   },
   "FPNI.JK": {
@@ -8381,10 +8381,10 @@
     "return_60d": -0.18518518518518523,
     "price_vs_ma20": -0.135772158114412,
     "price_vs_ma60": -0.2914416076760493,
-    "raw_momentum_score": 26.32,
+    "raw_momentum_score": 26.34,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 26.32,
+    "momentum_score": 26.34,
     "liquidity_state": "ACTIVE"
   },
   "GEMS.JK": {
@@ -8405,10 +8405,10 @@
     "return_60d": -0.23371647509578541,
     "price_vs_ma20": -0.07883626314577419,
     "price_vs_ma60": -0.16257647305124556,
-    "raw_momentum_score": 42.13,
+    "raw_momentum_score": 42.16,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 42.13,
+    "momentum_score": 42.16,
     "liquidity_state": "ACTIVE"
   },
   "GGRP.JK": {
@@ -8429,10 +8429,10 @@
     "return_60d": -0.5135135135135135,
     "price_vs_ma20": -0.14792899408284022,
     "price_vs_ma60": -0.35580077542499255,
-    "raw_momentum_score": 14.53,
+    "raw_momentum_score": 14.58,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 13.07,
+    "momentum_score": 13.12,
     "liquidity_state": "CAUTION"
   },
   "GJTL.JK": {
@@ -8453,10 +8453,10 @@
     "return_60d": -0.3870967741935484,
     "price_vs_ma20": -0.08543922984356189,
     "price_vs_ma60": -0.26475330538535946,
-    "raw_momentum_score": 26.03,
+    "raw_momentum_score": 26.05,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 23.42,
+    "momentum_score": 23.45,
     "liquidity_state": "CAUTION"
   },
   "GOLF.JK": {
@@ -8465,10 +8465,10 @@
     "return_60d": -0.323170731707317,
     "price_vs_ma20": -0.1539634146341463,
     "price_vs_ma60": -0.28170836928386545,
-    "raw_momentum_score": 19.92,
+    "raw_momentum_score": 19.95,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 19.92,
+    "momentum_score": 19.95,
     "liquidity_state": "ACTIVE"
   },
   "GOOD.JK": {
@@ -8489,10 +8489,10 @@
     "return_60d": -0.648936170212766,
     "price_vs_ma20": -0.2666666666666667,
     "price_vs_ma60": -0.5141104294478528,
-    "raw_momentum_score": 3.42,
+    "raw_momentum_score": 3.47,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 3.42,
+    "momentum_score": 3.47,
     "liquidity_state": "ACTIVE"
   },
   "HATM.JK": {
@@ -8501,10 +8501,10 @@
     "return_60d": -0.39322033898305087,
     "price_vs_ma20": -0.2893300248138958,
     "price_vs_ma60": -0.3472116699589728,
-    "raw_momentum_score": 11.32,
+    "raw_momentum_score": 11.37,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 11.32,
+    "momentum_score": 11.37,
     "liquidity_state": "ACTIVE"
   },
   "HEAL.JK": {
@@ -8513,10 +8513,10 @@
     "return_60d": -0.3631578947368421,
     "price_vs_ma20": -0.07003554616197527,
     "price_vs_ma60": -0.2066440826139221,
-    "raw_momentum_score": 34.37,
+    "raw_momentum_score": 34.39,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 34.37,
+    "momentum_score": 34.39,
     "liquidity_state": "ACTIVE"
   },
   "HEXA.JK": {
@@ -8525,10 +8525,10 @@
     "return_60d": -0.3452914798206278,
     "price_vs_ma20": -0.06679450303611378,
     "price_vs_ma60": -0.23208415516107828,
-    "raw_momentum_score": 35.08,
+    "raw_momentum_score": 35.11,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 35.08,
+    "momentum_score": 35.11,
     "liquidity_state": "ACTIVE"
   },
   "HMSP.JK": {
@@ -8549,10 +8549,10 @@
     "return_60d": -0.3853211009174312,
     "price_vs_ma20": -0.1715610510046368,
     "price_vs_ma60": -0.3367431116977396,
-    "raw_momentum_score": 13.68,
+    "raw_momentum_score": 13.74,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 13.68,
+    "momentum_score": 13.74,
     "liquidity_state": "ACTIVE"
   },
   "HRUM.JK": {
@@ -8561,10 +8561,10 @@
     "return_60d": -0.23976608187134507,
     "price_vs_ma20": -0.0943921978404737,
     "price_vs_ma60": -0.22046771936837906,
-    "raw_momentum_score": 33.58,
+    "raw_momentum_score": 33.61,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 33.58,
+    "momentum_score": 33.61,
     "liquidity_state": "ACTIVE"
   },
   "HUMI.JK": {
@@ -8573,10 +8573,10 @@
     "return_60d": -0.3740458015267175,
     "price_vs_ma20": 0.0006101281269066394,
     "price_vs_ma60": -0.2642440556303275,
-    "raw_momentum_score": 44.11,
+    "raw_momentum_score": 44.13,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 44.11,
+    "momentum_score": 44.13,
     "liquidity_state": "ACTIVE"
   },
   "IATA.JK": {
@@ -8585,10 +8585,10 @@
     "return_60d": -0.453125,
     "price_vs_ma20": -0.18509895227008155,
     "price_vs_ma60": -0.332697807435653,
-    "raw_momentum_score": 12.95,
+    "raw_momentum_score": 13.0,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 12.95,
+    "momentum_score": 13.0,
     "liquidity_state": "ACTIVE"
   },
   "IBST.JK": {
@@ -8621,10 +8621,10 @@
     "return_60d": -0.40336134453781514,
     "price_vs_ma20": -0.18903483723586523,
     "price_vs_ma60": -0.41330395262360553,
-    "raw_momentum_score": 9.74,
+    "raw_momentum_score": 9.82,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 9.74,
+    "momentum_score": 9.82,
     "liquidity_state": "ACTIVE"
   },
   "IFII.JK": {
@@ -8645,10 +8645,10 @@
     "return_60d": -0.35593220338983056,
     "price_vs_ma20": -0.4427131072410633,
     "price_vs_ma60": -0.4043887147335423,
-    "raw_momentum_score": 7.18,
+    "raw_momentum_score": 7.24,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 7.18,
+    "momentum_score": 7.24,
     "liquidity_state": "ACTIVE"
   },
   "IMAS.JK": {
@@ -8681,10 +8681,10 @@
     "return_60d": -0.49006622516556286,
     "price_vs_ma20": -0.1217564870259481,
     "price_vs_ma60": -0.3970636215334421,
-    "raw_momentum_score": 13.29,
+    "raw_momentum_score": 13.37,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 13.29,
+    "momentum_score": 13.37,
     "liquidity_state": "ACTIVE"
   },
   "INAI.JK": {
@@ -8693,10 +8693,10 @@
     "return_60d": -0.3908045977011494,
     "price_vs_ma20": -0.17445482866043616,
     "price_vs_ma60": -0.32362012123790285,
-    "raw_momentum_score": 15.26,
+    "raw_momentum_score": 15.32,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 15.26,
+    "momentum_score": 15.32,
     "liquidity_state": "ACTIVE"
   },
   "INCI.JK": {
@@ -8729,10 +8729,10 @@
     "return_60d": -0.3084677419354839,
     "price_vs_ma20": -0.17379260508250027,
     "price_vs_ma60": -0.3151186395553929,
-    "raw_momentum_score": 16.74,
+    "raw_momentum_score": 16.79,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 16.74,
+    "momentum_score": 16.79,
     "liquidity_state": "ACTIVE"
   },
   "INET.JK": {
@@ -8741,10 +8741,10 @@
     "return_60d": -0.31858407079646023,
     "price_vs_ma20": -0.16236062007070984,
     "price_vs_ma60": -0.42619387691734456,
-    "raw_momentum_score": 14.84,
+    "raw_momentum_score": 14.89,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 14.84,
+    "momentum_score": 14.89,
     "liquidity_state": "ACTIVE"
   },
   "INKP.JK": {
@@ -8753,10 +8753,10 @@
     "return_60d": -0.2373887240356083,
     "price_vs_ma20": -0.08751997159595237,
     "price_vs_ma60": -0.20449855550969875,
-    "raw_momentum_score": 35.87,
+    "raw_momentum_score": 35.89,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 35.87,
+    "momentum_score": 35.89,
     "liquidity_state": "ACTIVE"
   },
   "INPC.JK": {
@@ -8825,10 +8825,10 @@
     "return_60d": -0.3893805309734514,
     "price_vs_ma20": -0.011815252416756183,
     "price_vs_ma60": -0.12542909955109594,
-    "raw_momentum_score": 58.47,
+    "raw_momentum_score": 58.5,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 58.47,
+    "momentum_score": 58.5,
     "liquidity_state": "ACTIVE"
   },
   "ISSP.JK": {
@@ -8861,10 +8861,10 @@
     "return_60d": -0.3490909090909091,
     "price_vs_ma20": -0.2938856015779092,
     "price_vs_ma60": -0.34552102376599636,
-    "raw_momentum_score": 10.68,
+    "raw_momentum_score": 10.76,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 10.68,
+    "momentum_score": 10.76,
     "liquidity_state": "ACTIVE"
   },
   "JPFA.JK": {
@@ -8873,10 +8873,10 @@
     "return_60d": -0.3141592920353983,
     "price_vs_ma20": -0.12994667415099637,
     "price_vs_ma60": -0.24881870683736518,
-    "raw_momentum_score": 26.76,
+    "raw_momentum_score": 26.79,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 26.76,
+    "momentum_score": 26.79,
     "liquidity_state": "ACTIVE"
   },
   "JRPT.JK": {
@@ -8933,10 +8933,10 @@
     "return_60d": -0.23348017621145378,
     "price_vs_ma20": -0.05099536405781291,
     "price_vs_ma60": -0.15877684219008104,
-    "raw_momentum_score": 43.55,
+    "raw_momentum_score": 43.58,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 43.55,
+    "momentum_score": 43.58,
     "liquidity_state": "ACTIVE"
   },
   "KAQI.JK": {
@@ -8945,10 +8945,10 @@
     "return_60d": -0.4320987654320988,
     "price_vs_ma20": -0.15673693858845095,
     "price_vs_ma60": -0.2638036809815951,
-    "raw_momentum_score": 21.24,
+    "raw_momentum_score": 21.26,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 19.11,
+    "momentum_score": 19.14,
     "liquidity_state": "CAUTION"
   },
   "KEEN.JK": {
@@ -8981,10 +8981,10 @@
     "return_60d": -0.1893805309734513,
     "price_vs_ma20": -0.22778620805934924,
     "price_vs_ma60": -0.40541359240106456,
-    "raw_momentum_score": 15.66,
+    "raw_momentum_score": 15.68,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 15.66,
+    "momentum_score": 15.68,
     "liquidity_state": "ACTIVE"
   },
   "KIJA.JK": {
@@ -8993,10 +8993,10 @@
     "return_60d": -0.15200000000000002,
     "price_vs_ma20": -0.13327882256745704,
     "price_vs_ma60": -0.3415467439693549,
-    "raw_momentum_score": 26.76,
+    "raw_momentum_score": 26.79,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 26.76,
+    "momentum_score": 26.79,
     "liquidity_state": "ACTIVE"
   },
   "KINO.JK": {
@@ -9029,10 +9029,10 @@
     "return_60d": -0.24390243902439024,
     "price_vs_ma20": -0.037765131919296535,
     "price_vs_ma60": -0.07170187988687415,
-    "raw_momentum_score": 57.45,
+    "raw_momentum_score": 57.47,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 57.45,
+    "momentum_score": 57.47,
     "liquidity_state": "ACTIVE"
   },
   "KMTR.JK": {
@@ -9053,10 +9053,10 @@
     "return_60d": -0.6486486486486487,
     "price_vs_ma20": -0.13188647746243742,
     "price_vs_ma60": -0.49002942137953576,
-    "raw_momentum_score": 10.5,
+    "raw_momentum_score": 10.55,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 10.5,
+    "momentum_score": 10.55,
     "liquidity_state": "ACTIVE"
   },
   "KRAS.JK": {
@@ -9065,10 +9065,10 @@
     "return_60d": -0.3080357142857143,
     "price_vs_ma20": -0.15021929824561409,
     "price_vs_ma60": -0.27862240148929573,
-    "raw_momentum_score": 20.87,
+    "raw_momentum_score": 20.89,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 20.87,
+    "momentum_score": 20.89,
     "liquidity_state": "ACTIVE"
   },
   "KRYA.JK": {
@@ -9113,10 +9113,10 @@
     "return_60d": -0.3829787234042553,
     "price_vs_ma20": -0.2871773863170831,
     "price_vs_ma60": -0.40526375754813715,
-    "raw_momentum_score": 9.13,
+    "raw_momentum_score": 9.21,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 9.13,
+    "momentum_score": 9.21,
     "liquidity_state": "ACTIVE"
   },
   "LMPI.JK": {
@@ -9137,10 +9137,10 @@
     "return_60d": -0.3463414634146341,
     "price_vs_ma20": -0.1629359708485164,
     "price_vs_ma60": -0.25932749884845696,
-    "raw_momentum_score": 23.37,
+    "raw_momentum_score": 23.39,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 21.03,
+    "momentum_score": 21.06,
     "liquidity_state": "CAUTION"
   },
   "LPKR.JK": {
@@ -9149,10 +9149,10 @@
     "return_60d": -0.3650793650793651,
     "price_vs_ma20": -0.04875148632580251,
     "price_vs_ma60": -0.2255566311713456,
-    "raw_momentum_score": 38.03,
+    "raw_momentum_score": 38.05,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 34.22,
+    "momentum_score": 34.25,
     "liquidity_state": "CAUTION"
   },
   "LPPF.JK": {
@@ -9173,10 +9173,10 @@
     "return_60d": -0.36585365853658536,
     "price_vs_ma20": -0.07059874888293127,
     "price_vs_ma60": -0.25018024513338133,
-    "raw_momentum_score": 35.13,
+    "raw_momentum_score": 35.16,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 31.62,
+    "momentum_score": 31.64,
     "liquidity_state": "CAUTION"
   },
   "LSIP.JK": {
@@ -9233,10 +9233,10 @@
     "return_60d": -0.35151515151515156,
     "price_vs_ma20": -0.23393592267764451,
     "price_vs_ma60": -0.31883289124668435,
-    "raw_momentum_score": 15.39,
+    "raw_momentum_score": 15.47,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 13.86,
+    "momentum_score": 13.93,
     "liquidity_state": "CAUTION"
   },
   "MAYA.JK": {
@@ -9269,10 +9269,10 @@
     "return_60d": -0.4509090909090909,
     "price_vs_ma20": -0.14857626162954607,
     "price_vs_ma60": -0.3483655194735138,
-    "raw_momentum_score": 13.79,
+    "raw_momentum_score": 13.84,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 13.79,
+    "momentum_score": 13.84,
     "liquidity_state": "ACTIVE"
   },
   "MBSS.JK": {
@@ -9329,10 +9329,10 @@
     "return_60d": -0.7571428571428571,
     "price_vs_ma20": -0.235095613048369,
     "price_vs_ma60": -0.6009779951100245,
-    "raw_momentum_score": 2.84,
+    "raw_momentum_score": 2.92,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 2.84,
+    "momentum_score": 2.92,
     "liquidity_state": "ACTIVE"
   },
   "MDIY.JK": {
@@ -9353,10 +9353,10 @@
     "return_60d": -0.302405498281787,
     "price_vs_ma20": -0.09253464461332139,
     "price_vs_ma60": -0.24870466321243523,
-    "raw_momentum_score": 27.24,
+    "raw_momentum_score": 27.26,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 27.24,
+    "momentum_score": 27.26,
     "liquidity_state": "ACTIVE"
   },
   "MDLA.JK": {
@@ -9413,10 +9413,10 @@
     "return_60d": -0.2735849056603774,
     "price_vs_ma20": -0.09144542772861353,
     "price_vs_ma60": -0.1271490648025695,
-    "raw_momentum_score": 44.08,
+    "raw_momentum_score": 44.11,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 44.08,
+    "momentum_score": 44.11,
     "liquidity_state": "ACTIVE"
   },
   "MGLV.JK": {
@@ -9425,10 +9425,10 @@
     "return_60d": -0.05714285714285716,
     "price_vs_ma20": -0.22151450813871199,
     "price_vs_ma60": -0.33516889396279625,
-    "raw_momentum_score": 24.03,
+    "raw_momentum_score": 24.05,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 24.03,
+    "momentum_score": 24.05,
     "liquidity_state": "ACTIVE"
   },
   "MGRO.JK": {
@@ -9461,10 +9461,10 @@
     "return_60d": -0.28055555555555556,
     "price_vs_ma20": -0.09472212513107303,
     "price_vs_ma60": -0.22509225092250928,
-    "raw_momentum_score": 30.74,
+    "raw_momentum_score": 30.76,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 30.74,
+    "momentum_score": 30.76,
     "liquidity_state": "ACTIVE"
   },
   "MINA.JK": {
@@ -9473,10 +9473,10 @@
     "return_60d": -0.5514705882352942,
     "price_vs_ma20": -0.20365535248041766,
     "price_vs_ma60": -0.44096532763097596,
-    "raw_momentum_score": 7.45,
+    "raw_momentum_score": 7.53,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 7.45,
+    "momentum_score": 7.53,
     "liquidity_state": "ACTIVE"
   },
   "MKAP.JK": {
@@ -9521,22 +9521,22 @@
     "return_60d": -0.7421926910299004,
     "price_vs_ma20": -0.37038539553752536,
     "price_vs_ma60": -0.6053233873018564,
-    "raw_momentum_score": 0.89,
+    "raw_momentum_score": 0.95,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 0.89,
+    "momentum_score": 0.95,
     "liquidity_state": "ACTIVE"
   },
   "MMIX.JK": {
     "symbol": "MMIX.JK",
-    "return_20d": -0.39896373056994816,
-    "return_60d": -0.2214765100671141,
-    "price_vs_ma20": -0.23381770145310432,
-    "price_vs_ma60": -0.2880523731587561,
-    "raw_momentum_score": 18.53,
+    "return_20d": -0.44630872483221473,
+    "return_60d": -0.819672131147541,
+    "price_vs_ma20": -0.2547425474254743,
+    "price_vs_ma60": -0.6768402154398563,
+    "raw_momentum_score": 3.13,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 18.53,
+    "momentum_score": 3.13,
     "liquidity_state": "ACTIVE"
   },
   "MMLP.JK": {
@@ -9545,10 +9545,10 @@
     "return_60d": -0.273972602739726,
     "price_vs_ma20": -0.13539967373572592,
     "price_vs_ma60": -0.2505302851755833,
-    "raw_momentum_score": 25.34,
+    "raw_momentum_score": 25.37,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 25.34,
+    "momentum_score": 25.37,
     "liquidity_state": "ACTIVE"
   },
   "MNCN.JK": {
@@ -9557,10 +9557,10 @@
     "return_60d": -0.65,
     "price_vs_ma20": -0.22135706340378203,
     "price_vs_ma60": -0.5247255856059749,
-    "raw_momentum_score": 4.76,
+    "raw_momentum_score": 4.84,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 4.29,
+    "momentum_score": 4.36,
     "liquidity_state": "CAUTION"
   },
   "MORA.JK": {
@@ -9569,10 +9569,10 @@
     "return_60d": -0.6825870646766169,
     "price_vs_ma20": -0.4793111890965478,
     "price_vs_ma60": -0.6385883419248852,
-    "raw_momentum_score": 0.61,
+    "raw_momentum_score": 0.66,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 0.61,
+    "momentum_score": 0.66,
     "liquidity_state": "ACTIVE"
   },
   "MPMX.JK": {
@@ -9617,10 +9617,10 @@
     "return_60d": -0.7763157894736842,
     "price_vs_ma20": -0.29664873810508896,
     "price_vs_ma60": -0.622138252945099,
-    "raw_momentum_score": 1.76,
+    "raw_momentum_score": 1.82,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 1.59,
+    "momentum_score": 1.63,
     "liquidity_state": "CAUTION"
   },
   "MSJA.JK": {
@@ -9629,10 +9629,10 @@
     "return_60d": 0.08920187793427226,
     "price_vs_ma20": -0.30314635428399794,
     "price_vs_ma60": -0.3071352131604489,
-    "raw_momentum_score": 29.39,
+    "raw_momentum_score": 29.45,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 29.39,
+    "momentum_score": 29.45,
     "liquidity_state": "ACTIVE"
   },
   "MSTI.JK": {
@@ -9761,10 +9761,10 @@
     "return_60d": -0.26865671641791045,
     "price_vs_ma20": 0.01274543575611431,
     "price_vs_ma60": -0.0801960579831057,
-    "raw_momentum_score": 69.24,
+    "raw_momentum_score": 69.26,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 69.24,
+    "momentum_score": 69.26,
     "liquidity_state": "ACTIVE"
   },
   "NEST.JK": {
@@ -9773,10 +9773,10 @@
     "return_60d": -0.28175182481751826,
     "price_vs_ma20": -0.2740686093692365,
     "price_vs_ma60": -0.31816606998498675,
-    "raw_momentum_score": 14.37,
+    "raw_momentum_score": 14.45,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 14.37,
+    "momentum_score": 14.45,
     "liquidity_state": "ACTIVE"
   },
   "NETV.JK": {
@@ -9785,10 +9785,10 @@
     "return_60d": -0.5384615384615384,
     "price_vs_ma20": -0.15492957746478864,
     "price_vs_ma60": -0.4095940959409594,
-    "raw_momentum_score": 11.76,
+    "raw_momentum_score": 11.82,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 11.76,
+    "momentum_score": 11.82,
     "liquidity_state": "ACTIVE"
   },
   "NICE.JK": {
@@ -9797,10 +9797,10 @@
     "return_60d": -0.125,
     "price_vs_ma20": -0.1845649799781579,
     "price_vs_ma60": -0.2931524140107289,
-    "raw_momentum_score": 24.92,
+    "raw_momentum_score": 24.95,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 24.92,
+    "momentum_score": 24.95,
     "liquidity_state": "ACTIVE"
   },
   "NICL.JK": {
@@ -9809,10 +9809,10 @@
     "return_60d": -0.5517241379310345,
     "price_vs_ma20": -0.20852359208523596,
     "price_vs_ma60": -0.4607440694810525,
-    "raw_momentum_score": 6.66,
+    "raw_momentum_score": 6.74,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 6.66,
+    "momentum_score": 6.74,
     "liquidity_state": "ACTIVE"
   },
   "NIRO.JK": {
@@ -9821,10 +9821,10 @@
     "return_60d": -0.23456790123456794,
     "price_vs_ma20": -0.09916454776607342,
     "price_vs_ma60": -0.2127817162205058,
-    "raw_momentum_score": 32.11,
+    "raw_momentum_score": 32.13,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 32.11,
+    "momentum_score": 32.13,
     "liquidity_state": "ACTIVE"
   },
   "NISP.JK": {
@@ -9845,10 +9845,10 @@
     "return_60d": -0.4666666666666667,
     "price_vs_ma20": -0.12424740010946911,
     "price_vs_ma60": -0.33197253664872883,
-    "raw_momentum_score": 16.34,
+    "raw_momentum_score": 16.39,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 16.34,
+    "momentum_score": 16.39,
     "liquidity_state": "ACTIVE"
   },
   "OBAT.JK": {
@@ -9881,10 +9881,10 @@
     "return_60d": -0.2649572649572649,
     "price_vs_ma20": -0.1302149178255373,
     "price_vs_ma60": -0.19956565578220742,
-    "raw_momentum_score": 30.87,
+    "raw_momentum_score": 30.89,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 27.78,
+    "momentum_score": 27.81,
     "liquidity_state": "CAUTION"
   },
   "OMRE.JK": {
@@ -9905,10 +9905,10 @@
     "return_60d": -0.4545454545454546,
     "price_vs_ma20": -0.0983093299937382,
     "price_vs_ma60": -0.28865470113617653,
-    "raw_momentum_score": 24.05,
+    "raw_momentum_score": 24.11,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 24.05,
+    "momentum_score": 24.11,
     "liquidity_state": "ACTIVE"
   },
   "PACK.JK": {
@@ -9917,10 +9917,10 @@
     "return_60d": 0.051851851851851816,
     "price_vs_ma20": -0.20957417200111328,
     "price_vs_ma60": -0.3744952646648557,
-    "raw_momentum_score": 28.79,
+    "raw_momentum_score": 28.84,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 28.79,
+    "momentum_score": 28.84,
     "liquidity_state": "ACTIVE"
   },
   "PALM.JK": {
@@ -9929,10 +9929,10 @@
     "return_60d": -0.26206896551724135,
     "price_vs_ma20": -0.09283594743535395,
     "price_vs_ma60": -0.20916481892091654,
-    "raw_momentum_score": 34.37,
+    "raw_momentum_score": 34.39,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 30.93,
+    "momentum_score": 30.96,
     "liquidity_state": "CAUTION"
   },
   "PAMG.JK": {
@@ -9941,10 +9941,10 @@
     "return_60d": -0.33333333333333337,
     "price_vs_ma20": -0.14702581369248036,
     "price_vs_ma60": -0.2427764862172035,
-    "raw_momentum_score": 25.13,
+    "raw_momentum_score": 25.16,
     "momentum_evidence": "LIMITED",
     "evidence_adjustment": 0.75,
-    "momentum_score": 18.85,
+    "momentum_score": 18.87,
     "liquidity_state": "LOW_ACTIVITY"
   },
   "PANI.JK": {
@@ -9953,10 +9953,10 @@
     "return_60d": -0.4065040650406504,
     "price_vs_ma20": -0.14819136522753795,
     "price_vs_ma60": -0.27649944663770465,
-    "raw_momentum_score": 22.63,
+    "raw_momentum_score": 22.66,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 22.63,
+    "momentum_score": 22.66,
     "liquidity_state": "ACTIVE"
   },
   "PBID.JK": {
@@ -9977,10 +9977,10 @@
     "return_60d": -0.2594594594594595,
     "price_vs_ma20": -0.13789034846220405,
     "price_vs_ma60": -0.26282985449409235,
-    "raw_momentum_score": 22.95,
+    "raw_momentum_score": 22.97,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 22.95,
+    "momentum_score": 22.97,
     "liquidity_state": "ACTIVE"
   },
   "PGAS.JK": {
@@ -10085,10 +10085,10 @@
     "return_60d": -0.24305555555555558,
     "price_vs_ma20": -0.07234042553191489,
     "price_vs_ma60": -0.18311266550087435,
-    "raw_momentum_score": 39.24,
+    "raw_momentum_score": 39.26,
     "momentum_evidence": "LIMITED",
     "evidence_adjustment": 0.75,
-    "momentum_score": 29.43,
+    "momentum_score": 29.45,
     "liquidity_state": "LOW_ACTIVITY"
   },
   "PNLF.JK": {
@@ -10097,10 +10097,10 @@
     "return_60d": -0.32173913043478264,
     "price_vs_ma20": -0.07828655834564258,
     "price_vs_ma60": -0.22336541652837705,
-    "raw_momentum_score": 33.5,
+    "raw_momentum_score": 33.53,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 30.15,
+    "momentum_score": 30.17,
     "liquidity_state": "CAUTION"
   },
   "POLI.JK": {
@@ -10121,10 +10121,10 @@
     "return_60d": -0.29462365591397854,
     "price_vs_ma20": -0.2423192423192423,
     "price_vs_ma60": -0.4233980838533884,
-    "raw_momentum_score": 11.84,
+    "raw_momentum_score": 11.95,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 11.84,
+    "momentum_score": 11.95,
     "liquidity_state": "ACTIVE"
   },
   "PORT.JK": {
@@ -10193,10 +10193,10 @@
     "return_60d": -0.4,
     "price_vs_ma20": -0.125,
     "price_vs_ma60": -0.3027116768123963,
-    "raw_momentum_score": 18.0,
+    "raw_momentum_score": 18.05,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 18.0,
+    "momentum_score": 18.05,
     "liquidity_state": "ACTIVE"
   },
   "PSGO.JK": {
@@ -10217,10 +10217,10 @@
     "return_60d": -0.2276785714285714,
     "price_vs_ma20": -0.01452577613215611,
     "price_vs_ma60": -0.19403680409969726,
-    "raw_momentum_score": 45.42,
+    "raw_momentum_score": 45.45,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 45.42,
+    "momentum_score": 45.45,
     "liquidity_state": "ACTIVE"
   },
   "PTDU.JK": {
@@ -10241,10 +10241,10 @@
     "return_60d": -0.4626865671641791,
     "price_vs_ma20": -0.12727272727272732,
     "price_vs_ma60": -0.33044017358958466,
-    "raw_momentum_score": 18.34,
+    "raw_momentum_score": 18.39,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 16.51,
+    "momentum_score": 16.56,
     "liquidity_state": "CAUTION"
   },
   "PTRO.JK": {
@@ -10253,10 +10253,10 @@
     "return_60d": -0.6345454545454545,
     "price_vs_ma20": -0.32854518122598964,
     "price_vs_ma60": -0.551872770511296,
-    "raw_momentum_score": 1.89,
+    "raw_momentum_score": 1.95,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 1.89,
+    "momentum_score": 1.95,
     "liquidity_state": "ACTIVE"
   },
   "PTSN.JK": {
@@ -10277,10 +10277,10 @@
     "return_60d": -0.21212121212121215,
     "price_vs_ma20": -0.17591125198098256,
     "price_vs_ma60": -0.2101265822784809,
-    "raw_momentum_score": 24.08,
+    "raw_momentum_score": 24.11,
     "momentum_evidence": "INSUFFICIENT",
     "evidence_adjustment": 0.5,
-    "momentum_score": 12.04,
+    "momentum_score": 12.05,
     "liquidity_state": "STALE"
   },
   "PURI.JK": {
@@ -10289,10 +10289,10 @@
     "return_60d": -0.25899280575539574,
     "price_vs_ma20": -0.12748835239305378,
     "price_vs_ma60": -0.26050017949024773,
-    "raw_momentum_score": 27.68,
+    "raw_momentum_score": 27.71,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 27.68,
+    "momentum_score": 27.71,
     "liquidity_state": "ACTIVE"
   },
   "PYFA.JK": {
@@ -10301,10 +10301,10 @@
     "return_60d": -0.49537037037037035,
     "price_vs_ma20": -0.33718455457585883,
     "price_vs_ma60": -0.48592988523817005,
-    "raw_momentum_score": 4.05,
+    "raw_momentum_score": 4.11,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 4.05,
+    "momentum_score": 4.11,
     "liquidity_state": "ACTIVE"
   },
   "RAFI.JK": {
@@ -10325,10 +10325,10 @@
     "return_60d": -0.5932960893854748,
     "price_vs_ma20": -0.22089041095890405,
     "price_vs_ma60": -0.4501372139278431,
-    "raw_momentum_score": 5.74,
+    "raw_momentum_score": 5.79,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 5.74,
+    "momentum_score": 5.79,
     "liquidity_state": "ACTIVE"
   },
   "RALS.JK": {
@@ -10349,10 +10349,10 @@
     "return_60d": -0.5637254901960784,
     "price_vs_ma20": -0.31800766283524906,
     "price_vs_ma60": -0.49379088065219456,
-    "raw_momentum_score": 3.61,
+    "raw_momentum_score": 3.66,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 3.61,
+    "momentum_score": 3.66,
     "liquidity_state": "ACTIVE"
   },
   "RDTX.JK": {
@@ -10373,10 +10373,10 @@
     "return_60d": -0.31868131868131866,
     "price_vs_ma20": -0.04980842911877392,
     "price_vs_ma60": -0.10641364400672604,
-    "raw_momentum_score": 52.16,
+    "raw_momentum_score": 52.18,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 52.16,
+    "momentum_score": 52.18,
     "liquidity_state": "ACTIVE"
   },
   "RISE.JK": {
@@ -10385,10 +10385,10 @@
     "return_60d": -0.4936170212765958,
     "price_vs_ma20": -0.10501081131898093,
     "price_vs_ma60": -0.3232548220463485,
-    "raw_momentum_score": 23.32,
+    "raw_momentum_score": 23.37,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 23.32,
+    "momentum_score": 23.37,
     "liquidity_state": "ACTIVE"
   },
   "RLCO.JK": {
@@ -10397,10 +10397,10 @@
     "return_60d": -0.559652928416486,
     "price_vs_ma20": -0.30622009569377995,
     "price_vs_ma60": -0.4736614666609049,
-    "raw_momentum_score": 3.79,
+    "raw_momentum_score": 3.84,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 3.79,
+    "momentum_score": 3.84,
     "liquidity_state": "ACTIVE"
   },
   "RMKE.JK": {
@@ -10409,10 +10409,10 @@
     "return_60d": -0.23880597014925375,
     "price_vs_ma20": 0.002949852507374562,
     "price_vs_ma60": -0.16332482683193583,
-    "raw_momentum_score": 58.21,
+    "raw_momentum_score": 58.24,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 58.21,
+    "momentum_score": 58.24,
     "liquidity_state": "ACTIVE"
   },
   "ROCK.JK": {
@@ -10457,10 +10457,10 @@
     "return_60d": -0.22972972972972971,
     "price_vs_ma20": -0.11076443057722296,
     "price_vs_ma60": -0.1990632318501171,
-    "raw_momentum_score": 34.55,
+    "raw_momentum_score": 34.58,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 31.1,
+    "momentum_score": 31.12,
     "liquidity_state": "CAUTION"
   },
   "SAMF.JK": {
@@ -10493,10 +10493,10 @@
     "return_60d": -0.32499999999999996,
     "price_vs_ma20": -0.09090909090909094,
     "price_vs_ma60": -0.240506329113924,
-    "raw_momentum_score": 29.45,
+    "raw_momentum_score": 29.47,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 29.45,
+    "momentum_score": 29.47,
     "liquidity_state": "ACTIVE"
   },
   "SDMU.JK": {
@@ -10505,10 +10505,10 @@
     "return_60d": -0.36708860759493667,
     "price_vs_ma20": -0.13119026933101652,
     "price_vs_ma60": -0.32478055367994596,
-    "raw_momentum_score": 21.63,
+    "raw_momentum_score": 21.68,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 19.47,
+    "momentum_score": 19.52,
     "liquidity_state": "CAUTION"
   },
   "SDRA.JK": {
@@ -10517,10 +10517,10 @@
     "return_60d": -0.27477477477477474,
     "price_vs_ma20": -0.08936651583710409,
     "price_vs_ma60": -0.20086035737921903,
-    "raw_momentum_score": 35.0,
+    "raw_momentum_score": 35.03,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 31.5,
+    "momentum_score": 31.52,
     "liquidity_state": "CAUTION"
   },
   "SFAN.JK": {
@@ -10601,10 +10601,10 @@
     "return_60d": -0.25,
     "price_vs_ma20": -0.03186768858410649,
     "price_vs_ma60": -0.10621922456241983,
-    "raw_momentum_score": 55.92,
+    "raw_momentum_score": 55.95,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 55.92,
+    "momentum_score": 55.95,
     "liquidity_state": "ACTIVE"
   },
   "SIMP.JK": {
@@ -10625,10 +10625,10 @@
     "return_60d": 0.02473498233215543,
     "price_vs_ma20": -0.30263316099555126,
     "price_vs_ma60": -0.4245841463011343,
-    "raw_momentum_score": 24.24,
+    "raw_momentum_score": 24.26,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 24.24,
+    "momentum_score": 24.26,
     "liquidity_state": "ACTIVE"
   },
   "SKRN.JK": {
@@ -10637,10 +10637,10 @@
     "return_60d": -0.297979797979798,
     "price_vs_ma20": -0.12797992471769137,
     "price_vs_ma60": -0.2555565473533875,
-    "raw_momentum_score": 24.97,
+    "raw_momentum_score": 25.0,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 24.97,
+    "momentum_score": 25.0,
     "liquidity_state": "ACTIVE"
   },
   "SLIS.JK": {
@@ -10649,10 +10649,10 @@
     "return_60d": -0.3846153846153846,
     "price_vs_ma20": -0.18505942275042442,
     "price_vs_ma60": -0.37241229025931577,
-    "raw_momentum_score": 13.61,
+    "raw_momentum_score": 13.66,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 12.24,
+    "momentum_score": 12.29,
     "liquidity_state": "CAUTION"
   },
   "SMAR.JK": {
@@ -10685,10 +10685,10 @@
     "return_60d": -0.24590163934426235,
     "price_vs_ma20": -0.035133717881489224,
     "price_vs_ma60": -0.109318273497378,
-    "raw_momentum_score": 54.47,
+    "raw_momentum_score": 54.5,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 49.03,
+    "momentum_score": 49.05,
     "liquidity_state": "CAUTION"
   },
   "SMGR.JK": {
@@ -10721,10 +10721,10 @@
     "return_60d": -0.23655913978494625,
     "price_vs_ma20": -0.0984126984126984,
     "price_vs_ma60": -0.23737916219119226,
-    "raw_momentum_score": 30.13,
+    "raw_momentum_score": 30.16,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 30.13,
+    "momentum_score": 30.16,
     "liquidity_state": "ACTIVE"
   },
   "SMMA.JK": {
@@ -10757,10 +10757,10 @@
     "return_60d": -0.23780487804878048,
     "price_vs_ma20": 0.005227181342983611,
     "price_vs_ma60": -0.10147358332334977,
-    "raw_momentum_score": 69.66,
+    "raw_momentum_score": 69.68,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 69.66,
+    "momentum_score": 69.68,
     "liquidity_state": "ACTIVE"
   },
   "SNLK.JK": {
@@ -10829,10 +10829,10 @@
     "return_60d": -0.39473684210526316,
     "price_vs_ma20": -0.19627256843331387,
     "price_vs_ma60": -0.3508936970837253,
-    "raw_momentum_score": 11.71,
+    "raw_momentum_score": 11.76,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 11.71,
+    "momentum_score": 11.76,
     "liquidity_state": "ACTIVE"
   },
   "SSMS.JK": {
@@ -10865,10 +10865,10 @@
     "return_60d": -0.34285714285714286,
     "price_vs_ma20": -0.12129894937917862,
     "price_vs_ma60": -0.24583295382093084,
-    "raw_momentum_score": 24.95,
+    "raw_momentum_score": 24.97,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 24.95,
+    "momentum_score": 24.97,
     "liquidity_state": "ACTIVE"
   },
   "STTP.JK": {
@@ -10889,10 +10889,10 @@
     "return_60d": -0.4526315789473684,
     "price_vs_ma20": -0.15055812687176695,
     "price_vs_ma60": -0.32462659643552927,
-    "raw_momentum_score": 14.34,
+    "raw_momentum_score": 14.39,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 14.34,
+    "momentum_score": 14.39,
     "liquidity_state": "ACTIVE"
   },
   "SUPR.JK": {
@@ -10937,10 +10937,10 @@
     "return_60d": -0.27372262773722633,
     "price_vs_ma20": -0.12257495590828926,
     "price_vs_ma60": -0.26182380216383316,
-    "raw_momentum_score": 25.76,
+    "raw_momentum_score": 25.79,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 25.76,
+    "momentum_score": 25.79,
     "liquidity_state": "ACTIVE"
   },
   "TBLA.JK": {
@@ -10961,10 +10961,10 @@
     "return_60d": 0.15909090909090917,
     "price_vs_ma20": -0.3290356532035259,
     "price_vs_ma60": -0.3491577335375191,
-    "raw_momentum_score": 27.03,
+    "raw_momentum_score": 27.05,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 27.03,
+    "momentum_score": 27.05,
     "liquidity_state": "ACTIVE"
   },
   "TFCO.JK": {
@@ -11033,10 +11033,10 @@
     "return_60d": -0.25482625482625487,
     "price_vs_ma20": -0.06661830492080767,
     "price_vs_ma60": -0.18430599091325328,
-    "raw_momentum_score": 40.74,
+    "raw_momentum_score": 40.76,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 40.74,
+    "momentum_score": 40.76,
     "liquidity_state": "ACTIVE"
   },
   "TMAS.JK": {
@@ -11069,10 +11069,10 @@
     "return_60d": -0.2970873786407767,
     "price_vs_ma20": -0.10473599604303208,
     "price_vs_ma60": -0.25837402260388564,
-    "raw_momentum_score": 29.87,
+    "raw_momentum_score": 29.89,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 29.87,
+    "momentum_score": 29.89,
     "liquidity_state": "ACTIVE"
   },
   "TOOL.JK": {
@@ -11081,10 +11081,10 @@
     "return_60d": -0.40740740740740744,
     "price_vs_ma20": -0.205955334987593,
     "price_vs_ma60": -0.2652123995407577,
-    "raw_momentum_score": 19.82,
+    "raw_momentum_score": 19.84,
     "momentum_evidence": "MODERATE",
     "evidence_adjustment": 0.9,
-    "momentum_score": 17.83,
+    "momentum_score": 17.86,
     "liquidity_state": "CAUTION"
   },
   "TOTL.JK": {
@@ -11129,10 +11129,10 @@
     "return_60d": -0.42361111111111116,
     "price_vs_ma20": -0.06933283498411513,
     "price_vs_ma60": -0.2654867256637168,
-    "raw_momentum_score": 26.84,
+    "raw_momentum_score": 26.87,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 26.84,
+    "momentum_score": 26.87,
     "liquidity_state": "ACTIVE"
   },
   "TRIM.JK": {
@@ -11177,10 +11177,10 @@
     "return_60d": -0.25413223140495866,
     "price_vs_ma20": -0.17173339451646208,
     "price_vs_ma60": -0.3888779166549108,
-    "raw_momentum_score": 16.95,
+    "raw_momentum_score": 17.0,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 16.95,
+    "momentum_score": 17.0,
     "liquidity_state": "ACTIVE"
   },
   "UCID.JK": {
@@ -11273,10 +11273,10 @@
     "return_60d": -0.3717277486910995,
     "price_vs_ma20": -0.19946631087391598,
     "price_vs_ma60": -0.3737496738279551,
-    "raw_momentum_score": 10.95,
+    "raw_momentum_score": 11.0,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 10.95,
+    "momentum_score": 11.0,
     "liquidity_state": "ACTIVE"
   },
   "VKTR.JK": {
@@ -11285,10 +11285,10 @@
     "return_60d": -0.6074534161490683,
     "price_vs_ma20": 0.05827193569993283,
     "price_vs_ma60": -0.3240236482432082,
-    "raw_momentum_score": 53.55,
+    "raw_momentum_score": 53.61,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 53.55,
+    "momentum_score": 53.61,
     "liquidity_state": "ACTIVE"
   },
   "WBSA.JK": {
@@ -11297,10 +11297,10 @@
     "return_60d": -0.49375,
     "price_vs_ma20": -0.28626500715937875,
     "price_vs_ma60": -0.4496659494960933,
-    "raw_momentum_score": 6.11,
+    "raw_momentum_score": 6.18,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 6.11,
+    "momentum_score": 6.18,
     "liquidity_state": "ACTIVE"
   },
   "WEHA.JK": {
@@ -11321,10 +11321,10 @@
     "return_60d": -0.6055979643765903,
     "price_vs_ma20": -0.262782401902497,
     "price_vs_ma60": -0.5164812311531662,
-    "raw_momentum_score": 4.34,
+    "raw_momentum_score": 4.39,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 4.34,
+    "momentum_score": 4.39,
     "liquidity_state": "ACTIVE"
   },
   "WIIM.JK": {
@@ -11369,10 +11369,10 @@
     "return_60d": -0.4027777777777778,
     "price_vs_ma20": -0.19324577861163228,
     "price_vs_ma60": -0.2939244663382594,
-    "raw_momentum_score": 16.92,
+    "raw_momentum_score": 16.97,
     "momentum_evidence": "GOOD",
     "evidence_adjustment": 1.0,
-    "momentum_score": 16.92,
+    "momentum_score": 16.97,
     "liquidity_state": "ACTIVE"
   },
   "YULE.JK": {
