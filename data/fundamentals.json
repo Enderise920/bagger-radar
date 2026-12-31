@@ -988,7 +988,7 @@
     "pe_ttm": null,
     "pb_mrq": 3.0297003,
     "forward_pe": null,
-    "yield_ttm": 0.3,
+    "yield_ttm": 0.32,
     "dividend_ttm": 0.64,
     "yoy_quarter_revenue_growth": 0.461,
     "yoy_quarter_earnings_growth": 0.259
@@ -1128,7 +1128,7 @@
     "pe_ttm": null,
     "pb_mrq": 1.5181273,
     "forward_pe": null,
-    "yield_ttm": 0.0828,
+    "yield_ttm": 0.0839,
     "dividend_ttm": 12.0,
     "yoy_quarter_revenue_growth": 0.322,
     "yoy_quarter_earnings_growth": 1.084
@@ -1226,7 +1226,7 @@
     "pe_ttm": null,
     "pb_mrq": 1.3422929,
     "forward_pe": null,
-    "yield_ttm": 0.013300000000000001,
+    "yield_ttm": 0.0134,
     "dividend_ttm": 2.2,
     "yoy_quarter_revenue_growth": -0.08,
     "yoy_quarter_earnings_growth": 0.535
@@ -1324,7 +1324,7 @@
     "pe_ttm": null,
     "pb_mrq": 1.6155958,
     "forward_pe": null,
-    "yield_ttm": 0.0225,
+    "yield_ttm": 0.0222,
     "dividend_ttm": 2.0,
     "yoy_quarter_revenue_growth": -0.001,
     "yoy_quarter_earnings_growth": 0.694
@@ -2850,7 +2850,7 @@
     "pe_ttm": null,
     "pb_mrq": 1.8288423,
     "forward_pe": null,
-    "yield_ttm": 0.23,
+    "yield_ttm": 0.2,
     "dividend_ttm": 1.0,
     "yoy_quarter_revenue_growth": 0.142,
     "yoy_quarter_earnings_growth": 0.259
@@ -2990,7 +2990,7 @@
     "pe_ttm": null,
     "pb_mrq": 0.6142322,
     "forward_pe": null,
-    "yield_ttm": 0.85,
+    "yield_ttm": 0.8,
     "dividend_ttm": 0.33,
     "yoy_quarter_revenue_growth": 0.089,
     "yoy_quarter_earnings_growth": 3.619
@@ -3284,7 +3284,7 @@
     "pe_ttm": null,
     "pb_mrq": 1.6858042,
     "forward_pe": null,
-    "yield_ttm": 0.96,
+    "yield_ttm": 0.94,
     "dividend_ttm": 2.0,
     "yoy_quarter_revenue_growth": 0.414,
     "yoy_quarter_earnings_growth": -0.543
@@ -3830,7 +3830,7 @@
     "pe_ttm": null,
     "pb_mrq": 0.8654591,
     "forward_pe": null,
-    "yield_ttm": 0.0256,
+    "yield_ttm": 0.0263,
     "dividend_ttm": 3.0,
     "yoy_quarter_revenue_growth": 0.018,
     "yoy_quarter_earnings_growth": -0.197
@@ -5048,7 +5048,7 @@
     "pe_ttm": null,
     "pb_mrq": 0.792844,
     "forward_pe": null,
-    "yield_ttm": 0.0373,
+    "yield_ttm": 0.0369,
     "dividend_ttm": 7.46,
     "yoy_quarter_revenue_growth": 0.251,
     "yoy_quarter_earnings_growth": 0.423
@@ -5258,7 +5258,7 @@
     "pe_ttm": null,
     "pb_mrq": 1.1141489,
     "forward_pe": null,
-    "yield_ttm": 0.34,
+    "yield_ttm": 0.33,
     "dividend_ttm": 0.43,
     "yoy_quarter_revenue_growth": 0.06,
     "yoy_quarter_earnings_growth": 0.142
@@ -5454,7 +5454,7 @@
     "pe_ttm": null,
     "pb_mrq": 2.5141149,
     "forward_pe": null,
-    "yield_ttm": 0.0173,
+    "yield_ttm": 0.0171,
     "dividend_ttm": 3.0,
     "yoy_quarter_revenue_growth": 0.21,
     "yoy_quarter_earnings_growth": 0.316
@@ -6280,7 +6280,7 @@
     "pe_ttm": null,
     "pb_mrq": 1.0309279,
     "forward_pe": null,
-    "yield_ttm": 0.033,
+    "yield_ttm": 0.032400000000000005,
     "dividend_ttm": 1.91,
     "yoy_quarter_revenue_growth": 0.668,
     "yoy_quarter_earnings_growth": 0.365
@@ -6910,7 +6910,7 @@
     "pe_ttm": null,
     "pb_mrq": 2.0173364,
     "forward_pe": null,
-    "yield_ttm": 0.032799999999999996,
+    "yield_ttm": 0.0313,
     "dividend_ttm": 2.0,
     "yoy_quarter_revenue_growth": 0.532,
     "yoy_quarter_earnings_growth": 1.029
@@ -9066,7 +9066,7 @@
     "pe_ttm": null,
     "pb_mrq": 1.1798884,
     "forward_pe": null,
-    "yield_ttm": 0.0315,
+    "yield_ttm": 0.0317,
     "dividend_ttm": 7.55,
     "yoy_quarter_revenue_growth": -0.05,
     "yoy_quarter_earnings_growth": -0.687
@@ -10158,7 +10158,7 @@
     "pe_ttm": null,
     "pb_mrq": 1.2566414,
     "forward_pe": null,
-    "yield_ttm": 0.0575,
+    "yield_ttm": 0.057,
     "dividend_ttm": 6.5,
     "yoy_quarter_revenue_growth": 0.816,
     "yoy_quarter_earnings_growth": 0.166
@@ -10508,7 +10508,7 @@
     "pe_ttm": null,
     "pb_mrq": 0.8116995,
     "forward_pe": null,
-    "yield_ttm": 0.0183,
+    "yield_ttm": 0.018600000000000002,
     "dividend_ttm": 1.1,
     "yoy_quarter_revenue_growth": 0.122,
     "yoy_quarter_earnings_growth": -0.852
@@ -11866,7 +11866,7 @@
     "pe_ttm": null,
     "pb_mrq": 1.2042525,
     "forward_pe": null,
-    "yield_ttm": 0.0329,
+    "yield_ttm": 0.035,
     "dividend_ttm": 2.24,
     "yoy_quarter_revenue_growth": 0.307,
     "yoy_quarter_earnings_growth": 0.585
@@ -12462,16 +12462,16 @@
   {
     "symbol": "TRGU.JK",
     "company_name": "PT Cerestar Indonesia Tbk",
-    "market_cap": 1215648104448,
-    "roe_ttm": 0.043720003,
-    "roa_ttm": 0.03262,
-    "pe_ttm": 114.1791,
-    "pb_mrq": 1.2584203,
+    "market_cap": 969340354560,
+    "roe_ttm": 0.03115,
+    "roa_ttm": 0.031240001,
+    "pe_ttm": 31.443298,
+    "pb_mrq": 0.96390873,
     "forward_pe": null,
     "yield_ttm": 0.0,
     "dividend_ttm": null,
-    "yoy_quarter_revenue_growth": 0.116,
-    "yoy_quarter_earnings_growth": 0.735
+    "yoy_quarter_revenue_growth": 0.178,
+    "yoy_quarter_earnings_growth": -0.316
   },
   {
     "symbol": "TRIL.JK",
@@ -12874,7 +12874,7 @@
     "pe_ttm": null,
     "pb_mrq": 0.59654605,
     "forward_pe": null,
-    "yield_ttm": 0.0421,
+    "yield_ttm": 0.0415,
     "dividend_ttm": 3.28,
     "yoy_quarter_revenue_growth": 0.119,
     "yoy_quarter_earnings_growth": 0.233
