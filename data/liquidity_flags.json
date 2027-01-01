@@ -6998,14 +6998,14 @@
   "AVIA.JK": {
     "symbol": "AVIA.JK",
     "observations": 240,
-    "average_volume": 17753434.17,
-    "median_volume": 12701750.0,
+    "average_volume": 18437168.75,
+    "median_volume": 12506050.0,
     "trading_day_ratio": 1.0,
-    "zero_return_ratio": 0.0917,
-    "recent_zero_return_ratio": 0.1,
-    "unique_price_ratio": 0.3667,
-    "liquidity_state": "ACTIVE",
-    "momentum_evidence": "GOOD"
+    "zero_return_ratio": 0.1083,
+    "recent_zero_return_ratio": 0.3,
+    "unique_price_ratio": 0.3292,
+    "liquidity_state": "CAUTION",
+    "momentum_evidence": "MODERATE"
   },
   "AYAM.JK": {
     "symbol": "AYAM.JK",
